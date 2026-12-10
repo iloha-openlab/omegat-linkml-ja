@@ -2,8 +2,8 @@
 <omegat>
   <project version="1.0">
     <repositories>
-      <repository type="git" url="https://github.com/linkml/linkml.git">
-        <mapping local="/source" repository="/docs"/>
+      <repository type="git" url="git@github.com:iloha-openlab/omegat-linkml-ja.git">
+        <mapping local="" repository=""/>
       </repository>
     </repositories>
     <source_dir>__DEFAULT__</source_dir>
