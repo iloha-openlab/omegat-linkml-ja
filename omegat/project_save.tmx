@@ -1,9 +1,156 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<!DOCTYPE tmx SYSTEM "tmx14.dtd">
-<tmx version="1.4">
+<!DOCTYPE tmx SYSTEM "tmx11.dtd">
+<tmx version="1.1">
   <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.2.0_0_3b45d68" segtype="sentence" srclang="en"/>
   <body>
 <!-- Default translations -->
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;g1&gt;linkml&lt;/g1&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034258Z" creationid="miura" creationdate="20261210T034258Z">
+        <seg>&lt;g1&gt;linkml&lt;/g1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Alternative: Use the official Docker/OCI image</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034618Z" creationid="miura" creationdate="20261210T034618Z">
+        <seg>代替案:公式のDocker/OCIイメージを使用する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Get the latest version of Python at https://www.python.org/downloads/ or with your operating system’s package manager.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034549Z" creationid="miura" creationdate="20261210T034549Z">
+        <seg>https://www.python.org/downloads/ で、またはオペレーティングシステムのパッケージマネージャーで最新バージョンの Python を入手できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If you are developing locally you can install LinkML as a python package in your local environment.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034543Z" creationid="miura" creationdate="20261210T034543Z">
+        <seg>ローカルで開発する場合は、LinkMLをローカル環境にPythonパッケージとしてインストールできます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Install LinkML</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034612Z" creationid="miura" creationdate="20261210T034612Z">
+        <seg>LinkML をインストールする</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Install Python</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034546Z" creationid="miura" creationdate="20261210T034546Z">
+        <seg>Python をインストールする</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Local installation: Use the Python package</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034540Z" creationid="miura" creationdate="20261210T034540Z">
+        <seg>ローカルへのインストール：Pythonパッケージを使用してください</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Python 3.13.11 (tags/v3.13.11:6278944, Dec  5 2025, 16:26:58) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034607Z" creationid="miura" creationdate="20261210T034607Z">
+        <seg>Python 3.13.11 (tags/v3.13.11:6278944, 2025年12月5日 16:26:58) [MSC v.1944 64ビット(AMD64)] win32版
+詳細は「help」「copyright」「credits」または「license」と入力してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Quick Install Guide</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034532Z" creationid="miura" creationdate="20261210T034532Z">
+        <seg>クイックインストールガイド</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>See the &lt;g1&gt;generators&lt;/g1&gt; section for more cli entrypoints, or
+&lt;g2&gt;continue to the tutorial&lt;/g2&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034642Z" creationid="miura" creationdate="20261210T034642Z">
+        <seg>さらに多くのCLIエントリポイントについては&lt;g1&gt;ジェネレーター&lt;/g1&gt;のセクションを参照してください。
+&lt;g2&gt;チュートリアルに進む&lt;/g2&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The latest version can always be installed with:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034614Z" creationid="miura" creationdate="20261210T034614Z">
+        <seg>最新バージョンは常に以下のようにインストールできます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Then try some commands:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034628Z" creationid="miura" creationdate="20261210T034628Z">
+        <seg>次に、いくつかのコマンドを試してみてください:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>There are multiple ways to installing LinkML.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034537Z" creationid="miura" creationdate="20261210T034537Z">
+        <seg>LinkMLのインストール方法はいくつかあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>To start a shell from the image:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034625Z" creationid="miura" creationdate="20261210T034625Z">
+        <seg>イメージからシェルを起動するには：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>You can also use the &lt;g1&gt;official Docker/OCI image for LinkML&lt;/g1&gt;:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034622Z" creationid="miura" creationdate="20261210T034622Z">
+        <seg>&lt;g1&gt;LinkML用の公式Docker/OCIイメージ&lt;/g1&gt;も使用できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>You can verify that Python is installed by typing &lt;g1&gt;python&lt;/g1&gt; from your shell; you should see something like:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034551Z" creationid="miura" creationdate="20261210T034551Z">
+        <seg>シェルで &lt;g1&gt;python&lt;/g1&gt; と入力することで、Python がインストールされているか確認できます。次のような出力が表示されるはずです：</seg>
+      </tuv>
+    </tu>
 <!-- Alternative translations -->
   </body>
 </tmx>
