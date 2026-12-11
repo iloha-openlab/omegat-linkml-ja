@@ -1,0 +1,11 @@
+# Glossary in tab-separated format -*- coding: utf-8 -*-
+schema	スキーマ
+data dictionaries	データ辞書
+standards	標準
+metadata	メタデータ
+toolchain	ツールチェーン
+Class	クラス
+Slot	スロット
+domain modeler	ドメインモデラー
+downstream	下流
+linkml convert tool	LinkML変換ツール
