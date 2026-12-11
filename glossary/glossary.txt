@@ -9,3 +9,7 @@ Slot	スロット
 domain modeler	ドメインモデラー
 downstream	下流
 linkml convert tool	LinkML変換ツール
+collections	コレクション
+hierarchy	階層
+multivalued slots	多値スロット
+Nesting	入れ子
