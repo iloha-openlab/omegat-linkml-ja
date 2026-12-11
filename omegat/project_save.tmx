@@ -1598,6 +1598,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>[tree_root](https://w3id.org/linkml/tree_root) slot</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072726Z" creationid="miura" creationdate="20261211T072726Z">
+        <seg>[tree_root](https://w3id.org/linkml/tree_root) スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>`description` of the dataset</seg>
