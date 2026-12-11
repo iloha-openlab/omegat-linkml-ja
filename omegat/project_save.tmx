@@ -1,199 +1,1135 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<!DOCTYPE tmx SYSTEM "tmx14.dtd">
-<tmx version="1.4">
+<!DOCTYPE tmx SYSTEM "tmx11.dtd">
+<tmx version="1.1">
   <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.2.0_0_3b45d68" segtype="sentence" srclang="en"/>
   <body>
 <!-- Default translations -->
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>"Linked Data" ready</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054653Z" creationid="miura" creationdate="20261211T054653Z">
+        <seg>「リンクドデータ」に対応</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
+        <seg>(note that all files are available in the [examples/tutorial](https://github.com/linkml/linkml/tree/main/examples/tutorial) folder of this repository)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060015Z" creationid="miura" creationdate="20261211T060015Z">
+        <seg>(すべてのファイルはこのリポジトリの[examples/tutorial](https://github.com/linkml/linkml/tree/main/examples/tutorial)フォルダーにあります)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>*note for core developers and contributors*: consult the [maintainers guide](../maintainers/contributing) for using this codebase from GitHub</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T041317Z" creationid="miura" creationdate="20261210T041317Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T041317Z" creationid="miura" creationdate="20261210T041317Z">
         <seg>*コア開発者および貢献者向け注意事項*:GitHubのこのコードベースを使用するには、[メンテナーズガイド](../maintainers/contributing)を参照してください。</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv xml:lang="en">
-        <seg><bpt i="1" x="1">&lt;g1&gt;</bpt>linkml<ept i="1">&lt;/g1&gt;</ept></seg>
+      <tuv lang="en">
+        <seg>&lt;g1&gt;linkml&lt;/g1&gt;</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034258Z" creationid="miura" creationdate="20261210T034258Z">
-        <seg><bpt i="1" x="1">&lt;g1&gt;</bpt>linkml<ept i="1">&lt;/g1&gt;</ept></seg>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034258Z" creationid="miura" creationdate="20261210T034258Z">
+        <seg>&lt;g1&gt;linkml&lt;/g1&gt;</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
+        <seg>A *reference tool stack* for doing things with artefacts that conform to the standard</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055326Z" creationid="miura" creationdate="20261211T055326Z">
+        <seg>標準に準拠したアーティファクトを扱うための*リファレンスツールスタック*</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>A *standard* for representing schemas, data dictionaries, standards, and metadata</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055136Z" creationid="miura" creationdate="20261211T055136Z">
+        <seg>スキーマ、データ辞書、標準、メタデータを表現するための*標準*</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>A bridge between frameworks</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054711Z" creationid="miura" creationdate="20261211T054711Z">
+        <seg>フレームワーク間の架け橋</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>A rapidly growing toolchain</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055018Z" creationid="miura" creationdate="20261211T055018Z">
+        <seg>急速に拡大するツールチェーン</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>All schemas have a corresponding JSON-LD context</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054657Z" creationid="miura" creationdate="20261211T054657Z">
+        <seg>すべてのスキーマには、対応するJSON-LDコンテキストがあります</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Alternative: Use the official Docker/OCI image</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034618Z" creationid="miura" creationdate="20261210T034618Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T034618Z" creationid="miura" creationdate="20261210T034618Z">
         <seg>代替案:公式のDocker/OCIイメージを使用する</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>As always, you can consult the [FAQ](../faq/index) if you have issues.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055942Z" creationid="miura" creationdate="20261211T055942Z">
+        <seg>いつものように、問題が発生した場合は、[FAQ](../faq/index)をご参照ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Change objects and diffs</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055745Z" creationid="miura" creationdate="20261211T055745Z">
+        <seg>オブジェクトと差分の変更</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
+        <seg>Classes can be arranged in [inheritance hierarchies](../schemas/inheritance.md)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054609Z" creationid="miura" creationdate="20261211T054609Z">
+        <seg>クラスは[継承階層](../schemas/inheritance.md)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Compilation to [SHACL](../generators/shacl) and [ShEx](../generators/shex)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054704Z" creationid="miura" creationdate="20261211T054704Z">
+        <seg>[SHACL](../generators/shacl)および[ShEx](../generators/shex)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Contents:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055659Z" creationid="miura" creationdate="20261211T055659Z">
+        <seg>目次：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Convert to JSON-LD contexts, and instantly port your data to RDF</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054751Z" creationid="miura" creationdate="20261211T054751Z">
+        <seg>JSON-LD コンテキストに変換し、データを即時に RDF にポートする</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Convert to Python [dataclasses](../generators/python) or  [pydantic](../generators/pydantic) for easy use within applications</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054828Z" creationid="miura" creationdate="20261211T054828Z">
+        <seg>アプリケーション内で簡単に利用できるよう、Pythonの[dataclasses](../generators/python)または[pydantic](../generators/pydantic)に変換してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Convert to [JSON-Schema](../generators/json-schema) and using JSON-Schema validators</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054755Z" creationid="miura" creationdate="20261211T054755Z">
+        <seg>[JSON-Schema](../generators/json-schema) に変換し、JSON-Schema バリデータを使用する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Convert to [SHACL](/generators/shacl) or [ShEx](../generators/shex) and validate your RDF data</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054807Z" creationid="miura" creationdate="20261211T054759Z">
+        <seg>[SHACL](/generators/shacl) または [ShEx](../generators/shex) に変換し、RDF データを検証します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Converting to JSON-Schema</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060021Z" creationid="miura" creationdate="20261211T060021Z">
+        <seg>JSON-Schemaへの変換</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Converting to RDF</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060332Z" creationid="miura" creationdate="20261211T060332Z">
+        <seg>RDFへの変換</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Create [data models](/schemas/index) that are independent of a database technology</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054615Z" creationid="miura" creationdate="20261211T054615Z">
+        <seg>データベース技術に依存しない[データモデル](/schemas/index)を作成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Creating and validating data</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060113Z" creationid="miura" creationdate="20261211T060113Z">
+        <seg>データの作成と検証</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Develop machine-actionable reporting standards and data dictionaries</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054617Z" creationid="miura" creationdate="20261211T054617Z">
+        <seg>機械で実行可能な報告標準やデータ辞書を開発する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Don't worry if you don't know much about JSON-Schema.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060106Z" creationid="miura" creationdate="20261211T060106Z">
+        <seg>JSON-Schemaについてあまり詳しくなくても心配しないでください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Example schema fragment, for modeling a simple "Person" concept:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054555Z" creationid="miura" creationdate="20261211T054555Z">
+        <seg>単純な「Person」という概念をモデル化するための、スキーマの断片の例：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Export of data models to [OWL Schemas](../generators/owl)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054708Z" creationid="miura" creationdate="20261211T054708Z">
+        <seg>データモデルの [OWLスキーマ](../generators/owl) へのエクスポート</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Feature: Easy to author schemas</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054537Z" creationid="miura" creationdate="20261211T054537Z">
+        <seg>特長：スキーマの作成が簡単</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Feature: Generation of documentation and websites</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054930Z" creationid="miura" creationdate="20261211T054930Z">
+        <seg>機能：ドキュメントおよびウェブサイトの作成</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Feature: Rich modeling language</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054603Z" creationid="miura" creationdate="20261211T054603Z">
+        <seg>特長：豊富なモデリング言語</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>First create a file</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060002Z" creationid="miura" creationdate="20261211T060002Z">
+        <seg>まずファイルを作成します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>For the purposes of this tutorial, the simplest setup is to use a virtual environment, and then install linkml:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055925Z" creationid="miura" creationdate="20261211T055925Z">
+        <seg>このチュートリアルの目的上、最も簡単な設定方法は、仮想環境を使用し、そこにlinkmlをインストールすることです：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Generate [SQL Schemas](../generators/sqltable) or  [SQL Alchemy](../generators/sqlalchemy) for use with relational databases and validate your database with [SQL Validation](../generators/sqlvalidation)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054852Z" creationid="miura" creationdate="20261211T054836Z">
+        <seg>リレーショナルデータベースで使用するための [SQLスキーマ](../generators/sqltable) または [SQL Alchemy](../generators/sqlalchemy) を生成し、[SQL Validation](../generators/sqlvalidation) を使用してデータベースの検証をができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generating schemas from:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055709Z" creationid="miura" creationdate="20261211T055709Z">
+        <seg>以下からスキーマを生成する:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Get the latest version of Python at https://www.python.org/downloads/ or with your operating system’s package manager.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034549Z" creationid="miura" creationdate="20261210T034549Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T034549Z" creationid="miura" creationdate="20261210T034549Z">
         <seg>https://www.python.org/downloads/ で、またはオペレーティングシステムのパッケージマネージャーで最新バージョンの Python を入手できます。</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
         <seg>If you are developing locally you can install LinkML as a python package in your local environment.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034543Z" creationid="miura" creationdate="20261210T034543Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T034543Z" creationid="miura" creationdate="20261210T034543Z">
         <seg>ローカルで開発する場合は、LinkMLをローカル環境にPythonパッケージとしてインストールできます。</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
+        <seg>Include rich annotations and [mappings](../schemas/uris-and-mappings.md) as part of a model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054619Z" creationid="miura" creationdate="20261211T054619Z">
+        <seg>豊富な注釈と[mappings](../schemas/uris-and-mappings.md)をモデルの一部として含める</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Install LinkML</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034612Z" creationid="miura" creationdate="20261210T034612Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T034612Z" creationid="miura" creationdate="20261210T034612Z">
         <seg>LinkML をインストールする</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
         <seg>Install Python</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034546Z" creationid="miura" creationdate="20261210T034546Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T034546Z" creationid="miura" creationdate="20261210T034546Z">
         <seg>Python をインストールする</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
         <seg>Installation for contributors</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T041311Z" creationid="miura" creationdate="20261210T041311Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T041311Z" creationid="miura" creationdate="20261210T041311Z">
         <seg>貢献者向けのインストール手順</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[DeepL Translate]</prop>
-      <tuv xml:lang="en">
-        <seg>LinkML at a glance</seg>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Instance data in JSON, TSV/spreadsheets, RDF</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T041321Z" creationid="miura" creationdate="20261210T041321Z">
-        <seg>LinkMLの概要</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <prop type="origin">MT:[DeepL Translate]</prop>
-      <tuv xml:lang="en">
-        <seg>LinkML is a flexible modeling language that allows you to author [schemas](https://w3id.org/linkml/SchemaDefinition) ("models") in YAML that describe the structure of your data.</seg>
-      </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T041653Z" creationid="miura" creationdate="20261210T041653Z">
-        <seg>LinkMLは、データの構造を記述する[スキーマ](https://w3id.org/linkml/SchemaDefinition)（「モデル」）をYAMLで作成できる、柔軟性の高いモデリング言語です。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055725Z" creationid="miura" creationdate="20261211T055725Z">
+        <seg>JSON、TSV/スプレッドシート、RDF のインスタンスデータ</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[DeepL Translate]</prop>
-      <tuv xml:lang="en">
-        <seg>Local installation: Use the Python package</seg>
+      <tuv lang="en">
+        <seg>JSON Schema</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034540Z" creationid="miura" creationdate="20261210T034540Z">
-        <seg>ローカルへのインストール：Pythonパッケージを使用してください</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055712Z" creationid="miura" creationdate="20261211T055712Z">
+        <seg>JSON Schema</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
+        <seg>Let's create an example data file.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060116Z" creationid="miura" creationdate="20261211T060116Z">
+        <seg>サンプルデータファイルを作成しましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>LinkML at a glance</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T041321Z" creationid="miura" creationdate="20261210T041321Z">
+        <seg>LinkMLの概要</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>LinkML can be thought of as two interlocking parts:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055025Z" creationid="miura" creationdate="20261211T055025Z">
+        <seg>LinkMLは、相互に組み合わさった2つの部分と考えることができます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>LinkML has [many different generators for existing frameworks](../generators/index) that allow the translation of a LinkML schema to other frameworks:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054747Z" creationid="miura" creationdate="20261211T054747Z">
+        <seg>LinkMLには[既存のフレームワーク用の多数の異なるジェネレーター](../generators/index)があり、LinkMLスキーマを他のフレームワークに変換することを可能にします:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>LinkML is a flexible modeling language that allows you to author [schemas](https://w3id.org/linkml/SchemaDefinition) ("models") in YAML that describe the structure of your data.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T041653Z" creationid="miura" creationdate="20261210T041653Z">
+        <seg>LinkMLは、データの構造を記述する[スキーマ](https://w3id.org/linkml/SchemaDefinition)（「モデル」）をYAMLで作成できる、柔軟性の高いモデリング言語です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>LinkML is designed to work in harmony with other frameworks, including both semantic RDF-based frameworks, as well as frameworks that are more familiar to developers such as JSON.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054514Z" creationid="miura" creationdate="20261211T054514Z">
+        <seg>LinkMLは、セマンティックなRDFベースのフレームワークだけでなく、JSONのように開発者にとってより馴染みのあるフレームワークなど、他のフレームワークと調和して動作するよう設計されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>LinkML is part of a growing [ecosystem](../ecosystem) of general purpose tools that make curating, mapping, ingesting, and organizing data much easier</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055529Z" creationid="miura" creationdate="20261211T055529Z">
+        <seg>LinkMLは、データのキュレーション、マッピング、取り込み、整理を大幅に容易にする汎用ツールの、拡大を続ける[エコシステム](../ecosystem)の一部です</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>LinkML models are organized around the core concepts of **Classes** and **Slots**.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054543Z" creationid="miura" creationdate="20261211T054543Z">
+        <seg>LinkMLモデルは**クラス**と**スロット**というコアコンセプトを中心に構成されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>LinkML offers many features of use to data modelers, while retaining a simple core</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054606Z" creationid="miura" creationdate="20261211T054606Z">
+        <seg>LinkMLはシンプルなコアを維持しつつ、データモデラーに多くの有用機能を提供します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Local installation: Use the Python package</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034540Z" creationid="miura" creationdate="20261210T034540Z">
+        <seg>ローカルへのインストール：Pythonパッケージを使用してください</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Many frameworks lock you in to a particular view of the world or technology.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054729Z" creationid="miura" creationdate="20261211T054729Z">
+        <seg>多くのフレームワークは、特定の考え方や技術にユーザーを縛り付けてしまいます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>More examples</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055640Z" creationid="miura" creationdate="20261211T055640Z">
+        <seg>その他の例</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Note the values of all these fields are strings, even age; we will later return to this example and show how we could model this more naturally as a number.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060136Z" creationid="miura" creationdate="20261211T060136Z">
+        <seg>なお、これらのフィールドの値はすべて文字列であり、年齢も例外ではありません。後ほどこの例に戻り、これを数値としてより自然にモデル化する方法についてご説明します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Now run the following command on the file you just created:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060059Z" creationid="miura" creationdate="20261211T060059Z">
+        <seg>それでは、先ほど作成したファイルに対して、次のコマンドを実行してください：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>OWL Ontologies</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055714Z" creationid="miura" creationdate="20261211T055714Z">
+        <seg>OWL Ontologies</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>One of the advantages of LinkML is the same datamodel can be used for multiple expressions of the same data, for example:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060244Z" creationid="miura" creationdate="20261211T060244Z">
+        <seg>LinkMLの利点の一つは、同じデータモデルを、同じデータの複数の表現に利用できることです。例えば：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Our first schema consists of a single *class* `Person`, with a number of *slots*:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055956Z" creationid="miura" creationdate="20261211T055956Z">
+        <seg>最初のスキーマは、単一の*クラス*「Person」と複数の*スロット*で構成されています:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Outputs:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060103Z" creationid="miura" creationdate="20261211T060103Z">
+        <seg>アウトプット:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Part 1: Creating your first LinkML schema</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055914Z" creationid="miura" creationdate="20261211T055914Z">
+        <seg>パート1:最初のLinkMLスキーマの作成</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Powerful yet easy to use [Semantic enumerations](../schemas/enums.md) that can optionally be backed by ontologies</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054613Z" creationid="miura" creationdate="20261211T054613Z">
+        <seg>強力でありながら使いやすい[セマンティック列挙](../schemas/enums.md)で、必要に応じてオントロジーによって裏付けられることも可能です</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Python 3.13.11 (tags/v3.13.11:6278944, Dec  5 2025, 16:26:58) [MSC v.1944 64 bit (AMD64)] on win32
 Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034607Z" creationid="miura" creationdate="20261210T034607Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T034607Z" creationid="miura" creationdate="20261210T034607Z">
         <seg>Python 3.13.11 (tags/v3.13.11:6278944, 2025年12月5日 16:26:58) [MSC v.1944 64ビット(AMD64)] win32版
 詳細は「help」「copyright」「credits」または「license」と入力してください。</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
-      <tuv xml:lang="en">
-        <seg>Quick Install Guide</seg>
+      <tuv lang="en">
+        <seg>Query APIs</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034532Z" creationid="miura" creationdate="20261210T034532Z">
-        <seg>クイックインストールガイド</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
-        <seg>See the <bpt i="1" x="1">&lt;g1&gt;</bpt>generators<ept i="1">&lt;/g1&gt;</ept> section for more cli entrypoints, or
-<bpt i="2" x="2">&lt;g2&gt;</bpt>continue to the tutorial<ept i="2">&lt;/g2&gt;</ept></seg>
-      </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034642Z" creationid="miura" creationdate="20261210T034642Z">
-        <seg>さらに多くのCLIエントリポイントについては<bpt i="1" x="1">&lt;g1&gt;</bpt>ジェネレーター<ept i="1">&lt;/g1&gt;</ept>のセクションを参照してください。
-<bpt i="2" x="2">&lt;g2&gt;</bpt>チュートリアルに進む<ept i="2">&lt;/g2&gt;</ept></seg>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055754Z" creationid="miura" creationdate="20261211T055754Z">
+        <seg>クエリAPI</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
-      <tuv xml:lang="en">
-        <seg>See the [generators](../generators/index.rst) section for more cli entrypoints, or [continue to the tutorial](./tutorial.rst)</seg>
+      <tuv lang="en">
+        <seg>Quick Install Guide</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T041303Z" creationid="miura" creationdate="20261210T041303Z">
-        <seg>その他の CLI エントリポイントについては、[generators](../generators/index.rst) のセクションをご覧ください。あるいは、[チュートリアルに進む](./tutorial.rst) こともできます。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034532Z" creationid="miura" creationdate="20261210T034532Z">
+        <seg>クイックインストールガイド</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Quick links: [   [Schemas](../schemas/index) |   [Spec](../specifications/linkml-spec.md) |   [Slides](https://zenodo.org/records/7778641) |   [Notebooks](https://github.com/linkml/linkml/blob/main/notebooks) |   [SchemaSheets](https://linkml.io/schemasheets/) |   [Schema Automator](https://linkml.io/schema-automator/) |   [FAQ: Why LinkML?](../faq/why-linkml.md) |   [GitHub](https://github.com/linkml/linkml/) ]</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054530Z" creationid="miura" creationdate="20261211T054530Z">
+        <seg>クイックリンク：[   [スキーマ](../schemas/index) |   [仕様書](../specifications/linkml-spec.md) |   [スライド](https://zenodo.org/records/7778641) |   [ノートブック](https://github.com/linkml/linkml/blob/main/notebooks) |   [スキーマシート](https://linkml.io/schemasheets/) |   [スキーマ・オートメーター](https://linkml.io/schema-automator/) |   [FAQ：なぜLinkMLなのか？](../faq/why-linkml.md) |   [GitHub](https://github.com/linkml/linkml/) ]</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Relational Databases</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060309Z" creationid="miura" creationdate="20261211T060309Z">
+        <seg>リレーショナルデータベース</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
+        <seg>See [PersonSchema](https://github.com/linkml/linkml/tree/main/examples/PersonSchema) for the complete example</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054559Z" creationid="miura" creationdate="20261211T054559Z">
+        <seg>完全な例については [PersonSchema](https://github.com/linkml/linkml/tree/main/examples/PersonSchema) を参照してください</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>See the &lt;g1&gt;generators&lt;/g1&gt; section for more cli entrypoints, or
+&lt;g2&gt;continue to the tutorial&lt;/g2&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034642Z" creationid="miura" creationdate="20261210T034642Z">
+        <seg>さらに多くのCLIエントリポイントについては&lt;g1&gt;ジェネレーター&lt;/g1&gt;のセクションを参照してください。
+&lt;g2&gt;チュートリアルに進む&lt;/g2&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See the [examples](../examples) pages</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055652Z" creationid="miura" creationdate="20261211T055652Z">
+        <seg>[例](../examples)のページをご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>See the [generators](../generators/index.rst) section for more cli entrypoints, or [continue to the tutorial](./tutorial.rst)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T041303Z" creationid="miura" creationdate="20261210T041303Z">
+        <seg>その他の CLI エントリポイントについては、[generators](../generators/index.rst) のセクションをご覧ください。あるいは、[チュートリアルに進む](./tutorial.rst) こともできます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Showcase:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055002Z" creationid="miura" creationdate="20261211T055002Z">
+        <seg>ショーケース：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Success!</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060216Z" creationid="miura" creationdate="20261211T060216Z">
+        <seg>成功!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>TSVs/spreadsheets</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060259Z" creationid="miura" creationdate="20261211T060259Z">
+        <seg>TSVs/スプレッドシート</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>The LinkML schema language is itself [defined in LinkML](https://github.com/linkml/linkml-model/blob/main/linkml_model/model/schema/meta.yaml), and we use our own toolchain for working with it!</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055636Z" creationid="miura" creationdate="20261211T055636Z">
+        <seg>LinkMLスキーマ言語自体は[LinkMLで定義されています](https://github.com/linkml/linkml-model/blob/main/linkml_model/model/schema/meta.yaml)、そして私たちはそれを扱うために独自のツールチェーンを使用しています！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The [core LinkML toolchain](https://github.com/linkml/linkml) is written in Python allows for:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055333Z" creationid="miura" creationdate="20261211T055333Z">
+        <seg>[コア LinkML ツールチェーン](https://github.com/linkml/linkml) は Python で記述されており、以下を可能にします:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The file will contain an *instance* of the class we defined in our `personinfo.yaml` schema:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060121Z" creationid="miura" creationdate="20261211T060121Z">
+        <seg>ファイルには、'personinfo.yaml' スキーマで定義したクラスの *インスタンス* が含まれます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>The language is designed to allow for both simple use cases such as describing the column headers in a spreadsheet through to creating a complex interlinked schema.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054507Z" creationid="miura" creationdate="20261211T054507Z">
+        <seg>この言語は、スプレッドシートの列見出しを記述するような単純なユースケースから、複雑に相互に関連付けられたスキーマの作成に至るまで、幅広く対応できるよう設計されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The latest version can always be installed with:</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034614Z" creationid="miura" creationdate="20261210T034614Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T034614Z" creationid="miura" creationdate="20261210T034614Z">
         <seg>最新バージョンは常に以下のようにインストールできます:</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
+        <seg>The tutorial is evolving, some things that will be covered in future versions:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055706Z" creationid="miura" creationdate="20261211T055706Z">
+        <seg>チュートリアルは進化中で、今後のバージョンで取り上げる内容は以下の通りです:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Then try some commands:</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034628Z" creationid="miura" creationdate="20261210T034628Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T034628Z" creationid="miura" creationdate="20261210T034628Z">
         <seg>次に、いくつかのコマンドを試してみてください:</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
-      <tuv xml:lang="en">
+      <tuv lang="en">
         <seg>There are multiple ways to installing LinkML.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034537Z" creationid="miura" creationdate="20261210T034537Z">
+      <tuv lang="ja" changeid="miura" changedate="20261210T034537Z" creationid="miura" creationdate="20261210T034537Z">
         <seg>LinkMLのインストール方法はいくつかあります。</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
-      <tuv xml:lang="en">
-        <seg>To start a shell from the image:</seg>
+      <tuv lang="en">
+        <seg>There are various complexities involved in going between these, but YAML and JSON are basically interchangeable with LinkML</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034625Z" creationid="miura" creationdate="20261210T034625Z">
-        <seg>イメージからシェルを起動するには：</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060319Z" creationid="miura" creationdate="20261211T060319Z">
+        <seg>これらを相互に変換する際にはさまざまな複雑な点がありますが、YAMLとJSONは基本的にLinkMLと互換性があります</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
-      <tuv xml:lang="en">
-        <seg>You can also use the <bpt i="1" x="1">&lt;g1&gt;</bpt>official Docker/OCI image for LinkML<ept i="1">&lt;/g1&gt;</ept>:</seg>
+      <tuv lang="en">
+        <seg>They are authored in YAML and allow both rich expressivity while keeping things simple in a way that allows non-technical domain modelers to contribute.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034622Z" creationid="miura" creationdate="20261210T034622Z">
-        <seg><bpt i="1" x="1">&lt;g1&gt;</bpt>LinkML用の公式Docker/OCIイメージ<ept i="1">&lt;/g1&gt;</ept>も使用できます:</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054548Z" creationid="miura" creationdate="20261211T054548Z">
+        <seg>これらは YAML で作成されており、非技術的なドメインモデラーでも貢献できるようなシンプルさを保ちながら、豊かな表現力を実現しています。</seg>
       </tuv>
     </tu>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
-      <tuv xml:lang="en">
-        <seg>You can verify that Python is installed by typing <bpt i="1" x="1">&lt;g1&gt;</bpt>python<ept i="1">&lt;/g1&gt;</ept> from your shell; you should see something like:</seg>
+      <tuv lang="en">
+        <seg>This can lead to *silos*, and the need to create mappings and transformations between different representations of the same data; for example, if your JSON documents need to work in concert with your relational database or graph store.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T034551Z" creationid="miura" creationdate="20261210T034551Z">
-        <seg>シェルで <bpt i="1" x="1">&lt;g1&gt;</bpt>python<ept i="1">&lt;/g1&gt;</ept> と入力することで、Python がインストールされているか確認できます。次のような出力が表示されるはずです：</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054742Z" creationid="miura" creationdate="20261211T054742Z">
+        <seg>これにより、「サイロ化」が生じたり、同じデータを異なる形式で表現する際に、それらの間でのマッピングや変換が必要になったりすることがあります。例えば、JSONドキュメントをリレーショナルデータベースやグラフストアと連携させて運用する必要がある場合などが挙げられます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This is just an illustration that LinkML can be used in combination with a number of frameworks.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060110Z" creationid="miura" creationdate="20261211T060110Z">
+        <seg>これは、LinkMLが複数のフレームワークと組み合わせて使えることを示す例にすぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>This should report an error to the effect that `made_up_field` is not allowed.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060230Z" creationid="miura" creationdate="20261211T060230Z">
+        <seg>これにより、「`made_up_field` は使用できません」という旨のエラーが表示されるはずです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>This will validate in the same way as the equivalent YAML file:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060329Z" creationid="miura" creationdate="20261211T060329Z">
+        <seg>これは、同等のYAMLファイルと同様に検証されます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>To see an example of data not validating:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060220Z" creationid="miura" creationdate="20261211T060220Z">
+        <seg>データが検証されない例を見るには:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>To start a shell from the image:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034625Z" creationid="miura" creationdate="20261210T034625Z">
+        <seg>イメージからシェルを起動するには：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Tutorial</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055702Z" creationid="miura" creationdate="20261211T055702Z">
+        <seg>チュートリアル</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Using LinkML to organize spreadsheets</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055733Z" creationid="miura" creationdate="20261211T055733Z">
+        <seg>LinkMLを使ってスプレッドシートを整理する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Using lightweight namespace registries such as w3id.org you can easily have resolvable URIs for all your concepts.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054945Z" creationid="miura" creationdate="20261211T054945Z">
+        <seg>w3id.org のような軽量な名前空間レジストリを使えば、すべてのコンセプトに対して簡単に解決可能な URI を用意できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Using the LinkML toolchain you can go from a schema to a statically hosted searchable website in minutes, with pages for each of your schema elements.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054939Z" creationid="miura" creationdate="20261211T054939Z">
+        <seg>LinkML ツールチェーンを使えば、スキーマから静的にホストされた検索可能なウェブサイトへ、数分で移行でき、各スキーマ要素ごとにページが用意されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Validate:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060202Z" creationid="miura" creationdate="20261211T060202Z">
+        <seg>検証:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>We assume that you already have LinkML [installed](install)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055919Z" creationid="miura" creationdate="20261211T055919Z">
+        <seg>すでに LinkML [インストール](インストール)をお持ちであることを前提とします</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>We eat our own dogfood!</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055619Z" creationid="miura" creationdate="20261211T055619Z">
+        <seg>私たちは自分たちのドッグフードを食べています!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Working with JSON</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060235Z" creationid="miura" creationdate="20261211T060235Z">
+        <seg>JSONの取り扱い</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>YAML/JSON</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060247Z" creationid="miura" creationdate="20261211T060247Z">
+        <seg>YAML/JSON</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>You can also use the &lt;g1&gt;official Docker/OCI image for LinkML&lt;/g1&gt;:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034622Z" creationid="miura" creationdate="20261210T034622Z">
+        <seg>&lt;g1&gt;LinkML用の公式Docker/OCIイメージ&lt;/g1&gt;も使用できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>You can check the install worked:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055937Z" creationid="miura" creationdate="20261211T055937Z">
+        <seg>インストールが正常に完了したかどうかは、次のように確認できます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>You can use the linkml convert tool to convert your data to other formats, including RDF:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060417Z" creationid="miura" creationdate="20261211T060417Z">
+        <seg>linkml 変換ツールを使って、データを RDF を含む他の形式に変換できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>You can verify that Python is installed by typing &lt;g1&gt;python&lt;/g1&gt; from your shell; you should see something like:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261210T034551Z" creationid="miura" creationdate="20261210T034551Z">
+        <seg>シェルで &lt;g1&gt;python&lt;/g1&gt; と入力することで、Python がインストールされているか確認できます。次のような出力が表示されるはずです：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>You should see a message indicating there were no validation issues found.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060211Z" creationid="miura" creationdate="20261211T060211Z">
+        <seg>「検証上の問題は見つかりませんでした」というメッセージが表示されるはずです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Your first schema</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055945Z" creationid="miura" creationdate="20261211T055945Z">
+        <seg>最初のスキーマ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>[Biolink Model docs](https://biolink.github.io/biolink-model/)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055440Z" creationid="miura" creationdate="20261211T055440Z">
+        <seg>[Biolink Model docs](https://biolink.github.io/biolink-model/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>[CCDH Model docs](https://cancerdhc.github.io/ccdhmodel)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055438Z" creationid="miura" creationdate="20261211T055438Z">
+        <seg>[CCDH Model docs](https://cancerdhc.github.io/ccdhmodel)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>[Compatibility with RDF tooling](../data/rdf), without committing to an RDF stack</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T054701Z" creationid="miura" creationdate="20261211T054701Z">
+        <seg>[RDFツールとの互換性](../data/rdf)、特定のRDFスタックに縛られることなく</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>[DataHarmonizer](https://github.com/Public-Health-Bioinformatics/DataHarmonizer) is an ontology-based curation tool that is being adapted to LinkML</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055602Z" creationid="miura" creationdate="20261211T055602Z">
+        <seg>[DataHarmonizer](https://github.com/Public-Health-Bioinformatics/DataHarmonizer)は、LinkMLに適応が進められているオントロジーベースのカレーションツールです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>[LinkML Metamodel docs](https://w3id.org/linkml/)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055435Z" creationid="miura" creationdate="20261211T055435Z">
+        <seg>[LinkML Metamodel docs](https://w3id.org/linkml/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>[LinkML-OWL](https://github.com/linkml/linkml-owl) allows for generation of complex OWL axioms from datamodels</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055550Z" creationid="miura" creationdate="20261211T055550Z">
+        <seg>[LinkML-OWL](https://github.com/linkml/linkml-owl) を使用すると、データモデルから複雑な OWL 公理を生成することができます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>[NMDC docs](https://microbiomedata.github.io/nmdc-schema/)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055432Z" creationid="miura" creationdate="20261211T055432Z">
+        <seg>[NMDC docs](https://microbiomedata.github.io/nmdc-schema/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>[SSSOM docs](https://w3id.org/sssom/)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055445Z" creationid="miura" creationdate="20261211T055445Z">
+        <seg>[SSSOM docs](https://w3id.org/sssom/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>[SchemaSheets](https://linkml.io/schemasheets/) converts between spreadsheets and schemas</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055554Z" creationid="miura" creationdate="20261211T055554Z">
+        <seg>[SchemaSheets](https://linkml.io/schemasheets/) は、スプレッドシートとスキーマの相互変換を行います。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>[schema-automator](https://github.com/linkml/schema-automator) bootstraps schemas from existing structured and semi-structured sources</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055542Z" creationid="miura" creationdate="20261211T055535Z">
+        <seg>[schema-automator](https://github.com/linkml/schema-automator) は、既存の構造化および半構造化データソースからスキーマを自動生成します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>bad-data.yaml:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060223Z" creationid="miura" creationdate="20261211T060223Z">
+        <seg>bad-data.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>code for use by developers (data class in Python, Java, and Typescript, ORMs, enumerations)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055405Z" creationid="miura" creationdate="20261211T055405Z">
+        <seg>開発者向けのコード（Python、Java、TypeScriptにおけるデータクラス、ORM、列挙型）</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>conversion between alternate representations like JSON-Schema, SQL DDL, RDF Shapes, Protobuf, ...</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055412Z" creationid="miura" creationdate="20261211T055412Z">
+        <seg>JSON-Schema、SQL DDL、RDF Shapes、Protobuf など、異なる表現形式間の変換……</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>data [conversion](../data/conversion) between JSON, TSV, and RDF (where that data *conforms* to a LinkML schema)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055455Z" creationid="miura" creationdate="20261211T055455Z">
+        <seg>データ[変換](..JSON、TSV、RDF(そのデータがLinkMLスキーマに*準拠*する場合)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>data [validation](../data/validating-data) of JSON, TSVs, or RDF using either JSON-Schema, SPARQL, or ShEx</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055501Z" creationid="miura" creationdate="20261211T055501Z">
+        <seg>JSON-Schema、SPARQL、またはShExのいずれかを使用して、JSON、TSV、またはRDFのデータを検証する [検証](../data/validating-data)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>data.json:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060323Z" creationid="miura" creationdate="20261211T060323Z">
+        <seg>data.json:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>data.yaml:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060125Z" creationid="miura" creationdate="20261211T060125Z">
+        <seg>data.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>documentation and static sites</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055359Z" creationid="miura" creationdate="20261211T055359Z">
+        <seg>ドキュメントおよび静的サイト</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>easy [programmatic manipulation of schemas](../developers/manipulating-schemas)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055504Z" creationid="miura" creationdate="20261211T055504Z">
+        <seg>簡単な[スキーマのプログラム操作](../developers/manipulating-schemas)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>generating downstream schema artefacts, including:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055353Z" creationid="miura" creationdate="20261211T055353Z">
+        <seg>以下を含む下流のスキーマアーティファクトを生成する:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>personinfo.yaml:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T060007Z" creationid="miura" creationdate="20261211T060007Z">
+        <seg>personinfo.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>validation and linting of schemas</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261211T055417Z" creationid="miura" creationdate="20261211T055417Z">
+        <seg>スキーマの検証とリンティング</seg>
       </tuv>
     </tu>
 <!-- Alternative translations -->
