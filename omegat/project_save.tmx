@@ -258,6 +258,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>Embedded diagrams in documentation via `gen-doc`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072449Z" creationid="miura" creationdate="20261211T072449Z">
+        <seg>`gen-doc` によるドキュメントへの図の埋め込み</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>Example data file</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065745Z" creationid="miura" creationdate="20261211T065745Z">
@@ -297,6 +306,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054708Z" creationid="miura" creationdate="20261211T054708Z">
         <seg>データモデルの [OWLスキーマ](../generators/owl) へのエクスポート</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Extend the container object to include dataset-level metadata:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072510Z" creationid="miura" creationdate="20261211T072510Z">
+        <seg>コンテナオブジェクトを拡張して、データセットレベルのメタデータを含めるようにします：</seg>
       </tuv>
     </tu>
     <tu>
@@ -346,6 +364,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>For example, to generate a Mermaid ER diagram:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072454Z" creationid="miura" creationdate="20261211T072454Z">
+        <seg>たとえば、MermaidのER図を作成するには：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>For the purposes of this tutorial, the simplest setup is to use a virtual environment, and then install linkml:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055925Z" creationid="miura" creationdate="20261211T055925Z">
@@ -359,6 +386,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065544Z" creationid="miura" creationdate="20261211T065544Z">
         <seg>この目的のために、多値スロットを持つクラスを定義し、`range` を使用して収集したいオブジェクトの型を指定することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Further reading</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072618Z" creationid="miura" creationdate="20261211T072618Z">
+        <seg>参考文献</seg>
       </tuv>
     </tu>
     <tu>
@@ -702,6 +738,32 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Metamodel Specification</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072627Z" creationid="miura" creationdate="20261211T072627Z">
+        <seg>メタモデル仕様</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Modify the schema to allow multiple aliases</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072549Z" creationid="miura" creationdate="20261211T072549Z">
+        <seg>複数のエイリアスを許可するようにスキーマを変更します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Modify the test dataset to include multiple aliases for Clark Kent: "Superman" and "Man of Steel"</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072613Z" creationid="miura" creationdate="20261211T072613Z">
+        <seg>テストデータセットを修正し、クラーク・ケントの別名として「スーパーマン」と「マン・オブ・スティール」を含めるようにしてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>More complex data are also often hierarchical.</seg>
@@ -1021,6 +1083,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070008Z" creationid="miura" creationdate="20261211T070008Z">
         <seg>`Container` クラスには、3つの重要な特徴があります：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>The `gen-doc` command generates documentation with embedded Mermaid class diagrams automatically.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072505Z" creationid="miura" creationdate="20261211T072505Z">
+        <seg>`gen-doc` コマンドは、Mermaid クラス図が埋め込まれたドキュメントを自動的に生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1476,11 +1547,28 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>[Mermaid](../generators/erdiagram) diagrams via `gen-erdiagram`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072414Z" creationid="miura" creationdate="20261211T072414Z">
+        <seg>`gen-erdiagram` による [Mermaid](../generators/erdiagram) 図</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>[NMDC docs](https://microbiomedata.github.io/nmdc-schema/)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055432Z" creationid="miura" creationdate="20261211T055432Z">
         <seg>[NMDC docs](https://microbiomedata.github.io/nmdc-schema/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[PlantUML](https://plantuml.com/) diagrams via `gen-plantuml`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072441Z" creationid="miura" creationdate="20261211T072441Z">
+        <seg>`gen-plantuml`による[PlantUML](https://plantuml.com/) 図</seg>
       </tuv>
     </tu>
     <tu>
@@ -1507,6 +1595,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055542Z" creationid="miura" creationdate="20261211T055535Z">
         <seg>[schema-automator](https://github.com/linkml/schema-automator) は、既存の構造化および半構造化データソースからスキーマを自動生成します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>`description` of the dataset</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072522Z" creationid="miura" creationdate="20261211T072522Z">
+        <seg>データセットの`description`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>`name` of the dataset</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261211T072535Z" creationid="miura" creationdate="20261211T072535Z">
+        <seg>データセットの`name`</seg>
       </tuv>
     </tu>
     <tu>
