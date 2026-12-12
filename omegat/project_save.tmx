@@ -158,6 +158,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>**Interested in presenting?** Contact Sarah Gehrke on Slack and they can help get you on the schedule!</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130233Z" creationid="miura" creationdate="20261212T130233Z">
+        <seg>**プレゼンテーションに興味がありますか?** Slack の Sarah Gehrke に連絡すれば、スケジュールの調整をお手伝いします!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>**Introduction**: general background</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T014828Z" creationid="miura" creationdate="20261212T014828Z">
@@ -269,6 +278,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005134Z" creationid="miura" creationdate="20261212T005134Z">
         <seg>**誰がこれを実行できるか。** `core-team` のメンバーであれば誰でも、フォールバック承認を行うことができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**[Community Meeting Agenda](https://docs.google.com/document/d/1MStpDyh9LOZYJTjLtnpOsNYc3HaeU-bz0CHAI9xOjfQ/edit?tab=t.0#heading=h.6sqkx1xhumse)**: In this document you can find the Zoom link to join the monthly call along with other helpful content.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130241Z" creationid="miura" creationdate="20261212T130241Z">
+        <seg>**[コミュニティミーティングの議題](https://docs.google.com/document/d/1MStpDyh9LOZYJTjLtnpOsNYc3HaeU-bz0CHAI9xOjfQ/edit?tab=t.0#heading=h.6sqkx1xhumse)**:このドキュメントには月例会議に参加するためのZoomリンクやその他の役立つコンテンツが掲載されています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -451,6 +469,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Affiliation</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130055Z" creationid="miura" creationdate="20261212T130055Z">
+        <seg>所属</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Aim 1.</seg>
       </tuv>
@@ -482,6 +509,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004012Z" creationid="miura" creationdate="20261212T004012Z">
         <seg>すべての苦情については、審査および調査を行い、状況に応じて必要かつ適切と判断される対応をいたします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>All presenters, whether from academia, non-profit, or industry, share our **Open Science philosophy**.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130134Z" creationid="miura" creationdate="20261212T130134Z">
+        <seg>学術界、非営利団体、産業界のいずれの発表者も、私たちの**オープンサイエンスの理念**を共有しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -570,6 +606,23 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015147Z" creationid="miura" creationdate="20261212T015147Z">
         <seg>2023年3月27日時点で、LinkMLチームはメインのLinkMLリポジトリ(https://github.com/linkml/linkml)で296件以上のプルリクエストと312件のチケットを閉鎖しており、34人のアクティブな貢献者がおり、そのうち22人がコミュニティメンバーです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>As of 2026, find community calls on the [LinkML Youtube channel](https://www.youtube.com/@LinkML-org) to view anytime.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130309Z" creationid="miura" creationdate="20261212T130250Z">
+        <seg>2026年時点では、[LinkML YouTubeチャンネル](https://www.youtube.com/@LinkML-org)でいつでもコミュニティの会議をご覧いただけます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>At a minimum, this means all LinkML models and documentation shown during a Community Call must be openly accessible for anyone to view e.g. in a public repository.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130142Z" creationid="miura" creationdate="20261212T130142Z">
+        <seg>最低限、これはコミュニティコールで示されるすべてのLinkMLモデルやドキュメントが、公開リポジトリなどで誰でも閲覧できるよう公開されている必要があることを意味します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -870,10 +923,28 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Community Meeting updates are often shared in the **#linkml-community Slack channel**.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130243Z" creationid="miura" creationdate="20261212T130243Z">
+        <seg>コミュニティミーティングの更新情報は、**#linkml-communityのSlackチャンネル**でよく共有されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Community Meetings</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125959Z" creationid="miura" creationdate="20261212T125959Z">
         <seg>コミュニティミーティング</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Community Meetings are recorded and uploaded to our [YouTube channel](https://www.youtube.com/@LinkML-org).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130151Z" creationid="miura" creationdate="20261212T130151Z">
+        <seg>コミュニティミーティングは録画され、当サイトの[YouTubeチャンネル](https://www.youtube.com/@LinkML-org)にアップロードされます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2234,6 +2305,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Guidelines for presenting at a Community meeting</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130126Z" creationid="miura" creationdate="20261212T130126Z">
+        <seg>コミュニティ会議での発表に関するガイドライン</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Have a track record of **sustained, quality contributions** to the area in question, demonstrated over an extended period.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125501Z" creationid="miura" creationdate="20261212T125501Z">
@@ -2247,6 +2327,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030841Z" creationid="miura" creationdate="20261212T030841Z">
         <seg>非推奨クラスやスロットを別の YAML に含め、必要に応じて含める(例:ドキュメントや後方互換性のためなど)をデフォルトで含めない場合に役立ちます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Helpful links</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130235Z" creationid="miura" creationdate="20261212T130235Z">
+        <seg>役立つリンク</seg>
       </tuv>
     </tu>
     <tu>
@@ -2562,6 +2651,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125322Z" creationid="miura" creationdate="20261212T125322Z">
         <seg>まだ参加していない場合は、[投稿者階層](contributor-hierarchy.md)で参加方法を確認してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If you don't want your presentation posted online, it is the responsibility of the presenter to communicate that to the meeting organizers before your presentation.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130228Z" creationid="miura" creationdate="20261212T130228Z">
+        <seg>プレゼンテーションをオンラインに掲載したくない場合は、発表前に会議主催者にその旨を伝える責任があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2998,6 +3096,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070051Z" creationid="miura" creationdate="20261211T070051Z">
         <seg>後ほど、これらについてさらに詳しく見ていきます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Lawernce Berkeley National Laboratory</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130123Z" creationid="miura" creationdate="20261212T130123Z">
+        <seg>ローレンス・バークレー国立研究所</seg>
       </tuv>
     </tu>
     <tu>
@@ -3444,6 +3551,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010703Z" creationid="miura" creationdate="20261212T010703Z">
         <seg>注：現在、型情報を表示するには、独自の「object」型を宣言し、これを `rdf:type` にマッピングする必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Name</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130104Z" creationid="miura" creationdate="20261212T130052Z">
+        <seg>名前</seg>
       </tuv>
     </tu>
     <tu>
@@ -4786,6 +4901,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Slides will be shared and made publicly viewable unless there is an exception approved by the Core LinkML Developer team.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130209Z" creationid="miura" creationdate="20261212T130146Z">
+        <seg>スライドは、Core LinkML開発者チームによる例外承認がない限り、共有され一般公開に公開されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Slots and attributes</seg>
@@ -5529,6 +5652,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This is the default.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130224Z" creationid="miura" creationdate="20261212T130224Z">
+        <seg>これがデフォルトです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>This page only covers how LinkML uses it.</seg>
@@ -5657,6 +5789,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>To join the LinkML Slack workspace, fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130247Z" creationid="miura" creationdate="20261212T130247Z">
+        <seg>LinkML Slack ワークスペースに参加するには、この[フォーム](https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog)にご記入ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>To make this policy effective in GitHub's UI, an [admin](contributor-hierarchy.md) may temporarily remove the CODEOWNER requirement for a specific PR once the month has elapsed, or the policy may be encoded in a bot in the future.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125005Z" creationid="miura" creationdate="20261212T125005Z">
@@ -5751,6 +5892,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030909Z" creationid="miura" creationdate="20261212T030909Z">
         <seg>クラスドキュメントページでレンダリングするUML図の種類。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>University of North Carolina at Chapel Hill</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130112Z" creationid="miura" creationdate="20261212T130112Z">
+        <seg>ノースカロライナ大学チャペルヒル校</seg>
       </tuv>
     </tu>
     <tu>
@@ -6635,6 +6785,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>[Corey Cox](https://tislab.org/members/corey-cox.html)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130118Z" creationid="miura" creationdate="20261212T130118Z">
+        <seg>[Corey Cox](https://tislab.org/members/corey-cox.html)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">TM:[generic]</prop>
       <tuv xml:lang="en">
         <seg>[DataHarmonizer](https://github.com/Public-Health-Bioinformatics/DataHarmonizer) is a ontology-based curation tool that is being adapter to LinkML</seg>
@@ -6676,6 +6834,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005213Z" creationid="miura" creationdate="20261212T005213Z">
         <seg>[JSON-LD Context](../generators/jsonld-context)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[Kevin Schaper](https://tislab.org/members/kevin-schaper.html)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130114Z" creationid="miura" creationdate="20261212T130114Z">
+        <seg>[Kevin Schaper](https://tislab.org/members/kevin-schaper.html)</seg>
       </tuv>
     </tu>
     <tu>
@@ -6788,6 +6954,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>[Sarah Gehrke](https://tislab.org/members/sarah-gehrke.html)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130109Z" creationid="miura" creationdate="20261212T130109Z">
+        <seg>[Sarah Gehrke](https://tislab.org/members/sarah-gehrke.html)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>[SchemaSheets](https://linkml.io/schemasheets/) converts between spreadsheets and schemas</seg>
@@ -6810,6 +6984,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005214Z" creationid="miura" creationdate="20261212T005214Z">
         <seg>[ShEx](../generators/shex)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[Sierra Moxon](https://berkeleybop.org/people/sierra-moxon/)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130120Z" creationid="miura" creationdate="20261212T130120Z">
+        <seg>[Sierra Moxon](https://berkeleybop.org/people/sierra-moxon/)</seg>
       </tuv>
     </tu>
     <tu>
