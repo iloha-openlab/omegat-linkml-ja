@@ -16,6 +16,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>(1) Multilingual support; (2) ID handling; (3) Likert enumerations</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130702Z" creationid="miura" creationdate="20261212T130702Z">
+        <seg>(1) 多言語サポート;(2) IDの取り扱い;(3) リッカート列挙</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>(and yes, because LinkML is self-describing, we also talk about metamodel slots)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010910Z" creationid="miura" creationdate="20261212T010910Z">
@@ -176,6 +185,24 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>**LinkedIn group**: `join &lt;https://www.linkedin.com/groups/14303246/&gt;`_</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130922Z" creationid="miura" creationdate="20261212T130922Z">
+        <seg>**LinkedInグループ**:「&lt;https://www.linkedin.com/groups/14303246/&gt;に参加」_</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Mailing list**: This is low traffic; this list is mainly used to share a periodic newsletter that includes current developments and upcoming workshops or meeting opportunities.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130909Z" creationid="miura" creationdate="20261212T130909Z">
+        <seg>**メーリングリスト**:これはトラフィックが少ないものです。このリストは主に、最新の動向や今後のワークショップやミーティングの機会を含む定期ニュースレターを共有するために使用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>**Mapping**: Serializing and deserializing instance data to dictionary and graph representations.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T014859Z" creationid="miura" creationdate="20261212T014859Z">
@@ -246,6 +273,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Slack**: `Submit this form to join &lt;https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog&gt;`_</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130920Z" creationid="miura" creationdate="20261212T130920Z">
+        <seg>**Slack**: 『参加するにはこのフォームを送信&lt;https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog&gt;』_</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>**Supplement RM1HG010860 - 03S1** **PI: Christopher J. Mungall, LBNL**</seg>
       </tuv>
@@ -308,6 +344,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>-</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130800Z" creationid="miura" creationdate="20261212T130800Z">
+        <seg>-</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>- enum.go.jinja</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T121808Z" creationid="miura" creationdate="20261212T121808Z">
@@ -356,6 +400,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>2025</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130644Z" creationid="miura" creationdate="20261212T130644Z">
+        <seg>2025</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg><bpt i="1" x="1">&lt;g1&gt;</bpt>linkml<ept i="1">&lt;/g1&gt;</ept></seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034258Z" creationid="miura" creationdate="20261210T034258Z">
@@ -387,6 +439,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004852Z" creationid="miura" creationdate="20261212T004852Z">
         <seg>PRの対応が遅れることが分かっている共同所有者（多忙、休暇中、リリース直前の繁忙期など）は、その旨をPRの中で明記し、より長い猶予期間を提案することが求められます。重要なのはコミュニケーションを絶やさないことであり、沈黙することではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>A LinkML-based metadata framework for the Open Microscopy Metadata model to enable easy extension, data exchange with instrument manufacturers, and integration with related models.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130726Z" creationid="miura" creationdate="20261212T130726Z">
+        <seg>Open Microscopy Metadata モデル向けのLinkMLベースのメタデータフレームワークで、機器メーカーとの簡単な拡張、データ交換、関連モデルとの統合を可能にします。</seg>
       </tuv>
     </tu>
     <tu>
@@ -457,6 +518,23 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012415Z" creationid="miura" creationdate="20261212T012415Z">
         <seg>ActiveRecord (Ruby)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Adam Graefe</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130632Z" creationid="miura" creationdate="20261212T130632Z">
+        <seg>Adam Graefe</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Adapting existing RAiD service implementation with LinkML - Generating artefacts for initialization.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130712Z" creationid="miura" creationdate="20261212T130712Z">
+        <seg>LinkMLを用いた既存のRAiDサービス実装の適応 - 初期化のためのアーティファクト生成。</seg>
       </tuv>
     </tu>
     <tu>
@@ -605,6 +683,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130434Z" creationid="miura" creationdate="20261212T130434Z">
         <seg>Anh Nguyet Vu</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Anson Parker</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130748Z" creationid="miura" creationdate="20261212T130748Z">
+        <seg>Anson Parker</seg>
       </tuv>
     </tu>
     <tu>
@@ -884,6 +970,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Caterina Strambio De Castillia</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130723Z" creationid="miura" creationdate="20261212T130723Z">
+        <seg>Caterina Strambio De Castillia</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Change objects and diffs</seg>
@@ -1099,6 +1193,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Corey Cox</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130716Z" creationid="miura" creationdate="20261212T130716Z">
+        <seg>Corey Cox</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Cory Levinson</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130523Z" creationid="miura" creationdate="20261212T130523Z">
@@ -1209,6 +1311,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130558Z" creationid="miura" creationdate="20261212T130558Z">
         <seg>Damien Goutte-Gattat</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Damion Dooley</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130809Z" creationid="miura" creationdate="20261212T130809Z">
+        <seg>Damion Dooley</seg>
       </tuv>
     </tu>
     <tu>
@@ -1662,6 +1772,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>February 20, 2025</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130816Z" creationid="miura" creationdate="20261212T130816Z">
+        <seg>February 20, 2025</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>First compile to jsonschema.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010333Z" creationid="miura" creationdate="20261212T010243Z">
@@ -1790,6 +1908,23 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T031223Z" creationid="miura" creationdate="20261212T031223Z">
         <seg>基盤となる``DataframeGenerator``(およびメタモデルをマテリア化するためのSchemaLoader)に転送され、 ``gen-pandera`` は他のすべてのLinkMLジェネレーターCLIが受け付けるのと同じフラグを受け付けます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Frank Dekervel</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130727Z" creationid="miura" creationdate="20261212T130727Z">
+        <seg>Frank Dekervel</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>From spreadsheet to validated data entry: Vibe coding LinkML Schema and GH Pages Data Harmonizer Instance</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130656Z" creationid="miura" creationdate="20261212T130656Z">
+        <seg>スプレッドシートから検証済みデータ入力まで:Vibeコーディング、LinkMLスキーマおよびGH Pagesデータハーモナイザーインスタンス</seg>
       </tuv>
     </tu>
     <tu>
@@ -2295,6 +2430,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010443Z" creationid="miura" creationdate="20261212T010443Z">
         <seg>ジェネレーター:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Get Involved</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130827Z" creationid="miura" creationdate="20261212T130827Z">
+        <seg>参加しよう</seg>
       </tuv>
     </tu>
     <tu>
@@ -3046,6 +3190,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Interactive Visualization of a LinkML Schema: The BioData Catalyst Harmonized Model Explorer</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130652Z" creationid="miura" creationdate="20261212T130652Z">
+        <seg>LinkMLスキーマのインタラクティブビジュアライゼーション:BioData Catalyst調和モデルエクスプローラー</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>It does not grant write access, does not bypass branch protection rules, and does not alter the CODEOWNERS file itself.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T124812Z" creationid="miura" creationdate="20261212T124812Z">
@@ -3107,10 +3260,26 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Joonas Kesäniemi</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130709Z" creationid="miura" creationdate="20261212T130709Z">
+        <seg>Joonas Kesäniemi</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Joshua Send</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130536Z" creationid="miura" creationdate="20261212T130536Z">
         <seg>Joshua Send</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>June 20, 2025</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130742Z" creationid="miura" creationdate="20261212T130742Z">
+        <seg>June 20, 2025</seg>
       </tuv>
     </tu>
     <tu>
@@ -3218,6 +3387,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Learn about ways to get involved with the LinkML community.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130912Z" creationid="miura" creationdate="20261212T130912Z">
+        <seg>LinkMLコミュニティに参加する方法について学びましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Let's create an example data file.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060116Z" creationid="miura" creationdate="20261211T060116Z">
@@ -3294,6 +3472,23 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T011156Z" creationid="miura" creationdate="20261212T011156Z">
         <seg>JSONスキーマを見てみましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Lex Jansen</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130736Z" creationid="miura" creationdate="20261212T130736Z">
+        <seg>Lex Jansen</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Lexipedia + Merging legal ontologies</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130804Z" creationid="miura" creationdate="20261212T130804Z">
+        <seg>Lexipedia + 法的オントロジーの統合</seg>
       </tuv>
     </tu>
     <tu>
@@ -3392,6 +3587,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054747Z" creationid="miura" creationdate="20261211T054747Z">
         <seg>LinkMLには[既存のフレームワーク用の多数の異なるジェネレーター](../generators/index)があり、LinkMLスキーマを他のフレームワークに変換することを可能にします:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>LinkML in Rust</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130732Z" creationid="miura" creationdate="20261212T130732Z">
+        <seg>Rust における LinkML</seg>
       </tuv>
     </tu>
     <tu>
@@ -3554,12 +3758,37 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Marco Mesiti &amp; Emanuele Cavalleri</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130818Z" creationid="miura" creationdate="20261212T130818Z">
+        <seg>Marco Mesiti &amp; Emanuele Cavalleri</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Markdown-data-dictionary generator with Vlad Korolev</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130638Z" creationid="miura" creationdate="20261212T130638Z">
+        <seg>Vlad Korolev を用いた Markdown-data-dictionary generator</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Marking one class to serve as the root of the tree (as "container" of the other classes) is especially important when serializing and deserializing data.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065732Z" creationid="miura" creationdate="20261211T065732Z">
         <seg>あるクラスをツリーのルート（他のクラスの「コンテナ」として）に指定することは、データのシリアライズやデシリアライズを行う際に特に重要です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Matt Diller</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130744Z" creationid="miura" creationdate="20261212T130744Z">
+        <seg>Matt Diller</seg>
       </tuv>
     </tu>
     <tu>
@@ -3586,6 +3815,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T031011Z" creationid="miura" creationdate="20261212T031011Z">
         <seg>最大ホップ数</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>May 15, 2025</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130807Z" creationid="miura" creationdate="20261212T130807Z">
+        <seg>May 15, 2025</seg>
       </tuv>
     </tu>
     <tu>
@@ -3789,6 +4026,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065346Z" creationid="miura" creationdate="20261211T065346Z">
         <seg>次へ:データの収集</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Nico Matentzoglu</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130623Z" creationid="miura" creationdate="20261212T130623Z">
+        <seg>Nico Matentzoglu</seg>
       </tuv>
     </tu>
     <tu>
@@ -4693,6 +4938,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Recent developments in DataHarmonizer</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130811Z" creationid="miura" creationdate="20261212T130811Z">
+        <seg>DataHarmonizerの最近の動向</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Recording</seg>
       </tuv>
@@ -4871,6 +5125,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125514Z" creationid="miura" creationdate="20261212T125514Z">
         <seg>スキーマ開発者ガイド</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>SchemaLink demo / Q&amp;A</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130821Z" creationid="miura" creationdate="20261212T130821Z">
+        <seg>SchemaLink デモ / Q&amp;A</seg>
       </tuv>
     </tu>
     <tu>
@@ -5118,6 +5381,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Sigfried Gold</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130649Z" creationid="miura" creationdate="20261212T130649Z">
+        <seg>Sigfried Gold</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Since the context is embedded within the JSON-LD document, only the boolean instance attributes are formally supported, e.g. "output" and "base" are not applicable.</seg>
@@ -5261,6 +5532,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T124423Z" creationid="miura" creationdate="20261212T124423Z">
         <seg>テンプレート化されたOWL生成</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The Data Model-Based Ingestion Pipeline Pilot: [dm-bip](https://github.com/linkml/dm-bip)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130718Z" creationid="miura" creationdate="20261212T130718Z">
+        <seg>データモデルベースの取り込みパイプラインパイロット: [dm-bip](https://github.com/linkml/dm-bip)</seg>
       </tuv>
     </tu>
     <tu>
@@ -7048,6 +7328,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[August 21, 2025](https://docs.google.com/presentation/d/1RRDVeAAup3DCOR4vxPi4Mv6dL54dCDKJDcGvhd6II1s/edit)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130721Z" creationid="miura" creationdate="20261212T130721Z">
+        <seg>[August 21, 2025](https://docs.google.com/presentation/d/1RRDVeAAup3DCOR4vxPi4Mv6dL54dCDKJDcGvhd6II1s/edit)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[Biolink Model docs](https://biolink.github.io/biolink-model/)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055440Z" creationid="miura" creationdate="20261211T055440Z">
@@ -7060,6 +7348,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055438Z" creationid="miura" creationdate="20261211T055438Z">
         <seg>[CCDH Model docs](https://cancerdhc.github.io/ccdhmodel)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[Common Data Element Development for Myositis](https://docs.google.com/presentation/d/1AkQqGl0sR5qXuEpYhyVviRfU9lrMbfV2/edit?slide=id.p1#slide=id.p1)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130747Z" creationid="miura" creationdate="20261212T130747Z">
+        <seg>[筋炎の共通データ要素開発](https://docs.google.com/presentation/d/1AkQqGl0sR5qXuEpYhyVviRfU9lrMbfV2/edit?slide=id.p1#slide=id.p1)</seg>
       </tuv>
     </tu>
     <tu>
@@ -7150,12 +7447,28 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>[January 15, 2026](https://docs.google.com/presentation/d/1ed5P1BsAylCiifEw6ATHmnNY24j91mViK62oZKcVYyo/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130630Z" creationid="miura" creationdate="20261212T130630Z">
+        <seg>[January 15, 2026](https://docs.google.com/presentation/d/1ed5P1BsAylCiifEw6ATHmnNY24j91mViK62oZKcVYyo/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>[July 16, 2026](https://docs.google.com/presentation/d/1A05qfTbmI8RXyvoBSplpjSU9e4OP6BlIKJvQ1-eWhGw/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130417Z" creationid="miura" creationdate="20261212T130417Z">
         <seg>[2026年7月16日](https://docs.google.com/presentation/d/1A05qfTbmI8RXyvoBSplpjSU9e4OP6BlIKJvQ1-eWhGw/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[July 17, 2025](https://docs.google.com/presentation/d/1Mkjjnf07cOwbp0UMO2yoHB2Yx3cd0uuLYB6S63Mm5X0/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130735Z" creationid="miura" creationdate="20261212T130735Z">
+        <seg>[July 17, 2025](https://docs.google.com/presentation/d/1Mkjjnf07cOwbp0UMO2yoHB2Yx3cd0uuLYB6S63Mm5X0/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
       </tuv>
     </tu>
     <tu>
@@ -7198,6 +7511,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130534Z" creationid="miura" creationdate="20261212T130534Z">
         <seg>[IBMにおけるAIガバナンスのためのLinkML](https://ibm.github.io/ai-atlas-nexus/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[LinkML in Rare Diseases: Ontology-Based Interoperability for Clinical Registries and Analysis](https://docs.google.com/presentation/d/1Zeme_WzQOMyyMjHkx5UIkvZMyTIzDVHy/edit?usp=sharing&amp;ouid=113016219988110049925&amp;rtpof=true&amp;sd=true)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130636Z" creationid="miura" creationdate="20261212T130636Z">
+        <seg>[LinkML in Rare Diseases: Ontology-Based Interoperability for Clinical Registries and Analysis](https://docs.google.com/presentation/d/1Zeme_WzQOMyyMjHkx5UIkvZMyTIzDVHy/edit?usp=sharing&amp;ouid=113016219988110049925&amp;rtpof=true&amp;sd=true)</seg>
       </tuv>
     </tu>
     <tu>
@@ -7244,6 +7565,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[Modeling at CDISC with LinkML](https://drive.google.com/file/d/1wQd-PchoKUC7XPjOLMIgwnyC2LoH7pUv/view?usp=sharing)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130739Z" creationid="miura" creationdate="20261212T130739Z">
+        <seg>[LinkMLを用いたCDISCでのモデリング](https://drive.google.com/file/d/1wQd-PchoKUC7XPjOLMIgwnyC2LoH7pUv/view?usp=sharing)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>[NMDC docs](https://microbiomedata.github.io/nmdc-schema/)</seg>
       </tuv>
@@ -7260,12 +7590,28 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>[November 20, 2025](https://docs.google.com/presentation/d/1WL35y7Ok4IgTMylOvvKPi1CoVDeYEsJUAUDExx3foJA/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130647Z" creationid="miura" creationdate="20261212T130647Z">
+        <seg>[November 20, 2025](https://docs.google.com/presentation/d/1WL35y7Ok4IgTMylOvvKPi1CoVDeYEsJUAUDExx3foJA/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>[OAK](https://incatools.github.io/ontology-access-kit/) is a Python library for accessing ontologies and vocabularies</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125936Z" creationid="miura" creationdate="20261212T125936Z">
         <seg>[OAK](https://incatools.github.io/ontology-access-kit/)は、オントロジーや語彙にアクセスするためのPythonライブラリです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[October 16, 2025](https://docs.google.com/presentation/d/1n_UvJ7dMieaENLFNrPlgoTpUlgQg0axQS1BTyrXxBo0/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130659Z" creationid="miura" creationdate="20261212T130659Z">
+        <seg>[October 16, 2025](https://docs.google.com/presentation/d/1n_UvJ7dMieaENLFNrPlgoTpUlgQg0axQS1BTyrXxBo0/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
       </tuv>
     </tu>
     <tu>
@@ -7362,6 +7708,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[September 18, 2025](https://docs.google.com/presentation/d/1fVYxth4vROhAc-GuU6mx99sdSH-UekjdXqZZHGm9y5w/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130707Z" creationid="miura" creationdate="20261212T130707Z">
+        <seg>[September 18, 2025](https://docs.google.com/presentation/d/1fVYxth4vROhAc-GuU6mx99sdSH-UekjdXqZZHGm9y5w/edit?slide=id.g36e69bd970c_1_50#slide=id.g36e69bd970c_1_50)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[ShEx](../generators/shex)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005214Z" creationid="miura" creationdate="20261212T005214Z">
@@ -7374,6 +7728,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130120Z" creationid="miura" creationdate="20261212T130120Z">
         <seg>[Sierra Moxon](https://berkeleybop.org/people/sierra-moxon/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[The LinkML Community Governance &amp; Community Discussion](https://drive.google.com/file/d/1s2Fslc2pN6ig2-TDkdtzjtBKa5z1oFqC/view?usp=sharing)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130626Z" creationid="miura" creationdate="20261212T130626Z">
+        <seg>[The LinkML コミュニティガバナンスおよびコミュニティディスカッション](https://drive.google.com/file/d/1s2Fslc2pN6ig2-TDkdtzjtBKa5z1oFqC/view?usp=sharing)</seg>
       </tuv>
     </tu>
     <tu>
@@ -7499,6 +7862,54 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[link](https://drive.google.com/drive/folders/1Jbqzx2vaouCf2GAeyHgzdmrPY0oVnTyp?usp=drive_link)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130740Z" creationid="miura" creationdate="20261212T130740Z">
+        <seg>[link](https://drive.google.com/drive/folders/1Jbqzx2vaouCf2GAeyHgzdmrPY0oVnTyp?usp=drive_link)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[link](https://drive.google.com/drive/folders/1KTsiDrATf6bywXqFohByoMrn5mPddbI8)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130706Z" creationid="miura" creationdate="20261212T130706Z">
+        <seg>[link](https://drive.google.com/drive/folders/1KTsiDrATf6bywXqFohByoMrn5mPddbI8)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[link](https://drive.google.com/drive/folders/1UZvmcDNeZHGSojfhZDyq7__geo7Al3-6?usp=drive_link)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130823Z" creationid="miura" creationdate="20261212T130823Z">
+        <seg>[link](https://drive.google.com/drive/folders/1UZvmcDNeZHGSojfhZDyq7__geo7Al3-6?usp=drive_link)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[link](https://drive.google.com/drive/folders/1X5uLV1NG3n7XoYJ0SwQyB93OPvI9bWSx)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130733Z" creationid="miura" creationdate="20261212T130733Z">
+        <seg>[link](https://drive.google.com/drive/folders/1X5uLV1NG3n7XoYJ0SwQyB93OPvI9bWSx)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[link](https://drive.google.com/drive/folders/1kW5Ox8v1IaRMZp0Qt7EyyVBDzc3GhaOC)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130657Z" creationid="miura" creationdate="20261212T130657Z">
+        <seg>[link](https://drive.google.com/drive/folders/1kW5Ox8v1IaRMZp0Qt7EyyVBDzc3GhaOC)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[link](https://drive.google.com/drive/folders/1xEndy1tMwW9k7QN-N4pFVHpoaoucNlYc)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130719Z" creationid="miura" creationdate="20261212T130719Z">
+        <seg>[link](https://drive.google.com/drive/folders/1xEndy1tMwW9k7QN-N4pFVHpoaoucNlYc)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[link](https://youtu.be/6B02yS7doKc?si=g01aFrQdhSSEz02t)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130428Z" creationid="miura" creationdate="20261212T130428Z">
@@ -7519,6 +7930,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130355Z" creationid="miura" creationdate="20261212T130355Z">
         <seg>[link](https://youtu.be/AKq8pGpG_Cc?si=3-ocBcW2RFK8YZW8)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[link](https://youtu.be/EOYypShdKdw?si=YxlnWwsWdoWuWw3y)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130628Z" creationid="miura" creationdate="20261212T130628Z">
+        <seg>[link](https://youtu.be/EOYypShdKdw?si=YxlnWwsWdoWuWw3y)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[link](https://youtu.be/HxGktw97Efo?si=UVgWNYXNcFF15rHk)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130640Z" creationid="miura" creationdate="20261212T130640Z">
+        <seg>[link](https://youtu.be/HxGktw97Efo?si=UVgWNYXNcFF15rHk)</seg>
       </tuv>
     </tu>
     <tu>
@@ -7760,6 +8187,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012615Z" creationid="miura" creationdate="20261212T012615Z">
         <seg>`LINKML_LOG__DIR`)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>`Sign up &lt;https://groups.google.com/g/linkml-community&gt;`_</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130917Z" creationid="miura" creationdate="20261212T130917Z">
+        <seg>『登録しよう&lt;https://groups.google.com/g/linkml-community&gt;』_</seg>
       </tuv>
     </tu>
     <tu>
@@ -8255,6 +8691,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055359Z" creationid="miura" creationdate="20261211T055359Z">
         <seg>ドキュメントおよび静的サイト</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>documentation, and validation</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130714Z" creationid="miura" creationdate="20261212T130714Z">
+        <seg>ドキュメント作成および検証</seg>
       </tuv>
     </tu>
     <tu>
