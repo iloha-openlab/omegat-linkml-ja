@@ -1634,12 +1634,11 @@
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Keys in `toml` or `yaml` files do not have a dunder separator because they can represent the nesting directly (see examples below)</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012619Z" creationid="miura" creationdate="20261212T012619Z">
-        <seg>'toml' または 'yaml' ファイル内のキーには dunder セパレーターがありません。なぜなら、入れ子を直接表現できるためです(下記の例を参照)</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014358Z" creationid="miura" creationdate="20261212T012619Z">
+        <seg>`toml`  または `yaml`ファイル内のキーには dunder セパレーターがありません。なぜなら、入れ子を直接表現できるためです(下記の例を参照)</seg>
       </tuv>
     </tu>
     <tu>
@@ -4984,12 +4983,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>the default values in the {class}`~linkml.utils.config.GlobalConfig` model</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012543Z" creationid="miura" creationdate="20261212T012543Z">
-        <seg>{class}'~linkml.utils.config.GlobalConfig' モデルのデフォルト値</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014436Z" creationid="miura" creationdate="20261212T012543Z">
+        <seg> {class}`~linkml.utils.config.GlobalConfig` モデルのデフォルト値</seg>
       </tuv>
     </tu>
     <tu>
