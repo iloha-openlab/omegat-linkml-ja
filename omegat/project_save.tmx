@@ -255,6 +255,46 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>- enum.go.jinja</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121808Z" creationid="miura" creationdate="20261212T121808Z">
+        <seg>- enum.go.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>- field.go.jinja</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121806Z" creationid="miura" creationdate="20261212T121806Z">
+        <seg>- field.go.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>- imports.go.jinja</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121809Z" creationid="miura" creationdate="20261212T121809Z">
+        <seg>- imports.go.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>- module.go.jinja</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121802Z" creationid="miura" creationdate="20261212T121802Z">
+        <seg>- module.go.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>- struct.go.jinja</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121805Z" creationid="miura" creationdate="20261212T121805Z">
+        <seg>- struct.go.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>.env file</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012759Z" creationid="miura" creationdate="20261212T012742Z">
@@ -504,6 +544,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015027Z" creationid="miura" creationdate="20261212T015027Z">
         <seg>LinkML オーガニゼーション(https://github.com/linkml)で過去1年間に大幅に更新された補助ツールには、82件のマージ済みプルリクエストを持つlinkml_runtime(https://github.com/linkml/linkml-runtime)、61件のマージ済みプルリクエストを持つlinkml_model(https://github.com/linkml/linkml-model)、および23件のマージ済みプルリクエストを持つスキーマシート(https://github.com/linkml/schemasheets)があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Available templates to override:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121757Z" creationid="miura" creationdate="20261212T121757Z">
+        <seg>上書き可能なテンプレート:</seg>
       </tuv>
     </tu>
     <tu>
@@ -875,6 +924,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T011210Z" creationid="miura" creationdate="20261212T011210Z">
         <seg>クラスにおけるスロットのカスタマイズ：スロットの使用方法</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>DEPRECATED alias for --package</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121853Z" creationid="miura" creationdate="20261212T121853Z">
+        <seg>DEPRECATED alias for --package</seg>
       </tuv>
     </tu>
     <tu>
@@ -1391,6 +1448,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate GOLR representation of a LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121911Z" creationid="miura" creationdate="20261212T121911Z">
+        <seg>LinkMLモデルのGOLR表現を生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Generate GOLR representation of a LinkML...</seg>
       </tuv>
@@ -1628,11 +1694,28 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate graphql representation of a LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121935Z" creationid="miura" creationdate="20261212T121935Z">
+        <seg>LinkML モデルの graphql 表現を生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Generate graphql representation of a...</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T023708Z" creationid="miura" creationdate="20261212T023432Z">
         <seg>LinkMLモデルからGraphQL表現を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate graphviz representations of the LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121959Z" creationid="miura" creationdate="20261212T121959Z">
+        <seg>LinkMLモデルのgraphviz表現を生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -1657,6 +1740,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T025407Z" creationid="miura" creationdate="20261212T025407Z">
         <seg>LinkMLモデルからjsonld @context定義を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate named Go types for parent slots with is_a children for type safety.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121814Z" creationid="miura" creationdate="20261212T121814Z">
+        <seg>タイプ安全性のために親スロットにis_a子を持つ名前付きGoタイプを生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2410,6 +2502,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012638Z" creationid="miura" creationdate="20261212T012638Z">
         <seg>キーは大文字・小文字を区別せず、つまりこれらは同等です::</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Keys are this command's own option names with dashes as underscores; explicit command-line options always take precedence over the config file.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121842Z" creationid="miura" creationdate="20261212T121842Z">
+        <seg>キーはこのコマンド固有のオプション名で、ダッシュは下線に使われます。明示的なコマンドラインオプションは常に設定ファイルより優先されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3210,6 +3311,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Optional jinja2 template directory to use for Go code generation.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121742Z" creationid="miura" creationdate="20261212T121742Z">
+        <seg>Goコード生成に使うためのオプションのjinja2テンプレートディレクトリ。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Optional jinja2 template directory within module (not used with --package)</seg>
       </tuv>
@@ -3325,6 +3435,24 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Output directory</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121914Z" creationid="miura" creationdate="20261212T121914Z">
+        <seg>出力ディレクトリ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Output directory - if supplied, a graph per class will be generated</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122004Z" creationid="miura" creationdate="20261212T122004Z">
+        <seg>出力ディレクトリ - 指定があれば、クラスごとにグラフが生成されます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Output format</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030437Z" creationid="miura" creationdate="20261212T030437Z">
@@ -3347,6 +3475,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060103Z" creationid="miura" creationdate="20261211T060103Z">
         <seg>アウトプット:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Override the Go package name (default: derived from schema name)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121901Z" creationid="miura" creationdate="20261212T121901Z">
+        <seg>Go パッケージ名を上書きします(デフォルト:スキーマ名から派生)</seg>
       </tuv>
     </tu>
     <tu>
@@ -3445,6 +3582,23 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012240Z" creationid="miura" creationdate="20261212T012240Z">
         <seg>パート9:SQLデータベースの操作</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Pass a directory containing templates with the same name as any of the default GolangTemplateModel templates to override them.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121750Z" creationid="miura" creationdate="20261212T121750Z">
+        <seg>デフォルトのGolangTemplateModelテンプレートと同じ名前のテンプレートを含むディレクトリを渡して、それらを上書きします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Path to a YAML config file supplying defaults under 'generator_args: {golang: {package: ...}}'.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121838Z" creationid="miura" creationdate="20261212T121838Z">
+        <seg> 'generator_args: {golang: {package: ...}}'の下にデフォルトを提供する YAML 設定ファイルのパス。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4028,6 +4182,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Sort structs and enums alphabetically for deterministic output.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121820Z" creationid="miura" creationdate="20261212T121820Z">
+        <seg>決定論的な出力のために構造体と列挙型をアルファベット順にソートします。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Sources</seg>
       </tuv>
@@ -4084,6 +4247,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030620Z" creationid="miura" creationdate="20261212T030620Z">
         <seg>この指定が --log_level より優先されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Target file -- if supplied, one large graph will be generated</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122030Z" creationid="miura" creationdate="20261212T122015Z">
+        <seg>ターゲットファイル ― 指定されれば、大きなグラフが1つ生成されます</seg>
       </tuv>
     </tu>
     <tu>
@@ -4333,6 +4504,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005034Z" creationid="miura" creationdate="20261212T005034Z">
         <seg>以下のフォールバックは、CODEOWNER が指定されているすべてのパスに適用されます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The given directory will be searched for matching templates, and use the default templates as a fallback if an override is not found.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121754Z" creationid="miura" creationdate="20261212T121754Z">
+        <seg>指定されたディレクトリは一致するテンプレートを検索し、オーバーライドが見つからない場合はデフォルトのテンプレートをバックアップとして使用します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4774,6 +4954,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Treat warnings about invalid names or schema elements as errors.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121941Z" creationid="miura" creationdate="20261212T121941Z">
+        <seg>無効な名前やスキーマ要素に関する警告はエラーとして扱います。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Trolling, insulting/derogatory comments, and personal or political attacks</seg>
@@ -4861,6 +5050,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012425Z" creationid="miura" creationdate="20261212T012425Z">
         <seg>LinkMLではORMの使用は完全に任意ですが、リレーショナルデータベース管理システム(RDBMS)を使用している場合は有用かもしれません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Use pointer types for optional primitives so omitempty only triggers on nil.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121817Z" creationid="miura" creationdate="20261212T121817Z">
+        <seg>オプションのプリミティブにはポインタータイプを使い、Omitemptyはゼロでしかトリガーしません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5919,6 +6117,38 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>``'go'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121904Z" creationid="miura" creationdate="20261212T121904Z">
+        <seg>``'go'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>``'golr'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121917Z" creationid="miura" creationdate="20261212T121917Z">
+        <seg>``'golr'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>``'golr-views'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121915Z" creationid="miura" creationdate="20261212T121915Z">
+        <seg>``'golr-views'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>``'graphql'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121943Z" creationid="miura" creationdate="20261212T121943Z">
+        <seg>``'graphql'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>``'index'``</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030949Z" creationid="miura" creationdate="20261212T030949Z">
@@ -5939,6 +6169,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030904Z" creationid="miura" creationdate="20261212T030904Z">
         <seg>``'name'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>``'png'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122017Z" creationid="miura" creationdate="20261212T122017Z">
+        <seg>``'png'``</seg>
       </tuv>
     </tu>
     <tu>
@@ -6343,6 +6581,30 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>go | golang</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121906Z" creationid="miura" creationdate="20261212T121906Z">
+        <seg>go | golang</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>golr</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121920Z" creationid="miura" creationdate="20261212T121920Z">
+        <seg>golr</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>graphql</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T121946Z" creationid="miura" creationdate="20261212T121946Z">
+        <seg>graphql</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>how to generate JSON-Schema, for use in JSON validation</seg>
@@ -6613,6 +6875,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060007Z" creationid="miura" creationdate="20261211T060007Z">
         <seg>personinfo.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>png | bmp | canon | cgimage | cmap | cmapx | cmapx_np | dot | dot_json | eps | exr | fig | gd | gd2 | gif | gtk | gv | ico | imap | imap_np | ismap | jp2 | jpe | jpeg | jpg | json | json0 | pct | pdf | pic | pict | plain | plain-ext | png | pov | ps | ps2 | psd | sgi | svg | svg_inline | svgz | tga | tif | tiff | tk | vml | vmlz | vrml | wbmp | webp | x11 | xdot | xdot1.2 | xdot1.4 | xdot_json | xlib</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122019Z" creationid="miura" creationdate="20261212T122019Z">
+        <seg>png | bmp | canon | cgimage | cmap | cmapx | cmapx_np | dot | dot_json | eps | exr | fig | gd | gd2 | gif | gtk | gv | ico | imap | imap_np | ismap | jp2 | jpe | jpeg | jpg | json | json0 | pct | pdf | pic | pict | plain | plain-ext | png | pov | ps | ps2 | psd | sgi | svg | svg_inline | svgz | tga | tif | tiff | tk | vml | vmlz | vrml | wbmp | webp | x11 | xdot | xdot1.2 | xdot1.4 | xdot_json | xlib</seg>
       </tuv>
     </tu>
     <tu>
