@@ -1272,6 +1272,22 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Generate Excel representation of a LinkML...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023424Z" creationid="miura" creationdate="20261212T020421Z">
+        <seg>LinkMLの定義のExcel表現を生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate Pandera classes to represent a...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020448Z" creationid="miura" creationdate="20261212T020448Z">
+        <seg>指定の定義からPandera クラスを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Generate [SQL Schemas](../generators/sqltable) or  [SQL Alchemy](../generators/sqlalchemy) for use with relational databases and validate your database with [SQL Validation](../generators/sqlvalidation)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054852Z" creationid="miura" creationdate="20261211T054836Z">
