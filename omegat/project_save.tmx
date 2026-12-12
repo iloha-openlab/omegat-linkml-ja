@@ -1242,6 +1242,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Arguably, the IEDB stores only metadata, and the raw data can be found in the original journal article, typically in the form of figures or tables that follow no specific convention._</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132535Z" creationid="miura" creationdate="20261212T132535Z">
+        <seg>議論の余地はありますが、IEDBはメタデータのみを保存しており、生データは元のジャーナル論文に掲載されており、通常は特定のconvention._に続く図や表の形で見られます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Arguments</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015347Z" creationid="miura" creationdate="20261212T015347Z">
@@ -2630,6 +2638,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>For example, in the case of an SRA deposition, information on what sample was being sequenced would be considered ‘metadata’, and specific sequence reads would be considered ‘data’.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132510Z" creationid="miura" creationdate="20261212T132510Z">
+        <seg>例えば、SRAの沈殿の場合、どのサンプルがシーケンスされているかの情報が「メタデータ」とみなされ、特定のシーケンスリードが「データ」とみなされます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>For example, some users of LinkML compile their schema down to JSON-Schema and then use JSON-Schema toolchains in their language of choice.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132424Z" creationid="miura" creationdate="20261212T132424Z">
@@ -2776,6 +2793,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125022Z" creationid="miura" creationdate="20261212T125022Z">
         <seg>時には、プロジェクトがCODEOWNERが反対する変更を行う必要があることもあります――発電機間の協調的な変更、廃止、メタモデルの進化、あるいはエリアの構築方法の軌道修正などです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Full reference:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132650Z" creationid="miura" creationdate="20261212T132620Z">
+        <seg>参考文献:</seg>
       </tuv>
     </tu>
     <tu>
@@ -3560,6 +3585,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>However, in the case of the information stored in the IEDB, there is no separation between data and metadata.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132541Z" creationid="miura" creationdate="20261212T132513Z">
+        <seg>しかし、IEDBに保存された情報の場合、データとメタデータの間に分離は存在しません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>However, it is good practice to nevertheless mark the root class explicitly.</seg>
@@ -3837,6 +3870,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130228Z" creationid="miura" creationdate="20261212T130228Z">
         <seg>プレゼンテーションをオンラインに掲載したくない場合は、発表前に会議主催者にその旨を伝える責任があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If you have not used GitHub or version control systems before, this may be a little daunting.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132446Z" creationid="miura" creationdate="20261212T132446Z">
+        <seg>GitHubやバージョン管理システムを使ったことがなければ、少し気が重くなるかもしれません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4171,6 +4213,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130652Z" creationid="miura" creationdate="20261212T130652Z">
         <seg>LinkMLスキーマのインタラクティブビジュアライゼーション:BioData Catalyst調和モデルエクスプローラー</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Is LinkML just for metadata?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132453Z" creationid="miura" creationdate="20261212T132453Z">
+        <seg>LinkMLはメタデータ用だけなのでしょうか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -4634,6 +4685,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055025Z" creationid="miura" creationdate="20261211T055025Z">
         <seg>LinkMLは、相互に組み合わさった2つの部分と考えることができます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>LinkML doesn't draw any hard and fast distinction between data and metadata, recognizing that "metadata" is often defined in relative terms.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132609Z" creationid="miura" creationdate="20261212T132454Z">
+        <seg>LinkMLはデータとメタデータを明確に区別せず、「メタデータ」は、時々、相対的な意味で定義されることがあります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5666,6 +5725,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Our position is nicely summarized by [this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819722) on the Immune Epitope Database (IEDB):</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132456Z" creationid="miura" creationdate="20261212T132456Z">
+        <seg>私たちの立場は、免疫エピトープデータベース(IEDB)に関する[論文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819722)によってよくまとめられています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Our toy example so far has a single person instance.</seg>
@@ -6620,6 +6688,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>See the [getting help](getting-help) section for info on how to get assistance.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132452Z" creationid="miura" creationdate="20261212T132452Z">
+        <seg>支援を得る方法については、[get help](getting-help)のセクションをご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>See the individual [generator](../generators/index.rst) pages, or run `linkml generate {format} --help` for additional usage information</seg>
       </tuv>
@@ -6930,6 +7007,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060216Z" creationid="miura" creationdate="20261211T060216Z">
         <seg>成功!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Such ‘data’ must be accompanied with ‘metadata’ on how the data were generated.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132507Z" creationid="miura" creationdate="20261212T132507Z">
+        <seg>そのような「データ」には、データがどのように生成されたかに関する「メタデータ」が添付されなければなりません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7680,6 +7766,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>There is a lot of expertise here in the [OBO Foundry](https://obofoundry.org) community, where many non-technical curators autonomously manage their ontologies in GitHub.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132449Z" creationid="miura" creationdate="20261212T132449Z">
+        <seg>[OBO Foundry](https://obofoundry.org)コミュニティには多くの専門知識があり、多くの非技術系キュレーターがGitHub上で自律的にオントロジーを管理しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>There is no agenda!</seg>
       </tuv>
@@ -7802,6 +7897,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005250Z" creationid="miura" creationdate="20261212T005250Z">
         <seg>これにより、Pythonのデータモデルが作成されます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This distinction makes immediate sense for knowledge repositories that store raw data in a standardized format, such as sequence reads in FASTQ format in the Sequence Read Archive (SRA) or Flow Cytometry Standard files in FlowRepository.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132502Z" creationid="miura" creationdate="20261212T132502Z">
+        <seg>この区別は、Sequence Read Archive(SRA)内のFASTQ形式のシーケンスリードやFlowRepository内のFlow Cytometry Standardファイルのように、標準化された形式で生データを保存する知識リポジトリにおいて即座に意味を成しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8542,6 +8646,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>We aim to make this whole process easier for curators, data modelers, and inexperienced developers.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132450Z" creationid="miura" creationdate="20261212T132450Z">
+        <seg>私たちは、このプロセス全体を、学者、データモデラー、そして経験の浅い開発者にとっても、より簡単にすることを目指しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>We aim to show that a computationally actionable CDE can support data validation and integration across disciplines at scale.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131659Z" creationid="miura" creationdate="20261212T131659Z">
@@ -9274,6 +9387,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132430Z" creationid="miura" creationdate="20261212T132430Z">
         <seg>LinkMLを使うのに開発者である必要はありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>You may need some assistance from someone technical to get you set up with a workflow here.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132447Z" creationid="miura" creationdate="20261212T132447Z">
+        <seg>ワークフローを確立するために技術的な専門家の助けが必要かもしれません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10268,6 +10390,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125602Z" creationid="miura" creationdate="20261212T125602Z">
         <seg>[valve2linkml](https://github.com/tmprd/valve-linkml/blob/master/valve_linkml/linkml2valve.py) はこれらのフレームワーク間の相互運用性の層を提供します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>_Several of the FAIR principles make a distinction between data and metadata.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132500Z" creationid="miura" creationdate="20261212T132500Z">
+        <seg>FAIRの原則_Severalはデータとメタデータを区別しています。</seg>
       </tuv>
     </tu>
     <tu>
