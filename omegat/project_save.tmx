@@ -1516,12 +1516,11 @@
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Index nested config models with `.`</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012655Z" creationid="miura" creationdate="20261212T012655Z">
-        <seg>'.' でネストされた構成モデルをインデックスする</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013425Z" creationid="miura" creationdate="20261212T012655Z">
+        <seg> `.`でネストされた構成モデルをインデックスする</seg>
       </tuv>
     </tu>
     <tu>
@@ -1612,30 +1611,27 @@
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Keys for environment variables (i.e. set in a shell with e.g. `export` or in a `.env` file) are prefixed with `LINKML_` to not shadow other environment variables.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012558Z" creationid="miura" creationdate="20261212T012558Z">
-        <seg>環境変数のキー(例:シェル内の「export」や「.env」ファイルで設定されたもの)には、他の環境変数を遮らないように「LINKML_」が付いています。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013623Z" creationid="miura" creationdate="20261212T012558Z">
+        <seg>環境変数のキー(例:シェル内の `export` や `.env`ファイルで設定されたもの)には、他の環境変数を遮らないように `LINKML_`が付いています。</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Keys for nested models are separated by a `__` double underscore in `.env` files or environment variables (eg.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012611Z" creationid="miura" creationdate="20261212T012611Z">
-        <seg>入れ子モデルのキーは、.envファイルや環境変数(例:</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013530Z" creationid="miura" creationdate="20261212T012611Z">
+        <seg>入れ子モデルのキーは、ダブルアンダースコア( `__` )でくぎられた`.env`ファイルや環境変数です(例:</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Keys in `toml` or `yaml` files are not prefixed with `LINKML_` .</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012600Z" creationid="miura" creationdate="20261212T012600Z">
-        <seg>'toml' または 'yaml' ファイル内のキーには 'LINKML_' が付いていません。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013556Z" creationid="miura" creationdate="20261212T012600Z">
+        <seg>`toml` または`yaml`ファイル内のキーには  `LINKML_`  が付いていません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3681,21 +3677,19 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Values are set in the global `linkml_config.yaml` file with a similar syntax</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012704Z" creationid="miura" creationdate="20261212T012704Z">
-        <seg>値はグローバルな 'linkml_config.yaml' ファイルで、類似の構文で設定されます。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013413Z" creationid="miura" creationdate="20261212T012704Z">
+        <seg>値はグローバルな `linkml_config.yaml`ファイルで、類似の構文で設定されます。</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Values set via the CLI are set in the global `linkml_config.yaml` file, which is the lowest priority source of settings, and will thus be overridden by any local configs in `.env` files or otherwise.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012711Z" creationid="miura" creationdate="20261212T012711Z">
-        <seg>CLI で設定された値は、グローバルな 'linkml_config.yaml' ファイルで設定されます。これは設定の最下位ソースであり、そのため '.env' ファイルやその他のローカル設定によって上書きされます。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013401Z" creationid="miura" creationdate="20261212T012711Z">
+        <seg>CLI で設定された値は、グローバルな`linkml_config.yaml` ファイルで設定されます。これは設定の最下位ソースであり、そのため `.env`  ファイルやその他のローカル設定によって上書きされます。</seg>
       </tuv>
     </tu>
     <tu>
