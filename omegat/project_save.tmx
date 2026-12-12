@@ -138,6 +138,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>CODEOWNERS</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004347Z" creationid="miura" creationdate="20261212T004347Z">
+        <seg>CODEOWNERS</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Change objects and diffs</seg>
@@ -452,6 +460,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>For answers to common questions about this code of conduct, see https://www.contributor-covenant.org/faq</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004331Z" creationid="miura" creationdate="20261212T004331Z">
+        <seg>この行動規範に関するよくある質問への回答については、https://www.contributor-covenant.org/faq をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>For example, to generate a Mermaid ER diagram:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T072454Z" creationid="miura" creationdate="20261211T072454Z">
@@ -465,6 +482,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055925Z" creationid="miura" creationdate="20261211T055925Z">
         <seg>このチュートリアルの目的上、最も簡単な設定方法は、仮想環境を使用し、そこにlinkmlをインストールすることです：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>For the underlying GitHub mechanics, see the upstream [CODEOWNERS documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004427Z" creationid="miura" creationdate="20261212T004427Z">
+        <seg>GitHubの仕組みの詳細については、アップストリームの[CODEOWNERSドキュメント](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)をご覧ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1247,6 +1273,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Related Policies</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004334Z" creationid="miura" creationdate="20261212T004334Z">
+        <seg>関連する方針</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Relational Databases</seg>
       </tuv>
@@ -1379,12 +1414,29 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>The LinkML monorepo contains many generators, validators, and subsystems — too many for any single person to review competently.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004415Z" creationid="miura" creationdate="20261212T004415Z">
+        <seg>LinkMLの単一リポジトリには、多くのジェネレータ、バリデータ、サブシステムが含まれており、その数は1人では適切にレビューしきれないほどです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>The LinkML schema language is itself [defined in LinkML](https://github.com/linkml/linkml-model/blob/main/linkml_model/model/schema/meta.yaml), and we use our own toolchain for working with it!</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055636Z" creationid="miura" creationdate="20261211T055636Z">
         <seg>LinkMLスキーマ言語自体は[LinkMLで定義されています](https://github.com/linkml/linkml-model/blob/main/linkml_model/model/schema/meta.yaml)、そして私たちはそれを扱うために独自のツールチェーンを使用しています！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>The [`.github/CODEOWNERS`](https://github.com/linkml/linkml/blob/main/.github/CODEOWNERS) file is how we route PRs to the people who actually maintain each area.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004422Z" creationid="miura" creationdate="20261212T004422Z">
+        <seg>[`.github/CODEOWNERS`](https://github.com/linkml/linkml/blob/main/.github/CODEOWNERS) ファイルは、プルリクエストを各領域を実際にメンテナンスしている担当者に振り分けるための仕組みです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1938,6 +1990,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055945Z" creationid="miura" creationdate="20261211T055945Z">
         <seg>最初のスキーマ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>[AI Covenant](https://github.com/linkml/linkml/blob/main/AI_COVENANT.md) - Community norms for responsible AI use in contributions</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004338Z" creationid="miura" creationdate="20261212T004338Z">
+        <seg>[AI Covenant](https://github.com/linkml/linkml/blob/main/AI_COVENANT.md) - 投稿における責任あるAI利用のためのコミュニティ規範</seg>
       </tuv>
     </tu>
     <tu>
