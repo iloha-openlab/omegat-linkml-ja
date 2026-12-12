@@ -300,6 +300,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>**LinkML: an open data modeling framework**.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151421Z" creationid="miura" creationdate="20261212T151412Z">
+        <seg>**LinkML: an open data modeling framework**.</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>**LinkedIn group**: `join &lt;https://www.linkedin.com/groups/14303246/&gt;`_</seg>
@@ -3550,6 +3558,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>How do I cite LinkML?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151407Z" creationid="miura" creationdate="20261212T151407Z">
+        <seg>LinkMLはどのように引用すればよいですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>How do I register my schema?</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132153Z" creationid="miura" creationdate="20261212T132153Z">
@@ -3944,6 +3961,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If your use case falls into this scenario, one option is to separate "data" and "metadata" (but see the previous question) and use LinkML for the descriptive aspects.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151344Z" creationid="miura" creationdate="20261212T151344Z">
+        <seg>もしあなたのユースケースがこのシナリオに当てはまるなら、「データ」と「メタデータ」(ただし前の質問を参照してください)を分けて、記述的な部分はLinkMLを使うという選択肢もあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Implementation note</seg>
       </tuv>
@@ -4274,6 +4300,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132225Z" creationid="miura" creationdate="20261212T132225Z">
         <seg>LinkMLは安定していますか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Is LinkML suitable for high volume datasets?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151309Z" creationid="miura" creationdate="20261212T151309Z">
+        <seg>LinkMLは大量データセットに適していますか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -5168,6 +5203,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070030Z" creationid="miura" creationdate="20261211T070030Z">
         <seg>さらに、「Container」クラスはモデルのルートクラスとしてもマークされています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Moxon SAT, et al.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151409Z" creationid="miura" creationdate="20261212T151409Z">
+        <seg>Moxon SAT ほか。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7177,6 +7221,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>The LinkML N-Dimensional Array (NDArr) working group, consisting of developers from LinkML and HDMF teams are currently actively working towards a solution that enables LinkML to be used in conjunction with serializations such as HDF5 and Zarr.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151355Z" creationid="miura" creationdate="20261212T151355Z">
+        <seg>LinkML N-Dimensional Array(NDArr)ワーキンググループは、LinkML と HDMF チームの開発者で構成されており、現在 LinkML を HDF5 や Zarr のようなシリアライズと組み合わせて使用できるソリューションの開発に積極的に取り組んでいます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>The LinkML metamodel has aspects of OO modeling, so ORMs can be useful here.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012419Z" creationid="miura" creationdate="20261212T012419Z">
@@ -7464,6 +7517,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T003420Z" creationid="miura" creationdate="20261212T003345Z">
         <seg>現在のデフォルト設定では、JSONスキーマバリデータが使用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The current main serialization formats for LinkML are JSON, YAML, RDF, as relational databases.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151331Z" creationid="miura" creationdate="20261212T151311Z">
+        <seg>LinkMLの主なシリアライズ形式は、リレーショナルデータベースとしてのJSON、YAML、RDFです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7823,6 +7884,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030846Z" creationid="miura" creationdate="20261212T030846Z">
         <seg>これらはインライン例を作るために使われます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>These may not be the most appropriate serializations for high volume data such as brain imaging data, high throughput instrumentation readouts, satellite data, etc.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151315Z" creationid="miura" creationdate="20261212T151315Z">
+        <seg>これらは脳イメージングデータ、ハイスループット計測データ、衛星データなどの大量データには最適なシリアライズとは限りません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9444,6 +9514,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>You may also be interested in using metadata-aware high-volume frameworks such as [HDMF](https://hdmf.readthedocs.io/) or [NetCDF](https://www.unidata.ucar.edu/software/netcdf/).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151350Z" creationid="miura" creationdate="20261212T151350Z">
+        <seg>また、[HDMF](https://hdmf.readthedocs.io/)や[NetCDF](https://www.unidata.ucar.edu/software/netcdf/)のようなメタデータ対応の高ボリュームフレームワークの使用にも興味があるかもしれません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>You may need some assistance from someone technical to get you set up with a workflow here.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132447Z" creationid="miura" creationdate="20261212T132447Z">
@@ -10442,6 +10521,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125602Z" creationid="miura" creationdate="20261212T125602Z">
         <seg>[valve2linkml](https://github.com/tmprd/valve-linkml/blob/master/valve_linkml/linkml2valve.py) はこれらのフレームワーク間の相互運用性の層を提供します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>_GigaScience_.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151419Z" creationid="miura" creationdate="20261212T151419Z">
+        <seg>_GigaScience_.</seg>
       </tuv>
     </tu>
     <tu>
