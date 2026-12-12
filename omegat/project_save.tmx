@@ -113,6 +113,24 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Instances**: formalization of what instance data is in LinkML.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014830Z" creationid="miura" creationdate="20261212T014830Z">
+        <seg>**インスタンス**:LinkMLに含まれるインスタンスデータの形式化。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Introduction**: general background</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014828Z" creationid="miura" creationdate="20261212T014828Z">
+        <seg>**はじめに**:一般的な背景</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>**Per-generator / per-subsystem rules** for specific directories (e.g. `packages/linkml/src/linkml/generators/pydanticgen/`, `packages/linkml/src/linkml/generators/yarrrmlgen.py`) where a contributor has explicitly volunteered to steward the code.</seg>
@@ -128,6 +146,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004738Z" creationid="miura" creationdate="20261212T004738Z">
         <seg>**プルリクエストは速やかにレビューしてください。** 平均レビュー所要時間は、CODEOWNERの取り組み姿勢を示す最も明確な指標となります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Schemas**: the LinkML metamodel and the structure of LinkML schemas.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014834Z" creationid="miura" creationdate="20261212T014834Z">
+        <seg>**スキーマ**:LinkMLのメタモデルとLinkMLスキーマの構造。</seg>
       </tuv>
     </tu>
     <tu>
@@ -167,12 +194,11 @@
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>*note for core developers and contributors*: consult the [maintainers guide](../maintainers/contributing) for using this codebase from GitHub</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T041317Z" creationid="miura" creationdate="20261210T041317Z">
-        <seg>*コア開発者および貢献者向け注意事項*:GitHubのこのコードベースを使用するには、[メンテナーズガイド](../maintainers/contributing)を参照してください。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014701Z" creationid="miura" creationdate="20261210T041317Z">
+        <seg>*コア開発者および貢献者向け注意*:GitHubのこのコードベースを使用するには、[メンテナーズガイド](../maintainers/contributing)を参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1585,6 +1611,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>It is more formal in its language than this main LinkML guide.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014819Z" creationid="miura" creationdate="20261212T014819Z">
+        <seg>この本編のLinkMLガイドよりも、言語的によりフォーマルな内容になっています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>JSON Schema</seg>
       </tuv>
@@ -1885,6 +1920,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>LinkML specification</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014755Z" creationid="miura" creationdate="20261212T014755Z">
+        <seg>LinkML仕様</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>LinkML supports several visualization options:</seg>
@@ -2131,6 +2175,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002508Z" creationid="miura" creationdate="20261212T002508Z">
         <seg>一部のフィールドにはレンジを宣言していませんが、スキーマレベルでの *default_range* ディレクティブにより、デフォルトで文字列が使われることになります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Note the specification is hosted on the [linkml-model](https://github.com/linkml/linkml-model) repository.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014812Z" creationid="miura" creationdate="20261212T014812Z">
+        <seg>仕様は[linkml-model](https://github.com/linkml/linkml-model)リポジトリ上でホストされていることに注意してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2820,12 +2873,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>See the [generators](../generators/index.rst) section for more cli entrypoints, or [continue to the tutorial](./tutorial.rst)</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261210T041303Z" creationid="miura" creationdate="20261210T041303Z">
-        <seg>その他の CLI エントリポイントについては、[generators](../generators/index.rst) のセクションをご覧ください。あるいは、[チュートリアルに進む](./tutorial.rst) こともできます。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014631Z" creationid="miura" creationdate="20261210T041303Z">
+        <seg>その他の CLI エントリポイントについては、[ジェネレータ](../generators/index.rst) のセクションをご覧ください。あるいは、[チュートリアルに進む](./tutorial.rst) こともできます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2975,6 +3027,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055636Z" creationid="miura" creationdate="20261211T055636Z">
         <seg>LinkMLスキーマ言語自体は[LinkMLで定義されています](https://github.com/linkml/linkml-model/blob/main/linkml_model/model/schema/meta.yaml)、そして私たちはそれを扱うために独自のツールチェーンを使用しています！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The LinkML specification has a permanent URL:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014758Z" creationid="miura" creationdate="20261212T014758Z">
+        <seg>LinkML 仕様には永続的な URL があります:</seg>
       </tuv>
     </tu>
     <tu>
@@ -3199,6 +3260,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002656Z" creationid="miura" creationdate="20261212T002656Z">
         <seg>2つ目のエラーメッセージによると、人物リスト（`/persons/1`）の2番目のエントリに、必須の`full_name`スロットが欠落しているとのことです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The specification is in the following parts:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014825Z" creationid="miura" creationdate="20261212T014825Z">
+        <seg>仕様は以下の部分に分かれています:</seg>
       </tuv>
     </tu>
     <tu>
@@ -3449,6 +3519,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070109Z" creationid="miura" creationdate="20261211T070109Z">
         <seg>これでエラーは発生しないはずです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This specification is aimed at implementers of LinkML tools rather than general users.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014817Z" creationid="miura" creationdate="20261212T014817Z">
+        <seg>この仕様は一般ユーザーではなく、LinkMLツールの実装者を対象としています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4002,6 +4081,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>You can also use the [official Docker/OCI image for LinkML](https://hub.docker.com/r/linkml/linkml):</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014556Z" creationid="miura" creationdate="20261212T014556Z">
+        <seg>[LinkML 用の公式 Docker/OCI イメージ](https://hub.docker.com/r/linkml/linkml)も使用できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>You can check the install worked:</seg>
@@ -4337,6 +4425,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012238Z" creationid="miura" creationdate="20261212T012238Z">
         <seg>[https://github.com/linkml/linkml-registry/blob/main/linkml_registry.yaml](https://github.com/linkml/linkml-registry/blob/main/linkml_registry.yaml)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[https://w3id.org/linkml/specification](https://w3id.org/linkml/specification)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T014806Z" creationid="miura" creationdate="20261212T014806Z">
+        <seg>[https://w3id.org/linkml/specification](https://w3id.org/linkml/specification)</seg>
       </tuv>
     </tu>
     <tu>
