@@ -23,6 +23,60 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>**A default (`*`) rule** requiring `@linkml/core-team` approval on any path not covered by a more specific rule.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004450Z" creationid="miura" creationdate="20261212T004450Z">
+        <seg>**デフォルト（`*`）ルール**：より具体的なルールが適用されないパスについては、すべて `@linkml/core-team` の承認を必要とするものです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>**Act in the interest of the broader LinkML community** — its users, downstream packages, and the long-term cohesion of the project — and not only their own technical preferences for an area.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004717Z" creationid="miura" creationdate="20261212T004717Z">
+        <seg>**LinkMLコミュニティ全体** — すなわち、そのユーザー、下流のパッケージ、そしてプロジェクトの長期的な結束 — の利益を考慮して行動し、特定の分野における自分自身の技術的な好みだけに固執しないようにしてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>**Develop in line with LinkML's design principles.** Where the project has established architectural directions (the meta-model, generator interfaces, validation semantics, schema-driven workflows), changes in your area should remain consistent with them.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004725Z" creationid="miura" creationdate="20261212T004725Z">
+        <seg>**LinkMLの設計原則に沿って開発を行ってください。** プロジェクトにおいてアーキテクチャの方向性（メタモデル、ジェネレータインターフェース、検証セマンティクス、スキーマ駆動型ワークフロー）が確立されている場合、担当領域における変更はそれらと整合性を保つ必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Engage constructively with proposals from the wider project**, including ones you would not have written yourself, when they are consistent with the project's direction.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004733Z" creationid="miura" creationdate="20261212T004733Z">
+        <seg>**プロジェクト全体の提案に建設的に関わってください。自分では書かないような提案も含めて、プロジェクトの方向性と一貫している場合は。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>**Governance rules** — `CODEOWNERS` itself and the governance documents in `docs/maintainers/` are owned by `@linkml/core-team` to prevent accidental self-appointments.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004529Z" creationid="miura" creationdate="20261212T004529Z">
+        <seg>**ガバナンスに関する規則** — `CODEOWNERS` 自体および `docs/maintainers/` にあるガバナンス文書は、意図しない自己任命を防ぐため、`@linkml/core-team` が所有しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>**Per-generator / per-subsystem rules** for specific directories (e.g. `packages/linkml/src/linkml/generators/pydanticgen/`, `packages/linkml/src/linkml/generators/yarrrmlgen.py`) where a contributor has explicitly volunteered to steward the code.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004505Z" creationid="miura" creationdate="20261212T004505Z">
+        <seg>特定のディレクトリ（例：`packages/linkml/src/linkml/generators/pydanticgen/`、 `packages/linkml/src/linkml/generators/yarrrmlgen.py`）において、貢献者が明示的にコードの管理を引き受けることを申し出た場合。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>*note for core developers and contributors*: consult the [maintainers guide](../maintainers/contributing) for using this codebase from GitHub</seg>
@@ -121,6 +175,42 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Because GitHub applies the *last* matching rule, the per-subsystem rules below still take precedence over the default for their own paths.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004500Z" creationid="miura" creationdate="20261212T004500Z">
+        <seg>GitHubでは「*最後*に一致したルール」が適用されるため、以下のサブシステムごとのルールは、それぞれのパスに関してはデフォルトのルールよりも優先されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Being a CODEOWNER is stewardship on behalf of the wider LinkML community, not personal ownership of "your" code.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004649Z" creationid="miura" creationdate="20261212T004649Z">
+        <seg>共同所有者（CODEOWNER）であるということは、「自分の」コードを個人的に所有することではなく、より広範なLinkMLコミュニティを代表してその管理責任を担うことです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Being listed **does** make your approval required on PRs touching your paths (subject to the [1-month fallback](#avoiding-review-bottlenecks-the-1-month-fallback) below).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004607Z" creationid="miura" creationdate="20261212T004552Z">
+        <seg>リストに掲載されると、ご自身のパスに関連するプルリクエストについては、**必ず**承認が必要となります（ただし、後述の[1か月のフォールバック](#avoiding-review-bottlenecks-the-1-month-fallback)が適用される場合があります）。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Being listed in `CODEOWNERS` does **not** grant repository write access.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004545Z" creationid="miura" creationdate="20261212T004545Z">
+        <seg>「CODEOWNERS」にリストされているからといって、リポジトリ書き込みアクセス権が付与されるわけではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Being respectful of differing viewpoints and experiences</seg>
       </tuv>
@@ -143,6 +233,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004347Z" creationid="miura" creationdate="20261212T004347Z">
         <seg>CODEOWNERS</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>CODEOWNERS are expected to:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004704Z" creationid="miura" creationdate="20261212T004704Z">
+        <seg>CODEOWNERSには、以下のことが求められます：</seg>
       </tuv>
     </tu>
     <tu>
@@ -283,6 +381,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Disagreement with a direction is welcome, but it should be argued in the open and resolved through governance — not enforced through quiet vetoes.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004728Z" creationid="miura" creationdate="20261212T004728Z">
+        <seg>方向性に対する意見の相違は歓迎されるが、それは公の場で議論され、静かな拒否権によって強制されるのではなく、ガバナンスを通じて解決されるべきだ。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Don't worry if you don't know much about JSON-Schema.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060106Z" creationid="miura" creationdate="20261211T060106Z">
@@ -305,6 +412,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T072449Z" creationid="miura" creationdate="20261211T072449Z">
         <seg>`gen-doc` によるドキュメントへの図の埋め込み</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Enabling that setting requires [admin](contributor-hierarchy.md) access.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004537Z" creationid="miura" creationdate="20261212T004537Z">
+        <seg>その設定を有効にするには、[admin](contributor-hierarchy.md)アクセスが必要です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -385,6 +501,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065309Z" creationid="miura" creationdate="20261211T065309Z">
         <seg>練習問題</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Expectations of CODEOWNERS</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004638Z" creationid="miura" creationdate="20261212T004638Z">
+        <seg>CODEOWNERSの期待</seg>
       </tuv>
     </tu>
     <tu>
@@ -607,6 +732,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065240Z" creationid="miura" creationdate="20261211T065240Z">
         <seg>RDFについて詳しくなくても大丈夫です！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Implications:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004542Z" creationid="miura" creationdate="20261212T004542Z">
+        <seg>示唆される点：</seg>
       </tuv>
     </tu>
     <tu>
@@ -876,6 +1010,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070125Z" creationid="miura" creationdate="20261211T070125Z">
         <seg>LinkMLでは、いくつかの可視化オプションがサポートされています：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>LinkML uses a **default-rule** model.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004438Z" creationid="miura" creationdate="20261212T004438Z">
+        <seg>LinkMLでは、**デフォルトルール**モデルが採用されています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1414,6 +1557,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>The LinkML model: core-team default with per-area stewardship</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004435Z" creationid="miura" creationdate="20261212T004435Z">
+        <seg>LinkMLモデル：コアチームによるデフォルト設定と、エリアごとの管理体制</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>The LinkML monorepo contains many generators, validators, and subsystems — too many for any single person to review competently.</seg>
       </tuv>
@@ -1451,6 +1603,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>The `CODEOWNERS` file contains:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004441Z" creationid="miura" creationdate="20261212T004441Z">
+        <seg>`CODEOWNERS` ファイルには、以下の内容が含まれています：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>The `Container` class has three crucial characteristics:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070008Z" creationid="miura" creationdate="20261211T070008Z">
@@ -1476,6 +1637,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The baseline for identifying candidate stewards per generator is [Generator and Validator Governance](generator-governance.md), which records contributor history from `git blame`.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004514Z" creationid="miura" creationdate="20261212T004514Z">
+        <seg>ジェネレーターごとの候補スチュワードを特定する基準線は[Generator and Validator Governance](generator-governance.md)であり、これは「git blame」からの貢献者履歴を記録します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>The class marked as `tree_root` will be the top-level object in the serialized data.</seg>
@@ -1491,6 +1661,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T003420Z" creationid="miura" creationdate="20261212T003345Z">
         <seg>現在のデフォルト設定では、JSONスキーマバリデータが使用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The default rule only has teeth if the branch protection rule **"Require review from Code Owners"** is enabled on `main`.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004532Z" creationid="miura" creationdate="20261212T004532Z">
+        <seg>デフォルトルールは、ブランチ保護ルール **「コードオーナーからのレビューを要求」** が「メイン」で有効になっている場合にのみ有効です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1593,6 +1772,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>These override the default for their paths.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004508Z" creationid="miura" creationdate="20261212T004508Z">
+        <seg>これらは、それぞれのパスに関するデフォルト設定を上書きします。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>They are authored in YAML and allow both rich expressivity while keeping things simple in a way that allows non-technical domain modelers to contribute.</seg>
@@ -1631,6 +1819,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>This closes the gap where a write-access holder could merge a PR touching an unclaimed area without any core-team sign-off.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004454Z" creationid="miura" creationdate="20261212T004454Z">
+        <seg>これにより、書き込み権限を持つユーザーが、コアチームの承認なしに、未割り当て領域に影響を与えるプルリクエストをマージできてしまうという脆弱性が解消されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>This doesn't necessarily reflect a "real world" entity in our domain, it's just a convenient holder for our data.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065936Z" creationid="miura" creationdate="20261211T065936Z">
@@ -1652,6 +1849,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060110Z" creationid="miura" creationdate="20261211T060110Z">
         <seg>これは、LinkMLが複数のフレームワークと組み合わせて使えることを示す例にすぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>This page only covers how LinkML uses it.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004431Z" creationid="miura" creationdate="20261212T004431Z">
+        <seg>このページでは、LinkMLでの使用方法についてのみ説明しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1914,12 +2120,38 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Where possible, each rule should list **at least two people** so review is not blocked when one steward is unavailable.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004632Z" creationid="miura" creationdate="20261212T004603Z">
+        <seg>可能な限り、各ルールには**少なくとも2名**を記載するようにしてください。そうすることで、1人のスチュワードが不在の場合でも、レビューが滞ることがなくなります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Without it, GitHub records the code-owner requirement but does not block merges.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004534Z" creationid="miura" creationdate="20261212T004534Z">
+        <seg>これがなければ、GitHubはコード所有者要件を記録しますが、マージをブロックしません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Working with JSON</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060235Z" creationid="miura" creationdate="20261211T060235Z">
         <seg>JSONの取り扱い</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Write access comes from [team membership](contributor-hierarchy.md) (`developers-collaborators`, `core-team`, or `admin`).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004548Z" creationid="miura" creationdate="20261212T004548Z">
+        <seg>書き込み権限は、[チームメンバーシップ](contributor-hierarchy.md)（`developers-collaborators`、`core-team`、または`admin`）によって付与されます。</seg>
       </tuv>
     </tu>
     <tu>
