@@ -1451,8 +1451,8 @@
       <tuv xml:lang="en">
         <seg>Generate SPARQL queries for validation</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025819Z" creationid="miura" creationdate="20261212T025819Z">
-        <seg>バリデーションのためのSPARQLクエリーを生成します。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T040655Z" creationid="miura" creationdate="20261212T025819Z">
+        <seg> バリデーションのためのSPARQLクエリーを生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1533,8 +1533,8 @@
       <tuv xml:lang="en">
         <seg>Generate a ShEx Schema for a LinkML model</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025801Z" creationid="miura" creationdate="20261212T025801Z">
-        <seg>LinkMLモデルからShExスキーマを生成します。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T040646Z" creationid="miura" creationdate="20261212T025801Z">
+        <seg> LinkMLモデルからShExスキーマを生成します。</seg>
       </tuv>
     </tu>
     <tu>
