@@ -2640,6 +2640,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>It does not grant write access, does not bypass branch protection rules, and does not alter the CODEOWNERS file itself.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124812Z" creationid="miura" creationdate="20261212T124812Z">
+        <seg>書き込みアクセスを許可せず、ブランチ保護ルールをバイパスせず、CODEOWNERS ファイル自体も変更しません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>It has a core layer, and an ORM layer.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012441Z" creationid="miura" creationdate="20261212T012441Z">
@@ -5632,6 +5641,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Valve and Nanobot are Rust-based tools for validating and editing data.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124739Z" creationid="miura" creationdate="20261212T124739Z">
+        <seg>Valve と Nanobot は、データの検証と編集を行うための Rust ベースのツールです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Verbosity.</seg>
       </tuv>
@@ -6310,12 +6328,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>[Nanobot](https://github.com/ontodev/nanobot.rs)</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124446Z" creationid="miura" creationdate="20261212T124446Z">
-        <seg>[ナノボット](https://github.com/ontodev/nanobot.rs)</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124451Z" creationid="miura" creationdate="20261212T124446Z">
+        <seg>[Nanobot](https://github.com/ontodev/nanobot.rs)</seg>
       </tuv>
     </tu>
     <tu>
