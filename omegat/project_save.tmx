@@ -157,6 +157,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Required** Path to the LinkML schema YAML file</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030656Z" creationid="miura" creationdate="20261212T030656Z">
+        <seg>**必須** LinkMLスキーマのYAMLファイルのパス</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>**Review PRs in a timely manner.** Average time-to-review is the clearest signal of a CODEOWNER's commitment.</seg>
@@ -593,6 +602,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>CRITICAL | ERROR | WARNING | INFO | DEBUG</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030536Z" creationid="miura" creationdate="20261212T030536Z">
+        <seg>CRITICAL | ERROR | WARNING | INFO | DEBUG</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Case</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012635Z" creationid="miura" creationdate="20261212T012635Z">
@@ -606,6 +623,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055745Z" creationid="miura" creationdate="20261211T055745Z">
         <seg>オブジェクトと差分の変更</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Class(es) to transform</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030725Z" creationid="miura" creationdate="20261212T030725Z">
+        <seg>変換対象のクラス</seg>
       </tuv>
     </tu>
     <tu>
@@ -768,6 +794,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060113Z" creationid="miura" creationdate="20261211T060113Z">
         <seg>データの作成と検証</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Currently a default set of templates for markdown is provided (see the folder linkml/generators/docgen/)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030738Z" creationid="miura" creationdate="20261212T030738Z">
+        <seg>現在、マークダウン用のデフォルトテンプレートセットが用意されています(linkml/generators/docgen/フォルダを参照)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1005,6 +1040,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Examples can optionally be integrated into the documentation; to enable this, pass in the --example-directory argument.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030746Z" creationid="miura" creationdate="20261212T030746Z">
+        <seg>サンプルは必要に応じてドキュメントに組み込むことも可能です。これを有効にするには、--example-directory引数を渡してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Examples of ORMs are:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012409Z" creationid="miura" creationdate="20261212T012409Z">
@@ -1195,6 +1239,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T072454Z" creationid="miura" creationdate="20261211T072454Z">
         <seg>たとえば、MermaidのER図を作成するには：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>For example, to include examples on the page for Person, include examples</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030752Z" creationid="miura" creationdate="20261212T030752Z">
+        <seg>たとえば、Personのページに例を含めるには、例を含めてください</seg>
       </tuv>
     </tu>
     <tu>
@@ -1476,6 +1529,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T025616Z" creationid="miura" creationdate="20261212T025616Z">
         <seg>プロジェクト全体のLinkMLスキーマを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate documentation folder from a LinkML YAML schema</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030733Z" creationid="miura" creationdate="20261212T030733Z">
+        <seg>LinkML YAML スキーマからドキュメントフォルダーを生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -1834,6 +1896,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>If not specified, DBML will be printed to stdout.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030721Z" creationid="miura" creationdate="20261212T030721Z">
+        <seg>指定しない場合、DBML は標準出力に出力されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>If there is still no response, the fallback applies.</seg>
@@ -1906,12 +1976,30 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If you specify another format (e.g. html) then you need to provide a template_directory argument, with a template for each type of entity inside.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030743Z" creationid="miura" creationdate="20261212T030743Z">
+        <seg>別の形式(e.g. html)を指定する場合は、各エンティティタイプごとにテンプレートを組み込んだtemplate_directory引数を指定する必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Implications:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004542Z" creationid="miura" creationdate="20261212T004542Z">
         <seg>示唆される点：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Import mapping file</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030512Z" creationid="miura" creationdate="20261212T030512Z">
+        <seg>マッピングファイルをインポート</seg>
       </tuv>
     </tu>
     <tu>
@@ -2471,6 +2559,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Logging level</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030530Z" creationid="miura" creationdate="20261212T030530Z">
+        <seg>ログレベル</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Many frameworks lock you in to a particular view of the world or technology.</seg>
@@ -2504,6 +2600,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T014905Z" creationid="miura" creationdate="20261212T014905Z">
         <seg>LinkMLフレームワークの成熟化によるデータ相互運用性の促進</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Merge imports into source file (default=mergeimports)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030635Z" creationid="miura" creationdate="20261212T030635Z">
+        <seg>インポートをソースファイルにマージする(default=mergeimports)</seg>
       </tuv>
     </tu>
     <tu>
@@ -2818,6 +2923,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Off by default so output is reproducible across runs.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030459Z" creationid="miura" creationdate="20261212T030459Z">
+        <seg>デフォルトでオフにしておき、出力が実行間で再現可能になるようにしています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Once you have authored a schema, generated a full project, and are managing everything in GitHub, you may want to consider registering your schema.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012229Z" creationid="miura" creationdate="20261212T012229Z">
@@ -3067,10 +3181,27 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Path to save the generated DBML file.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030659Z" creationid="miura" creationdate="20261212T030659Z">
+        <seg>生成されたDBMLファイルを保存するパス。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Perhaps this is not very impressive in itself, but having an object model that is guaranteed to be in sync with your data model can help with productivity and robustness of code.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005311Z" creationid="miura" creationdate="20261212T005311Z">
         <seg>これ自体はあまり印象的ではないかもしれませんが、データモデルと同期していることが保証されているオブジェクトモデルを持つことは、生産性やコードの堅牢性の向上に役立ちます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Person-001.yaml, Person-002.yaml, etc.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030756Z" creationid="miura" creationdate="20261212T030756Z">
+        <seg>Person-001.yaml, Person-002.yaml, etc.</seg>
       </tuv>
     </tu>
     <tu>
@@ -3106,6 +3237,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010452Z" creationid="miura" creationdate="20261212T010452Z">
         <seg>以前は、JSON-Schemaを使ったデータの基本的な検証方法を紹介しました。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Print a stack trace when an error occurs</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030649Z" creationid="miura" creationdate="20261212T030639Z">
+        <seg>エラーが発生した際にスタックトレースを出力する</seg>
       </tuv>
     </tu>
     <tu>
@@ -3576,6 +3715,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Stamp output with the generation_date timestamp.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030455Z" creationid="miura" creationdate="20261212T030455Z">
+        <seg>スタンプ出力にはgeneration_dateタイムスタンプが記載されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Success!</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060216Z" creationid="miura" creationdate="20261211T060216Z">
@@ -3596,6 +3744,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060259Z" creationid="miura" creationdate="20261211T060259Z">
         <seg>TSVs/スプレッドシート</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Takes precedence over --log_level.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030620Z" creationid="miura" creationdate="20261212T030620Z">
+        <seg>この指定が --log_level より優先されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3809,6 +3965,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004532Z" creationid="miura" creationdate="20261212T004532Z">
         <seg>デフォルトルールは、ブランチ保護ルール **「コードオーナーからのレビューを要求」** が「メイン」で有効になっている場合にのみ有効です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The example directory should contain one file per example, following the naming convention &lt;ClassName&gt;-&lt;ExampleName&gt;.&lt;extension&gt;.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030749Z" creationid="miura" creationdate="20261212T030749Z">
+        <seg>例ディレクトリには、例ごとに1つのファイルが含まれ、命名規則に従って &lt;ClassName&gt;-&lt;ExampleName&gt;.&lt;extension&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -4289,6 +4454,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Use class and slot URIs over model uris</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030506Z" creationid="miura" creationdate="20261212T030506Z">
+        <seg>モデルURISではなくクラスおよびスロットURIを使用。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Use in Python</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010027Z" creationid="miura" creationdate="20261212T010027Z">
@@ -4439,6 +4613,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T013401Z" creationid="miura" creationdate="20261212T012711Z">
         <seg>CLI で設定された値は、グローバルな`linkml_config.yaml` ファイルで設定されます。これは設定の最下位ソースであり、そのため `.env`  ファイルやその他のローカル設定によって上書きされます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Verbosity.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030631Z" creationid="miura" creationdate="20261212T030631Z">
+        <seg>選択肢</seg>
       </tuv>
     </tu>
     <tu>
@@ -5328,10 +5510,34 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>``'WARNING'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030534Z" creationid="miura" creationdate="20261212T030534Z">
+        <seg>``'WARNING'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>``'csv'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030727Z" creationid="miura" creationdate="20261212T030727Z">
+        <seg>``'csv'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>``'text'``</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030439Z" creationid="miura" creationdate="20261212T030439Z">
         <seg>``'text'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>``False``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030503Z" creationid="miura" creationdate="20261212T030503Z">
+        <seg>``False``</seg>
       </tuv>
     </tu>
     <tu>
@@ -5598,6 +5804,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010403Z" creationid="miura" creationdate="20261212T010403Z">
         <seg>データをリレーショナルデータベースに変換し、SQLを用いて高性能な評価を行うこと</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>csv | tsv</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030730Z" creationid="miura" creationdate="20261212T030730Z">
+        <seg>csv | tsv</seg>
       </tuv>
     </tu>
     <tu>
