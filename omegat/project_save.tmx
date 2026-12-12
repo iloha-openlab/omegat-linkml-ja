@@ -559,12 +559,11 @@
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>CLI for LinkML to DBML generator.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020248Z" creationid="miura" creationdate="20261212T020248Z">
-        <seg>LinkML to DBML ジェネレーター用の CLI です。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023811Z" creationid="miura" creationdate="20261212T020248Z">
+        <seg>LinkML から DBML変換ジェネレーター用の CLI です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1281,25 +1280,24 @@
       <tuv xml:lang="en">
         <seg>Generate GOLR representation of a LinkML...</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023456Z" creationid="miura" creationdate="20261212T023429Z">
-        <seg>LinkMLスキーマからGOLR表現を生成します。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023712Z" creationid="miura" creationdate="20261212T023429Z">
+        <seg>LinkMLモデルからGOLR表現を生成します。</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Generate Golang structs from a LinkML schema.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023427Z" creationid="miura" creationdate="20261212T023427Z">
-        <seg>LinkML スキーマから Golang 構造体を生成します。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023718Z" creationid="miura" creationdate="20261212T023427Z">
+        <seg>LinkMLモデルから Golang 構造体を生成します。</seg>
       </tuv>
     </tu>
     <tu>
       <tuv xml:lang="en">
         <seg>Generate Pandera classes to represent a...</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023627Z" creationid="miura" creationdate="20261212T020448Z">
-        <seg>LinkMLスキーマからPandera クラスを生成します。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023722Z" creationid="miura" creationdate="20261212T020448Z">
+        <seg>LinkMLモデルからPandera クラスを生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1311,20 +1309,19 @@
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Generate a mermaid ER diagram from a schema.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020302Z" creationid="miura" creationdate="20261212T020302Z">
-        <seg>スキーマからマーメイドER図を生成します。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023739Z" creationid="miura" creationdate="20261212T020302Z">
+        <seg>LinkMLモデルからMermaidのER図を生成します。</seg>
       </tuv>
     </tu>
     <tu>
       <tuv xml:lang="en">
         <seg>Generate documentation folder from a...</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023532Z" creationid="miura" creationdate="20261212T020257Z">
-        <seg>指定された定義からドキュメントフォルダーを生成します。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023752Z" creationid="miura" creationdate="20261212T020257Z">
+        <seg>LinkMLモデルからドキュメントフォルダーを生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1340,8 +1337,8 @@
       <tuv xml:lang="en">
         <seg>Generate graphql representation of a...</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023640Z" creationid="miura" creationdate="20261212T023432Z">
-        <seg>LinkMLスキーマからGraphQL表現を生成します。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T023708Z" creationid="miura" creationdate="20261212T023432Z">
+        <seg>LinkMLモデルからGraphQL表現を生成します。</seg>
       </tuv>
     </tu>
     <tu>
