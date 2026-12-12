@@ -315,6 +315,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>A slide deck introducing LinkML is available at https://zenodo.org/record/7778641#.ZCesgezMKkh</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015149Z" creationid="miura" creationdate="20261212T015149Z">
+        <seg>LinkMLを紹介するスライドデッキは https://zenodo.org/record/7778641#.ZCesgezMKkh でご覧いただけます</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>A structural check on these expectations is built into the workflow: **all PRs require review from at least one other person who is not the author**, including PRs authored by CODEOWNERS or core developers.</seg>
@@ -362,6 +371,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015109Z" creationid="miura" creationdate="20261212T015059Z">
         <seg>目標2</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>Aim 3.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015153Z" creationid="miura" creationdate="20261212T015153Z">
+        <seg>目標3</seg>
       </tuv>
     </tu>
     <tu>
@@ -419,12 +437,29 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Arguments</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015347Z" creationid="miura" creationdate="20261212T015347Z">
+        <seg>引数</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>As always, you can consult the [FAQ](../faq/index) if you have issues.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055942Z" creationid="miura" creationdate="20261211T055942Z">
         <seg>いつものように、問題が発生した場合は、[FAQ](../faq/index)をご参照ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>As of 2023-03-27, the LinkML team has closed over 296 pull requests and 312 tickets in the main LinkML repository (https://github.com/linkml/linkml), with 34 active contributors, 22 of which are community members.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015147Z" creationid="miura" creationdate="20261212T015147Z">
+        <seg>2023年3月27日時点で、LinkMLチームはメインのLinkMLリポジトリ(https://github.com/linkml/linkml)で296件以上のプルリクエストと312件のチケットを閉鎖しており、34人のアクティブな貢献者がおり、そのうち22人がコミュニティメンバーです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -581,6 +616,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003432Z" creationid="miura" creationdate="20261212T003432Z">
         <seg>行動規範</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Commands</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015342Z" creationid="miura" creationdate="20261212T015342Z">
+        <seg>コマンド</seg>
       </tuv>
     </tu>
     <tu>
@@ -770,6 +814,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012313Z" creationid="miura" creationdate="20261212T012313Z">
         <seg>データベースからデータは「load」サブコマンドを使用して取得できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Demonstrate semantic interoperability</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015156Z" creationid="miura" creationdate="20261212T015156Z">
+        <seg>セマンティックな相互運用性の実証</seg>
       </tuv>
     </tu>
     <tu>
@@ -1238,6 +1291,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Get a configuration value.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015314Z" creationid="miura" creationdate="20261212T015314Z">
+        <seg>設定値を取得します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Get the latest version of Python at https://www.python.org/downloads/ or with your operating system’s package manager.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261210T034549Z" creationid="miura" creationdate="20261210T034549Z">
@@ -1409,6 +1471,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T013029Z" creationid="miura" creationdate="20261212T012847Z">
         <seg>もし ``config_file`` が相対フォルダ指定なら、必ずユーザディレクトリ配下にしてください</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If a ``value`` is absent, the key is deleted from the global yaml config.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015505Z" creationid="miura" creationdate="20261212T015505Z">
+        <seg>もし、``value``がなければ、キーは、グローバルなYAML設定ファイルから削除されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2414,6 +2484,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Optional argument</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015353Z" creationid="miura" creationdate="20261212T015353Z">
+        <seg>オプション引数</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Organizations may have different properties from people, but they may also share slots in common - for example, having a unique identifier and a name</seg>
@@ -2999,6 +3077,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012833Z" creationid="miura" creationdate="20261212T012833Z">
         <seg>セッショングローバル構成(ドキュメントについてはdocs/config/index.mdを参照)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Set a configuration value in the global `linkml_config.yaml` file.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015424Z" creationid="miura" creationdate="20261212T015424Z">
+        <seg>グローバルな `linkml_config.yaml`ファイルで値を設定します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Set a configuration value in the global...</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015309Z" creationid="miura" creationdate="20261212T015309Z">
+        <seg>グローバルに値を設定します...</seg>
       </tuv>
     </tu>
     <tu>
@@ -3937,6 +4031,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>We are working on a tool that ingests and integrates using language models via the GTP-3 API.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015201Z" creationid="miura" creationdate="20261212T015201Z">
+        <seg>私たちは、GTP-3 API を介して言語モデルを導入し統合するツールを開発しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>We assume that you already have LinkML [installed](install)</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055919Z" creationid="miura" creationdate="20261211T055919Z">
@@ -4026,6 +4129,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>We have an active bug tracker (https://github.com/linkml/linkml/issues) with issues reported and fixed by both community members and the team, and Q&amp;A on StackOverflow: https://stackoverflow.com/questions/tagged/linkml.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015143Z" creationid="miura" creationdate="20261212T015143Z">
+        <seg>コミュニティメンバーとチームの双方から問題が報告・修正された現役のバグトラッカー(https://github.com/linkml/linkml/issues)と、StackOverflow: https://stackoverflow.com/questions/tagged/linkml に関するQ&amp;Aがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>We have been running monthly LinkML Community Meetings since Dec 2022, drawing ~15-25 participants per month, including members of the community who are outside of our core team.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015128Z" creationid="miura" creationdate="20261212T015128Z">
@@ -4101,6 +4213,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011517Z" creationid="miura" creationdate="20261212T011457Z">
         <seg>スキーマのソースと生成されたすべての成果物をGitHubに保存することをおすすめします</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>We started work on a shared data model provisionally called CMDR, and are working on a transformation tool to map to individual data models.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015159Z" creationid="miura" creationdate="20261212T015159Z">
+        <seg>私たちは暫定的にCMDRと呼ばれた共有データモデルの開発を開始し、個々のデータモデルにマッピングする変換ツールの開発にも取り組んでいます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4732,6 +4853,30 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>`linkml config get`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015250Z" creationid="miura" creationdate="20261212T015250Z">
+        <seg>`linkml config get`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>`linkml config set`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015355Z" creationid="miura" creationdate="20261212T015355Z">
+        <seg>`linkml config set`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>`linkml config`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015245Z" creationid="miura" creationdate="20261212T015245Z">
+        <seg>`linkml config`</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>`name` of the dataset</seg>
@@ -5055,6 +5200,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T070011Z" creationid="miura" creationdate="20261211T070011Z">
         <seg>これは*マルチバリュー*、つまりリストを保持しています</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>linkml config set</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261212T015403Z" creationid="miura" creationdate="20261212T015403Z">
+        <seg>linkml config set</seg>
       </tuv>
     </tu>
     <tu>
