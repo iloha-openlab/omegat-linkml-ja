@@ -1294,6 +1294,22 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Generate JSON Schema representation of a...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025327Z" creationid="miura" creationdate="20261212T025327Z">
+        <seg>LinkMLモデルからJSONスキーマを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate JSONLD file from LinkML schema.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025345Z" creationid="miura" creationdate="20261212T025345Z">
+        <seg>LinkMLモデルからJSONLDファイルを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Generate Pandera classes to represent a...</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T023722Z" creationid="miura" creationdate="20261212T020448Z">
@@ -1310,10 +1326,50 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Generate a UML representation of a LinkML...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025534Z" creationid="miura" creationdate="20261212T025534Z">
+        <seg>LinkMLモデルからUML表現を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Generate a mermaid ER diagram from a schema.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T023739Z" creationid="miura" creationdate="20261212T020302Z">
         <seg>LinkMLモデルからMermaidのER図を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate a namespace manager for all of...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025431Z" creationid="miura" creationdate="20261212T025431Z">
+        <seg>LinkMLモデルから名前空間マネージャーを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate an Apache Ossie ontology from a...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025504Z" creationid="miura" creationdate="20261212T025504Z">
+        <seg>LinkMLモデルからApache Ossieオントロジーを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate an OWL representation of a LinkML...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025521Z" creationid="miura" creationdate="20261212T025521Z">
+        <seg>LinkMLモデルからOWL表現を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate an OpenAPI YAML with resources...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025446Z" creationid="miura" creationdate="20261212T025446Z">
+        <seg>LinkMLモデルからOpenAPI YAMLを生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1347,6 +1403,22 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T023702Z" creationid="miura" creationdate="20261212T023702Z">
         <seg>LinkMLモデルからgraphviz形式を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate java classes to represent a...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025306Z" creationid="miura" creationdate="20261212T025306Z">
+        <seg>LinkMLモデルからJavaクラスを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate jsonld @context definition from...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025407Z" creationid="miura" creationdate="20261212T025407Z">
+        <seg>LinkMLモデルからjsonld @context定義を生成します。</seg>
       </tuv>
     </tu>
     <tu>
