@@ -1502,6 +1502,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>But you can avoid it altogether if you like, and use composition entirely!</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151920Z" creationid="miura" creationdate="20261212T151908Z">
+        <seg>でも、もしよければ完全に避けてコンポジションだけを使うこともできます!</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>By default, all entities traversable from the tree_root are included.</seg>
@@ -3768,6 +3776,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>However, in our experience inheritance is still very useful when used for data classes.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151903Z" creationid="miura" creationdate="20261212T151903Z">
+        <seg>しかし、私たちの経験では、継承はデータクラスに使われる場合に依然として非常に有用です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>However, in the case of the information stored in the IEDB, there is no separation between data and metadata.</seg>
       </tuv>
@@ -3800,6 +3817,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T011347Z" creationid="miura" creationdate="20261212T011347Z">
         <seg>ただし、後者2つはクラス固有の制約があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>However, this can also be slightly inconvenient for simple schemas, especially those where we have classes with slots that are completely "owned" by that class.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151941Z" creationid="miura" creationdate="20261212T151941Z">
+        <seg>ただし、これは単純なスキーマ、特にスロットが完全にそのクラスによって「所有」されている場合にはやや不便になることがあります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4334,6 +4360,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T013425Z" creationid="miura" creationdate="20261212T012655Z">
         <seg> `.`でネストされた構成モデルをインデックスする</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Induced slots can be *materialized* as attributes using the [linkml generator](../generators/linkml)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T152005Z" creationid="miura" creationdate="20261212T152005Z">
+        <seg>誘導スロットは、[linkml 生成器](../generators/linkml) を用いて属性として*物質化*できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5081,6 +5116,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070125Z" creationid="miura" creationdate="20261211T070125Z">
         <seg>LinkMLでは、いくつかの可視化オプションがサポートされています：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>LinkML treats slots as first class entities.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151932Z" creationid="miura" creationdate="20261212T151932Z">
+        <seg>LinkMLはスロットをファーストクラスのエンティティとして扱います。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7512,6 +7556,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>The [attributes](https://w3id.org/linkml/attributes) metamodel slot is really just a convenient shorthand for being able to declare slots "inline".</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151930Z" creationid="miura" creationdate="20261212T151930Z">
+        <seg>[attributes](https://w3id.org/linkml/attributes)メタモデルスロットは、スロットを「インライン」で宣言するための便利な略称に過ぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>The [core LinkML toolchain](https://github.com/linkml/linkml) is written in Python allows for:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055333Z" creationid="miura" creationdate="20261211T055333Z">
@@ -7625,6 +7678,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The attribute slot can be used to avoid having to specify the slot separately</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151950Z" creationid="miura" creationdate="20261212T151950Z">
+        <seg>属性スロットは、スロットを別々に指定する必要を避けるために使用できます</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>The attribute syntax is just a convenient layer on this, but explicit declaration of slots is often preferred for reuse.</seg>
@@ -7727,6 +7789,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030749Z" creationid="miura" creationdate="20261212T030749Z">
         <seg>例ディレクトリには、例ごとに1つのファイルが含まれ、命名規則に従って &lt;ClassName&gt;-&lt;ExampleName&gt;.&lt;extension&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The extent to which these are made visible is currently the subject of some discussion, see GitHub for details.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151958Z" creationid="miura" creationdate="20261212T151958Z">
+        <seg>これらがどの程度可視化されているかは現在議論の対象となっており、詳細はGitHubを参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8109,6 +8180,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>They are defined in their own section of a schema, and can be reused by any number of classes (and refined, using slot_usage).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151935Z" creationid="miura" creationdate="20261212T151935Z">
+        <seg>これらはスキーマの独立したセクションで定義されており、任意の数のクラスで再利用可能(およびslot_usageを用いて洗練化)が可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>They are expected to do a normal substantive review — the fallback removes the *requirement* for CODEOWNER approval, not the need for *some* informed approval.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005144Z" creationid="miura" creationdate="20261212T005144Z">
@@ -8149,6 +8229,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131544Z" creationid="miura" creationdate="20261212T131544Z">
         <seg>この採用の拡大により、独立して開発されたLinkMLスキーマが相互運用可能であることを確保する必要が生じています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This can be very powerful for reuse.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151937Z" creationid="miura" creationdate="20261212T151937Z">
+        <seg>これは再利用に非常に強力な効果があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9158,6 +9247,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>We have certainly seen cases where inheritance is abused in programming languages, especially when it comes to behavioral classes.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151859Z" creationid="miura" creationdate="20261212T151859Z">
+        <seg>特に挙動クラスに関して、プログラミング言語において継承が乱用される事例を確かに見てきました。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>We have created a [slide deck on GitHub](https://docs.google.com/presentation/u/0/d/1ydkB8y3cPYcDZYCT9DcENQk6gwWr0xR6/) for LinkML users</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T011756Z" creationid="miura" creationdate="20261212T011756Z">
@@ -9251,6 +9349,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131423Z" creationid="miura" creationdate="20261212T131423Z">
         <seg>次に、失敗の主な原因であるLinkML表現性の限界やソースオントロジーにおける品質問題を分析します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>We trust the users of LinkML to create and design schemas carefully.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151905Z" creationid="miura" creationdate="20261212T151905Z">
+        <seg>私たちはLinkMLのユーザーがスキーマを慎重に作成・設計することを信頼しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9374,6 +9481,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012622Z" creationid="miura" creationdate="20261212T012622Z">
         <seg>cli から値を設定する際、入れ子モデルのキーは '.' で区切られます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>When should I use attributes vs slots?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151922Z" creationid="miura" creationdate="20261212T151922Z">
+        <seg>属性とスロットのどちらを使うべきか?</seg>
       </tuv>
     </tu>
     <tu>
