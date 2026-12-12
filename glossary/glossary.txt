@@ -14,3 +14,4 @@ hierarchy	階層
 multivalued slots	多値スロット
 Nesting	入れ子
 validator	バリデータ
+default	デフォルト設定
