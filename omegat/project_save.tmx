@@ -559,6 +559,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>CLI for LinkML to DBML generator.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020248Z" creationid="miura" creationdate="20261212T020248Z">
+        <seg>LinkML to DBML ジェネレーター用の CLI です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>CODEOWNERS</seg>
       </tuv>
@@ -1253,11 +1262,55 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate CSV/TSV file from LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020249Z" creationid="miura" creationdate="20261212T020249Z">
+        <seg>LinkMLモデルからCSV/TSVファイルを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Generate [SQL Schemas](../generators/sqltable) or  [SQL Alchemy](../generators/sqlalchemy) for use with relational databases and validate your database with [SQL Validation](../generators/sqlvalidation)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054852Z" creationid="miura" creationdate="20261211T054836Z">
         <seg>リレーショナルデータベースで使用するための [SQLスキーマ](../generators/sqltable) または [SQL Alchemy](../generators/sqlalchemy) を生成し、[SQL Validation](../generators/sqlvalidation) を使用してデータベースの検証をができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate a mermaid ER diagram from a schema.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020302Z" creationid="miura" creationdate="20261212T020302Z">
+        <seg>スキーマからマーメイドER図を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate documentation folder from a...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020410Z" creationid="miura" creationdate="20261212T020257Z">
+        <seg>指定された定義からドキュメントフォルダーを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate formats from a LinkML schema</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020231Z" creationid="miura" creationdate="20261212T020231Z">
+        <seg>LinkMLスキーマからフォーマットを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate typescript interfaces and types</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020246Z" creationid="miura" creationdate="20261212T020246Z">
+        <seg>typescript インターフェースと型を生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -2533,6 +2586,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Options</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020241Z" creationid="miura" creationdate="20261212T020241Z">
+        <seg>オプション</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Organizations may have different properties from people, but they may also share slots in common - for example, having a unique identifier and a name</seg>
@@ -3111,6 +3172,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>See the individual [generator](../generators/index.rst) pages, or run `linkml generate {format} --help` for additional usage information</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020224Z" creationid="miura" creationdate="20261212T020224Z">
+        <seg>個々の[generator](../generators/index.rst)ページを参照するか、追加の情報については `linkml generate {format} --help`を実行してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>See {ref}`FAQ: attributes vs slots &lt;faq/modeling:when should i use attributes vs slots?&gt;`</seg>
@@ -3159,6 +3228,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015055Z" creationid="miura" creationdate="20261212T015055Z">
         <seg>LinkMLオーガニゼーション内には、モデルの進化に応じてサブセット化や変換を行うlinkml_transformer(https://github.com/linkml/linkml-transformer)、CURIE拡張を作成するプレフィックスマップ(https://github.com/linkml/prefixmaps)、LinkML準拠データの可視化を生成するlinkml-renderer(https://github.com/linkml/linkml-renderer)など、いくつかの新しいリポジトリが作成されました。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Show the version and exit.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020244Z" creationid="miura" creationdate="20261212T020244Z">
+        <seg>バージョンを表示して終了します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3211,6 +3289,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060216Z" creationid="miura" creationdate="20261211T060216Z">
         <seg>成功!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Summary</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020203Z" creationid="miura" creationdate="20261212T020203Z">
+        <seg>サマリー</seg>
       </tuv>
     </tu>
     <tu>
@@ -4983,6 +5069,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>`gen-summary`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020144Z" creationid="miura" creationdate="20261212T020144Z">
+        <seg>`gen-summary`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>`gen-yaml`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020127Z" creationid="miura" creationdate="20261212T020127Z">
+        <seg>`gen-yaml`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>`linkml config get`</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015250Z" creationid="miura" creationdate="20261212T015250Z">
@@ -5003,6 +5105,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015245Z" creationid="miura" creationdate="20261212T015245Z">
         <seg>`linkml config`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>`linkml generate`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020157Z" creationid="miura" creationdate="20261212T020157Z">
+        <seg>`linkml generate`</seg>
       </tuv>
     </tu>
     <tu>
@@ -5405,6 +5515,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>linkml generate</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020228Z" creationid="miura" creationdate="20261212T020228Z">
+        <seg>linkml generate</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>linkml-model-template</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012216Z" creationid="miura" creationdate="20261212T012216Z">
@@ -5678,6 +5796,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>{ref}`gen-erdiagram &lt;generators/erdiagram:gen-erdiagram&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020133Z" creationid="miura" creationdate="20261212T020133Z">
+        <seg>{ref}`gen-erdiagram &lt;generators/erdiagram:gen-erdiagram&gt;`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{ref}`gen-excel &lt;generators/excel:gen-excel&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020149Z" creationid="miura" creationdate="20261212T020149Z">
+        <seg>{ref}`gen-excel &lt;generators/excel:gen-excel&gt;`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>{ref}`gen-graphql &lt;generators/graphql:gen-graphql&gt;`</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015953Z" creationid="miura" creationdate="20261212T015953Z">
@@ -5718,6 +5852,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>{ref}`gen-linkml &lt;generators/linkml:gen-linkml&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020154Z" creationid="miura" creationdate="20261212T020154Z">
+        <seg>{ref}`gen-linkml &lt;generators/linkml:gen-linkml&gt;`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>{ref}`gen-owl &lt;generators/owl:gen-owl&gt;`</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T020007Z" creationid="miura" creationdate="20261212T020007Z">
@@ -5730,6 +5872,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015946Z" creationid="miura" creationdate="20261212T015946Z">
         <seg>{ref}`gen-prefix-map &lt;generators/prefixmap:gen-prefix-map&gt;`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{ref}`gen-project &lt;generators/project-generator:gen-project&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020147Z" creationid="miura" creationdate="20261212T020147Z">
+        <seg>{ref}`gen-project &lt;generators/project-generator:gen-project&gt;`</seg>
       </tuv>
     </tu>
     <tu>
@@ -5786,6 +5936,46 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T020044Z" creationid="miura" creationdate="20261212T020044Z">
         <seg>{ref}`gen-sparql &lt;generators/sparql:gen-sparql&gt;`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{ref}`gen-sqla &lt;generators/sqlalchemy:gen-sqla&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020136Z" creationid="miura" creationdate="20261212T020136Z">
+        <seg>{ref}`gen-sqla &lt;generators/sqlalchemy:gen-sqla&gt;`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{ref}`gen-sqlddl &lt;generators/sqltable:gen-sqltables&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020138Z" creationid="miura" creationdate="20261212T020138Z">
+        <seg>{ref}`gen-sqlddl &lt;generators/sqltable:gen-sqltables&gt;`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{ref}`gen-sqltables &lt;generators/sqltable:gen-sqltables&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020141Z" creationid="miura" creationdate="20261212T020141Z">
+        <seg>{ref}`gen-sqltables &lt;generators/sqltable:gen-sqltables&gt;`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{ref}`gen-sssom &lt;generators/sssom:gen-sssom&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020151Z" creationid="miura" creationdate="20261212T020151Z">
+        <seg>{ref}`gen-sssom &lt;generators/sssom:gen-sssom&gt;`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{ref}`gen-terminusdb &lt;generators/terminusdb:gen-terminusdb&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020049Z" creationid="miura" creationdate="20261212T020049Z">
+        <seg>{ref}`gen-terminusdb &lt;generators/terminusdb:gen-terminusdb&gt;`</seg>
       </tuv>
     </tu>
     <tu>
