@@ -461,6 +461,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Allow data to include properties that the schema does not declare.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122219Z" creationid="miura" creationdate="20261212T122219Z">
+        <seg>スキーマが宣言していないプロパティをデータに含めるようにします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Alternative: Use the official Docker/OCI image</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034618Z" creationid="miura" creationdate="20261210T034618Z">
@@ -708,6 +717,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054609Z" creationid="miura" creationdate="20261211T054609Z">
         <seg>クラスは[継承階層](../schemas/inheritance.md)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Closed by default, following the metamodel; an explicit `extra_slots` on a class always wins.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122319Z" creationid="miura" creationdate="20261212T122319Z">
+        <seg>デフォルトでクローズドで、メタモデルに従っています。クラスに対して明示的に`extra_slots`を指定している場合、常に優先されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -976,6 +993,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030942Z" creationid="miura" creationdate="20261212T030942Z">
         <seg>使用されているMarkdownの方言、あるいは 'flavor'</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Directory containing the Jinja2 templates to use</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122139Z" creationid="miura" creationdate="20261212T122139Z">
+        <seg>使用する Jinja2 テンプレートを含むディレクトリ</seg>
       </tuv>
     </tu>
     <tu>
@@ -1473,6 +1499,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate JSON Schema representation of a LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122200Z" creationid="miura" creationdate="20261212T122200Z">
+        <seg>LinkMLモデルのJSONスキーマ表現を生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Generate JSON Schema representation of a...</seg>
       </tuv>
@@ -1628,6 +1663,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate a visitor interface for the specified class</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122043Z" creationid="miura" creationdate="20261212T122043Z">
+        <seg>指定されたクラスに対してビジターインターフェイスを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Generate an Apache Ossie ontology from a...</seg>
       </tuv>
@@ -1727,6 +1771,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate java classes to represent a LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122034Z" creationid="miura" creationdate="20261212T122034Z">
+        <seg>LinkML モデルを表すための Java クラスを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Generate java classes to represent a...</seg>
       </tuv>
@@ -1773,6 +1826,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T025712Z" creationid="miura" creationdate="20261212T025712Z">
         <seg>LinkMLモデルからpython .クラスを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate references to types rather than inlining them.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122204Z" creationid="miura" creationdate="20261212T122204Z">
+        <seg>型をインライン化するのではなく、参照を生成する。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2030,6 +2092,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005445Z" creationid="miura" creationdate="20261212T005445Z">
         <seg>しかし、その場合はデータが混沌としてしまい、「alive」や「living」といった文字列の調和など、解析を行う前に整理する必要があります</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Identifier properties retain their slot-name aliases to match the JSON-LD @id alias.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123749Z" creationid="miura" creationdate="20261212T123749Z">
+        <seg>識別子プロパティは、JSON-LD @idエイリアスに一致するようスロット名エイリアスを保持します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3004,6 +3075,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Name of an additional, arbitrary template to use</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122045Z" creationid="miura" creationdate="20261212T122045Z">
+        <seg>使用する追加の任意のテンプレートの名前</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Name of the index document.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030947Z" creationid="miura" creationdate="20261212T030947Z">
@@ -3104,6 +3184,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012422Z" creationid="miura" creationdate="20261212T012422Z">
         <seg>ORMは開発者の間で意見が分かれることがあり、不必要な複雑さを増すと考える人もいれば、不可欠だと考える人もいます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Note that declaring a slot as inlined: true will always inline the class</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122207Z" creationid="miura" creationdate="20261212T122207Z">
+        <seg>スロットをインライン:true として宣言すると、クラスは常にインラインになることに注意してください</seg>
       </tuv>
     </tu>
     <tu>
@@ -3296,6 +3385,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Optional Java 17 record implementation (deprecated, use --template-variant=records instead)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122049Z" creationid="miura" creationdate="20261212T122049Z">
+        <seg>オプションのJava 17レコード実装(非推奨。代わりに--template-variant=recordsを使用)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Optional Object Relational Mapping (ORM) layers can be generated</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012246Z" creationid="miura" creationdate="20261212T012246Z">
@@ -3333,6 +3431,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T031351Z" creationid="miura" creationdate="20261212T031351Z">
         <seg>クラス生成時のオプションの jinja2 テンプレート (--packageと併用不可)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Optional jinja2 template to use for class generation (takes precedence over --template-dir)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122130Z" creationid="miura" creationdate="20261212T122130Z">
+        <seg>クラス生成に使用するオプションのjinja2テンプレート(--template-dirより優先)</seg>
       </tuv>
     </tu>
     <tu>
@@ -3448,6 +3555,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T122004Z" creationid="miura" creationdate="20261212T122004Z">
         <seg>出力ディレクトリ - 指定があれば、クラスごとにグラフが生成されます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Output directory for individually generated class files</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122152Z" creationid="miura" creationdate="20261212T122152Z">
+        <seg>個別に生成されたクラスファイルの出力ディレクトリ</seg>
       </tuv>
     </tu>
     <tu>
@@ -3599,6 +3715,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T121838Z" creationid="miura" creationdate="20261212T121838Z">
         <seg> 'generator_args: {golang: {package: ...}}'の下にデフォルトを提供する YAML 設定ファイルのパス。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Path to a YAML config file supplying defaults under 'generator_args: {java: {package: ...}}'.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122149Z" creationid="miura" creationdate="20261212T122149Z">
+        <seg>デフォルト値を提供する YAML 設定ファイルのパスで、'generator_args: {java: {package: ...}}'</seg>
       </tuv>
     </tu>
     <tu>
@@ -4590,6 +4715,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>The top level takes its value from the document's root class.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122322Z" creationid="miura" creationdate="20261212T122322Z">
+        <seg>最上層はドキュメントのルートクラスから値を取ります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>The tutorial is evolving, some things that will be covered in future versions:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055706Z" creationid="miura" creationdate="20261211T055706Z">
@@ -4956,6 +5090,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Top level class; slots of this class will become top level properties in the json-schema</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122210Z" creationid="miura" creationdate="20261212T122210Z">
+        <seg>トップレベルクラス;このクラスのスロットは JSON スキーマ内のトップレベルのプロパティになります</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Treat enums as distinct types rather than strings</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122040Z" creationid="miura" creationdate="20261212T122040Z">
+        <seg>列挙型を文字列ではなく異なるタイプとして扱う</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Treat warnings about invalid names or schema elements as errors.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T121941Z" creationid="miura" creationdate="20261212T121941Z">
@@ -5010,6 +5162,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Use CURIEs based on class_uri/slot_uri for class definitions and non-identifier slot properties.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122326Z" creationid="miura" creationdate="20261212T122326Z">
+        <seg>クラス定義や非識別子スロットのプロパティには、class_uri/slot_uri に基づく CURIE を使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Use IDs from class_uri instead of names</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030851Z" creationid="miura" creationdate="20261212T030851Z">
@@ -5023,6 +5184,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030853Z" creationid="miura" creationdate="20261212T030853Z">
         <seg>名前の代わりにslot_uriのIDを使用する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Use aliases when available to name fields</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122037Z" creationid="miura" creationdate="20261212T122037Z">
+        <seg>フィールド名付けに利用可能な場合はエイリアスを使用する</seg>
       </tuv>
     </tu>
     <tu>
@@ -5068,6 +5238,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012306Z" creationid="miura" creationdate="20261212T012306Z">
         <seg>[gen-sqltables](/generators/sqltable) コマンドを使用して SQL スキーマを作成します:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Use the specified template variant</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122136Z" creationid="miura" creationdate="20261212T122136Z">
+        <seg>指定されたテンプレートバリアントを使用する</seg>
       </tuv>
     </tu>
     <tu>
@@ -6157,6 +6336,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>``'java'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122155Z" creationid="miura" creationdate="20261212T122155Z">
+        <seg>``'java'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>``'markdown'``</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030955Z" creationid="miura" creationdate="20261212T030955Z">
@@ -6169,6 +6356,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030904Z" creationid="miura" creationdate="20261212T030904Z">
         <seg>``'name'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>``'output'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122153Z" creationid="miura" creationdate="20261212T122153Z">
+        <seg>``'output'``</seg>
       </tuv>
     </tu>
     <tu>
@@ -6736,6 +6931,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070011Z" creationid="miura" creationdate="20261211T070011Z">
         <seg>これは*マルチバリュー*、つまりリストを保持しています</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>java</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T122157Z" creationid="miura" creationdate="20261212T122157Z">
+        <seg>java</seg>
       </tuv>
     </tu>
     <tu>
