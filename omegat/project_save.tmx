@@ -256,6 +256,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>ActiveRecord (Ruby)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012415Z" creationid="miura" creationdate="20261212T012415Z">
+        <seg>ActiveRecord (Ruby)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Adding URIs to our schema</seg>
@@ -400,6 +408,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>CLI</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012642Z" creationid="miura" creationdate="20261212T012642Z">
+        <seg>CLI</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>CODEOWNERS</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004347Z" creationid="miura" creationdate="20261212T004347Z">
@@ -421,6 +437,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005027Z" creationid="miura" creationdate="20261212T005027Z">
         <seg>「CODEOWNERS」はスチュワードシップのシグナルであり、**拒否権ではありません**。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Case</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012635Z" creationid="miura" creationdate="20261212T012635Z">
+        <seg>大文字小文字</seg>
       </tuv>
     </tu>
     <tu>
@@ -457,6 +481,24 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054704Z" creationid="miura" creationdate="20261211T054704Z">
         <seg>[SHACL](../generators/shacl)および[ShEx](../generators/shex)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Config values can be set (in order of priority from high to low, where higher priorities override lower priorities)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012521Z" creationid="miura" creationdate="20261212T012521Z">
+        <seg>設定値は(優先度が高い順に、低い優先度を上書きする)設定できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Configuration</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012503Z" creationid="miura" creationdate="20261212T012503Z">
+        <seg>構成</seg>
       </tuv>
     </tu>
     <tu>
@@ -583,6 +625,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012336Z" creationid="miura" creationdate="20261212T012336Z">
         <seg>現在、'sqldb' コマンドは複雑なクエリを許可していません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Currently the only ORM directly supported is SQL Alchemy.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012432Z" creationid="miura" creationdate="20261212T012432Z">
+        <seg>現在、直接サポートされているORMはSQL Alchemyのみです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1040,6 +1091,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Getting values</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012653Z" creationid="miura" creationdate="20261212T012653Z">
+        <seg>値の取得</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>GitHub Guides</seg>
@@ -1055,6 +1114,24 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T011443Z" creationid="miura" creationdate="20261212T011443Z">
         <seg>スキーマが与えられたとき:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Global configuration in linkml uses [`pydantic-settings`](https://docs.pydantic.dev/latest/concepts/pydantic_settings/)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012507Z" creationid="miura" creationdate="20261212T012507Z">
+        <seg>linkml のグローバル構成は ['pydantic-settings'](https://docs.pydantic.dev/latest/concepts/pydantic_settings/) を使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Global settings can be gotten and set via the CLI, for example:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012645Z" creationid="miura" creationdate="20261212T012645Z">
+        <seg>グローバル設定はCLIから取得・設定できます。例えば:</seg>
       </tuv>
     </tu>
     <tu>
@@ -1091,6 +1168,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010020Z" creationid="miura" creationdate="20261212T010020Z">
         <seg>ここでは、生者・死者といった状態のコードや用語を提供するために、生物医学的存在論PATOを用います。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Hibernate (Java)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012413Z" creationid="miura" creationdate="20261212T012413Z">
+        <seg>Hibernate (Java)</seg>
       </tuv>
     </tu>
     <tu>
@@ -1371,6 +1456,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Index nested config models with `.`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012655Z" creationid="miura" creationdate="20261212T012655Z">
+        <seg>'.' でネストされた構成モデルをインデックスする</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Inheritance</seg>
       </tuv>
@@ -1424,11 +1518,73 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>It has a core layer, and an ORM layer.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012441Z" creationid="miura" creationdate="20261212T012441Z">
+        <seg>コアレイヤーとORMレイヤーがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>JSON Schema</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055712Z" creationid="miura" creationdate="20261211T055712Z">
         <seg>JSON Schema</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Keys</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012551Z" creationid="miura" creationdate="20261212T012551Z">
+        <seg>キー</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Keys are case-insensitive, i.e. these are equivalent::</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012638Z" creationid="miura" creationdate="20261212T012638Z">
+        <seg>キーは大文字・小文字を区別せず、つまりこれらは同等です::</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Keys for environment variables (i.e. set in a shell with e.g. `export` or in a `.env` file) are prefixed with `LINKML_` to not shadow other environment variables.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012558Z" creationid="miura" creationdate="20261212T012558Z">
+        <seg>環境変数のキー(例:シェル内の「export」や「.env」ファイルで設定されたもの)には、他の環境変数を遮らないように「LINKML_」が付いています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Keys for nested models are separated by a `__` double underscore in `.env` files or environment variables (eg.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012611Z" creationid="miura" creationdate="20261212T012611Z">
+        <seg>入れ子モデルのキーは、.envファイルや環境変数(例:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Keys in `toml` or `yaml` files are not prefixed with `LINKML_` .</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012600Z" creationid="miura" creationdate="20261212T012600Z">
+        <seg>'toml' または 'yaml' ファイル内のキーには 'LINKML_' が付いていません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Keys in `toml` or `yaml` files do not have a dunder separator because they can represent the nesting directly (see examples below)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012619Z" creationid="miura" creationdate="20261212T012619Z">
+        <seg>'toml' または 'yaml' ファイル内のキーには dunder セパレーターがありません。なぜなら、入れ子を直接表現できるためです(下記の例を参照)</seg>
       </tuv>
     </tu>
     <tu>
@@ -1800,6 +1956,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Nesting</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012608Z" creationid="miura" creationdate="20261212T012608Z">
+        <seg>入れ子</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Nesting lists of objects</seg>
@@ -1868,6 +2032,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012251Z" creationid="miura" creationdate="20261212T012251Z">
         <seg>コーディングは不要</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Note that ORMs can be divisive among developers, with some believe ORMs to be add unnecessary complexity, and others finding them indispensable.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012422Z" creationid="miura" creationdate="20261212T012422Z">
+        <seg>ORMは開発者の間で意見が分かれることがあり、不必要な複雑さを増すと考える人もいれば、不可欠だと考える人もいます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2141,6 +2314,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Parent directories are _not_ checked.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012548Z" creationid="miura" creationdate="20261212T012548Z">
+        <seg>親ディレクトリはチェックされません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Part 1: Creating your first LinkML schema</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055914Z" creationid="miura" creationdate="20261211T055914Z">
@@ -2234,6 +2416,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054613Z" creationid="miura" creationdate="20261211T054613Z">
         <seg>強力でありながら使いやすい[セマンティック列挙](../schemas/enums.md)で、必要に応じてオントロジーによって裏付けられることも可能です</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Prefix</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012553Z" creationid="miura" creationdate="20261212T012553Z">
+        <seg>プレフィックス</seg>
       </tuv>
     </tu>
     <tu>
@@ -2452,6 +2642,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>SQL Alchemy (Python)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012414Z" creationid="miura" creationdate="20261212T012414Z">
+        <seg>SQL Alchemy (Python)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>SQL Alchemy (advanced)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012436Z" creationid="miura" creationdate="20261212T012436Z">
+        <seg>SQL Alchemy (advanced)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>SQL Backends can be used directly to store and retrieve data</seg>
@@ -2525,6 +2731,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>See the SQLTables generator docs for more details.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012458Z" creationid="miura" creationdate="20261212T012458Z">
+        <seg>詳細については SQLTables ジェネレーターのドキュメントを参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>See the [JSON-Schema generator](../generators/json-schema) docs for more info on JSON-Schema validation</seg>
@@ -2557,6 +2772,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010935Z" creationid="miura" creationdate="20261212T010935Z">
         <seg>{ref}`FAQ：属性とスロットの違い &lt;faq/modeling:when should i use attributes vs slots?&gt;` をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Setting values</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012700Z" creationid="miura" creationdate="20261212T012700Z">
+        <seg>値の設定</seg>
       </tuv>
     </tu>
     <tu>
@@ -2595,6 +2819,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Sources</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012516Z" creationid="miura" creationdate="20261212T012516Z">
+        <seg>ソース</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Success!</seg>
@@ -2618,6 +2850,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010918Z" creationid="miura" creationdate="20261212T010918Z">
         <seg>生成されるJSONスキーマは、前の例と同じになるはずです：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The LinkML metamodel has aspects of OO modeling, so ORMs can be useful here.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012419Z" creationid="miura" creationdate="20261212T012419Z">
+        <seg>LinkMLメタモデルにはOOモデリングの要素が含まれているため、ORMはここで有用です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3258,6 +3499,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Use of ORMs is completely optional with LinkML, but if you are using a relational database management system (RDBMS) you may find them useful.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012425Z" creationid="miura" creationdate="20261212T012425Z">
+        <seg>LinkMLではORMの使用は完全に任意ですが、リレーショナルデータベース管理システム(RDBMS)を使用している場合は有用かもしれません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Use the [gen-sqltables](/generators/sqltable) command to make a SQL schema:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012306Z" creationid="miura" creationdate="20261212T012306Z">
@@ -3350,6 +3600,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070057Z" creationid="miura" creationdate="20261211T070057Z">
         <seg>検証</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Values are set in the global `linkml_config.yaml` file with a similar syntax</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012704Z" creationid="miura" creationdate="20261212T012704Z">
+        <seg>値はグローバルな 'linkml_config.yaml' ファイルで、類似の構文で設定されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Values set via the CLI are set in the global `linkml_config.yaml` file, which is the lowest priority source of settings, and will thus be overridden by any local configs in `.env` files or otherwise.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012711Z" creationid="miura" creationdate="20261212T012711Z">
+        <seg>CLI で設定された値は、グローバルな 'linkml_config.yaml' ファイルで設定されます。これは設定の最下位ソースであり、そのため '.env' ファイルやその他のローカル設定によって上書きされます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3585,6 +3853,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>When setting values from the cli, keys for nested models are separated with a `.`.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012622Z" creationid="miura" creationdate="20261212T012622Z">
+        <seg>cli から値を設定する際、入れ子モデルのキーは '.' で区切られます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Where possible, each rule should list **at least two people** so review is not blocked when one steward is unavailable.</seg>
       </tuv>
@@ -3661,6 +3938,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055937Z" creationid="miura" creationdate="20261211T055937Z">
         <seg>インストールが正常に完了したかどうかは、次のように確認できます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>You can generate SQL Alchemy classes using:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012446Z" creationid="miura" creationdate="20261212T012446Z">
+        <seg>SQL Alchemyクラスは以下を使用して生成できます:</seg>
       </tuv>
     </tu>
     <tu>
@@ -3916,6 +4202,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[SQL Alchemy](https://docs.sqlalchemy.org/) is a SQL framework for python.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012438Z" creationid="miura" creationdate="20261212T012438Z">
+        <seg>[SQL Alchemy](https://docs.sqlalchemy.org/) is a SQL framework for python.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[SSSOM docs](https://w3id.org/sssom/)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055445Z" creationid="miura" creationdate="20261211T055445Z">
@@ -4105,6 +4399,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005357Z" creationid="miura" creationdate="20261212T005357Z">
         <seg>JavaScript開発者向けの[TypeScriptジェネレーター](https://linkml.io/linkml/generators/typescript.html)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>`LINKML_LOG__DIR`)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012615Z" creationid="miura" creationdate="20261212T012615Z">
+        <seg>`LINKML_LOG__DIR`)</seg>
       </tuv>
     </tu>
     <tu>
@@ -4321,6 +4623,60 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>in a `.env` file in the working directory</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012532Z" creationid="miura" creationdate="20261212T012532Z">
+        <seg>ワーキングディレクトリ内の '.env' ファイル内</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>in a `linkml_config.yaml` file in the working directory</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012534Z" creationid="miura" creationdate="20261212T012534Z">
+        <seg>ワーキングディレクトリ内の 'linkml_config.yaml' ファイル内</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>in environment variables like `export LINKML_LOG_DIR=~/`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012529Z" creationid="miura" creationdate="20261212T012529Z">
+        <seg>環境変数で「export LINKML_LOG_DIR=~/」</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>in the `tool.linkml.config` table in a `pyproject.toml` file in the working directory</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012537Z" creationid="miura" creationdate="20261212T012537Z">
+        <seg>ワーキングディレクトリ内の 'pyproject.toml' ファイル内の 'tool.linkml.config' テーブル内</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>in the arguments passed to the class constructor (not user configurable)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012524Z" creationid="miura" creationdate="20261212T012524Z">
+        <seg>クラスコンストラクタに渡される引数(ユーザーが設定不可)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>in the global `linkml_config.yaml` file in the platform-specific data directory[^platformdirs] (use `linkml config get config_file` to find its location)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012540Z" creationid="miura" creationdate="20261212T012540Z">
+        <seg>プラットフォーム固有のデータディレクトリ[^platformdirs]にあるグローバルな'linkml_config.yaml'ファイル(その場所を見つけるには「linkml config get config_file」を使用してください)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>it is *inlined* - i.e. the values are nested underneath the container</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070013Z" creationid="miura" creationdate="20261211T070013Z">
@@ -4478,6 +4834,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010349Z" creationid="miura" creationdate="20261212T010349Z">
         <seg>変換プロセスでは一部のエラーが隠される場合があります。例えば、スロットが範囲整数で文字列として指定されている場合、暗黙変換が用いられます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>the default values in the {class}`~linkml.utils.config.GlobalConfig` model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012543Z" creationid="miura" creationdate="20261212T012543Z">
+        <seg>{class}'~linkml.utils.config.GlobalConfig' モデルのデフォルト値</seg>
       </tuv>
     </tu>
     <tu>
