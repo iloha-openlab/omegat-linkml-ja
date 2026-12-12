@@ -4058,6 +4058,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>In some generators such as the markdown generator, you will see "induced" slots such as `Organization_name`.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T151302Z" creationid="miura" creationdate="20261212T151302Z">
+        <seg>マークダウンジェネレーターのような一部のジェネレーターでは、`Organization_name`のような「誘導」スロットが見られます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>In the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to making participation in our project and our community a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socioeconomic status, nationality, personal appearance, race, religion, or sexual identity and orientation.</seg>
