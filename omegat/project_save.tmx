@@ -276,6 +276,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>Example schema</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002457Z" creationid="miura" creationdate="20261212T002457Z">
+        <seg>スキーマの例</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>Example schema fragment, for modeling a simple "Person" concept:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054555Z" creationid="miura" creationdate="20261211T054555Z">
@@ -614,6 +623,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>Let's deliberately introduce some bad data to make sure our validator is working:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002542Z" creationid="miura" creationdate="20261212T002542Z">
+        <seg>バリデータが正常に動作していることを確認するために、意図的に不正なデータをいくつか入力してみましょう：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>Let's start with a simple data file that contains more than one instance of person.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065818Z" creationid="miura" creationdate="20261211T065818Z">
@@ -800,6 +818,23 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Next</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002409Z" creationid="miura" creationdate="20261212T002353Z">
+        <seg>次は</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Next we will explore how to add constraints to the schema.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002402Z" creationid="miura" creationdate="20261212T002402Z">
+        <seg>次に、スキーマに制約を追加する方法について見ていきます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Next we'll see how to exchange lists of records.</seg>
@@ -818,6 +853,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Note that we haven't declared ranges for some fields, but the *default_range* directive at the schema level ensures things default to string.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002508Z" creationid="miura" creationdate="20261212T002508Z">
+        <seg>一部のフィールドにはレンジを宣言していませんが、スキーマレベルでの *default_range* ディレクティブにより、デフォルトで文字列が使われることになります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Note the values of all these fields are strings, even age; we will later return to this example and show how we could model this more naturally as a number.</seg>
@@ -833,6 +877,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060059Z" creationid="miura" creationdate="20261211T060059Z">
         <seg>それでは、先ほど作成したファイルに対して、次のコマンドを実行してください：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Now we will add richer information to our schema, including:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002426Z" creationid="miura" creationdate="20261212T002426Z">
+        <seg>次に、スキーマに以下のようなより豊かな情報を追加します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -904,6 +957,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065415Z" creationid="miura" creationdate="20261211T065415Z">
         <seg>第2部：コンテナオブジェクトの追加</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Part 3: Adding constraints and performing validation</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002418Z" creationid="miura" creationdate="20261212T002418Z">
+        <seg>第3部：制約の追加と検証の実施</seg>
       </tuv>
     </tu>
     <tu>
@@ -985,6 +1047,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065956Z" creationid="miura" creationdate="20261211T065956Z">
         <seg>現時点では、このコンテナには「persons」という単一の属性／スロットしかありません。これは、`Person`のインスタンスを格納するだけでよいからです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Running the following command will result in errors printed to the console:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002601Z" creationid="miura" creationdate="20261212T002601Z">
+        <seg>以下のコマンドを実行すると、コンソールにエラーが表示されます：</seg>
       </tuv>
     </tu>
     <tu>
@@ -1408,6 +1479,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>We use yaml comment syntax (i.e the part after `#`) for comments - these are ignored by the parser.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002503Z" creationid="miura" creationdate="20261212T002503Z">
+        <seg>コメントには YAML のコメント構文（つまり `#` の後の部分）を使用しています。これらはパーサーによって無視されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>We will get to this later.</seg>
@@ -1589,6 +1669,30 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>[inlined_as_list](https://w3id.org/linkml/inlined_as_list) slot</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002341Z" creationid="miura" creationdate="20261212T002341Z">
+        <seg>[inlined_as_list](https://w3id.org/linkml/inlined_as_list) スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[multivalued](https://w3id.org/linkml/multivalued) slot</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002330Z" creationid="miura" creationdate="20261212T002330Z">
+        <seg>[multivalued](https://w3id.org/linkml/multivalued) スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[range](https://w3id.org/linkml/range) slot</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002347Z" creationid="miura" creationdate="20261212T002347Z">
+        <seg>[range](https://w3id.org/linkml/range) スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>[schema-automator](https://github.com/linkml/schema-automator) bootstraps schemas from existing structured and semi-structured sources</seg>
@@ -1621,6 +1725,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T072535Z" creationid="miura" creationdate="20261211T072535Z">
         <seg>データセットの`name`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>adding *range*s for fields such as age</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002429Z" creationid="miura" creationdate="20261212T002429Z">
+        <seg>年齢などのフィールドに「範囲」を追加する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>adding textual descriptions of schema elements</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002454Z" creationid="miura" creationdate="20261212T002454Z">
+        <seg>スキーマ要素の説明文を追加する</seg>
       </tuv>
     </tu>
     <tu>
@@ -1684,6 +1806,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>declaring the `full_name` slot to be required</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002450Z" creationid="miura" creationdate="20261212T002450Z">
+        <seg>`full_name`スロットを必須とする宣言</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>declaring the `id` slot to be an *identifier*</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002437Z" creationid="miura" creationdate="20261212T002437Z">
+        <seg>`id`スロットを*識別子*であると宣言する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>documentation and static sites</seg>
@@ -1743,6 +1883,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070026Z" creationid="miura" creationdate="20261211T070026Z">
         <seg>*range* は Person であり、つまりデータ内の期待値は persons (people) です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>using *pattern* to force a field to conform to a regular expression</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T002432Z" creationid="miura" creationdate="20261212T002432Z">
+        <seg>*pattern* を使用して、フィールドが正規表現に一致するように強制する</seg>
       </tuv>
     </tu>
     <tu>
