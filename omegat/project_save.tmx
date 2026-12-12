@@ -747,6 +747,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>For a full list of generators see [generators](https://linkml.io/linkml/generators/index.html)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005400Z" creationid="miura" creationdate="20261212T005400Z">
+        <seg>ジェネレータの完全な一覧については、[ジェネレータ](https://linkml.io/linkml/generators/index.html)をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>For answers to common questions about this code of conduct, see https://www.contributor-covenant.org/faq</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004331Z" creationid="miura" creationdate="20261212T004331Z">
@@ -861,6 +870,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Here is our example schema, with an example enumeration:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005531Z" creationid="miura" creationdate="20261212T005523Z">
+        <seg>以下に、列挙型の例を含むスキーマの例を示します：</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>How do we express that?</seg>
@@ -876,6 +894,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070047Z" creationid="miura" creationdate="20261211T070042Z">
         <seg>とはいえ、ルートクラスを明示的に指定しておくのが望ましい慣習です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>However, this will result in messy data that will need to cleaned up before any analysis is performed, e.g. to harmonize strings such as "alive" and "living"</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005445Z" creationid="miura" creationdate="20261212T005445Z">
+        <seg>しかし、その場合はデータが混沌としてしまい、「alive」や「living」といった文字列の調和など、解析を行う前に整理する必要があります</seg>
       </tuv>
     </tu>
     <tu>
@@ -939,6 +966,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065240Z" creationid="miura" creationdate="20261211T065240Z">
         <seg>RDFについて詳しくなくても大丈夫です！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>If you run this you should see that it throws an error with the message:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005950Z" creationid="miura" creationdate="20261212T005950Z">
+        <seg>これを実行すると、次のようなメッセージのエラーが発生することが確認できるはずです：</seg>
       </tuv>
     </tu>
     <tu>
@@ -1127,6 +1163,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065818Z" creationid="miura" creationdate="20261211T065818Z">
         <seg>まずは、複数の「person」のインスタンスを含む簡単なデータファイルから始めましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>LinkML allows you to provide *enumerations*, collections of controlled string values.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005512Z" creationid="miura" creationdate="20261212T005512Z">
+        <seg>LinkML では、*列挙型*、つまり管理された文字列値の集合を指定することができます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1346,6 +1391,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>Next we will look at the *enumerations* feature of LinkML</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005413Z" creationid="miura" creationdate="20261212T005413Z">
+        <seg>次に、LinkMLの「*列挙*」機能について見ていきます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>Next we'll see how to exchange lists of records.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065410Z" creationid="miura" creationdate="20261211T065410Z">
@@ -1391,6 +1445,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>Now let's collect some data!</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005527Z" creationid="miura" creationdate="20261212T005527Z">
+        <seg>それでは、データを収集してみましょう！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>Now run the following command on the file you just created:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060059Z" creationid="miura" creationdate="20261211T060059Z">
@@ -1404,6 +1467,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002426Z" creationid="miura" creationdate="20261212T002426Z">
         <seg>次に、スキーマに以下のようなより豊かな情報を追加します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Now we will extend our schema with a new slot `status` which records the vital status of a person, i.e whether they are living or dead.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005434Z" creationid="miura" creationdate="20261212T005434Z">
+        <seg>それでは、人の生存状況、つまり生存しているか死亡しているかを記録する新しいスロット `status` をスキーマに追加しましょう。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1541,6 +1613,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Part 6: Enumerations</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005501Z" creationid="miura" creationdate="20261212T005429Z">
+        <seg>パート6:列挙(Enumeration)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Perhaps this is not very impressive in itself, but having an object model that is guaranteed to be in sync with your data model can help with productivity and robustness of code.</seg>
@@ -1621,6 +1701,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034607Z" creationid="miura" creationdate="20261210T034607Z">
         <seg>Python 3.13.11 (tags/v3.13.11:6278944, 2025年12月5日 16:26:58) [MSC v.1944 64ビット(AMD64)] win32版
 詳細は「help」「copyright」「credits」または「license」と入力してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Python [dataclasses](https://docs.python.org/3/library/dataclasses.html)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005407Z" creationid="miura" creationdate="20261212T005407Z">
+        <seg>Python [dataclasses](https://docs.python.org/3/library/dataclasses.html)</seg>
       </tuv>
     </tu>
     <tu>
@@ -2398,12 +2486,21 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[DeepL Translate]</prop>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>We also provide a generator for [creating SQL Alchemy models](https://linkml.io/linkml/generators/sqlalchemy.html)</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005334Z" creationid="miura" creationdate="20261212T005334Z">
-        <seg>また、[SQLAlchemyモデルの作成](https://linkml.io/linkml/generators/sqlalchemy.html)用のジェネレータもご用意しております。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005343Z" creationid="miura" creationdate="20261212T005334Z">
+        <seg>また、[SQL Alchemy モデルの作成](https://linkml.io/linkml/generators/sqlalchemy.html)用のジェネレーターも提供しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>We are gradually adding support for other languages</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005349Z" creationid="miura" creationdate="20261212T005349Z">
+        <seg>他言語へのサポートも徐々に追加しています</seg>
       </tuv>
     </tu>
     <tu>
@@ -2422,6 +2519,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065924Z" creationid="miura" creationdate="20261211T065924Z">
         <seg>このデータは、以下のスキーマを用いて記述することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>We can run our data through the linkml validator (which just wraps a jsonschema validator by default)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005549Z" creationid="miura" creationdate="20261212T005543Z">
+        <seg>データをlinkmlバリデータに通すことができます(デフォルトではjsonschemaバリデーターをラップしています)。f</seg>
       </tuv>
     </tu>
     <tu>
@@ -2449,6 +2554,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065826Z" creationid="miura" creationdate="20261211T065826Z">
         <seg>ここでは、`persons` という**インデックススロット**を持つ YAML/JSON 辞書として構成することにしました：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>We could do this by making the range of `status` a string, and allowing the data provider to fill this with any value.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005438Z" creationid="miura" creationdate="20261212T005438Z">
+        <seg>これは、'status'の範囲を文字列にし、データプロバイダが任意の値で埋めることで実現できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2740,6 +2854,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[Python Generator](../generators/python)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005403Z" creationid="miura" creationdate="20261212T005403Z">
+        <seg>[Python Generator](../generators/python)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[SHACL](../generators/shacl)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005215Z" creationid="miura" creationdate="20261212T005215Z">
@@ -2786,6 +2908,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002341Z" creationid="miura" creationdate="20261212T002341Z">
         <seg>[inlined_as_list](https://w3id.org/linkml/inlined_as_list) スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>[java](https://linkml.io/linkml/generators/java.html)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005352Z" creationid="miura" creationdate="20261212T005352Z">
+        <seg>[java](https://linkml.io/linkml/generators/java.html)</seg>
       </tuv>
     </tu>
     <tu>
@@ -2843,6 +2974,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T072726Z" creationid="miura" creationdate="20261211T072726Z">
         <seg>[tree_root](https://w3id.org/linkml/tree_root) スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>[typescript generators](https://linkml.io/linkml/generators/typescript.html) for javascript developers</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005357Z" creationid="miura" creationdate="20261212T005357Z">
+        <seg>JavaScript開発者向けの[TypeScriptジェネレーター](https://linkml.io/linkml/generators/typescript.html)</seg>
       </tuv>
     </tu>
     <tu>
