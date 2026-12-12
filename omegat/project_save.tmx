@@ -2217,6 +2217,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>If this is a positive number the resulting JSON will be pretty-printed with that indent level.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123800Z" creationid="miura" creationdate="20261212T123800Z">
+        <seg>これが正の数値であれば、結果として得られる JSON はそのインデントレベルできれいに印刷されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>If this is not of interest you can skip to the next section.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010458Z" creationid="miura" creationdate="20261212T010458Z">
@@ -4239,6 +4248,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Set to 0 to disable pretty-printing and return the most compact JSON representation</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123828Z" creationid="miura" creationdate="20261212T123828Z">
+        <seg>0に設定すると、きれいな印刷を無効にし、最もコンパクトなJSON表現を返します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Set to true for truncated descriptions, and false to display full descriptions.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030833Z" creationid="miura" creationdate="20261212T030833Z">
@@ -4321,6 +4339,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T013859Z" creationid="miura" creationdate="20261212T012516Z">
         <seg>設定の優先度</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Specify from which slot are JSON Schema 'title' annotations generated.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123843Z" creationid="miura" creationdate="20261212T123843Z">
+        <seg>どのスロットからJSON Schemaの「タイトル」注釈が生成されるかを指定してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5681,6 +5708,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>When handling range constraints, include all descendants of the range class instead of just the range class</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123819Z" creationid="miura" creationdate="20261212T123754Z">
+        <seg>レンジ制約を扱う際は、レンジクラスだけでなく、レンジクラスのすべての子孫を含みます</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>When setting values from the cli, keys for nested models are separated with a `.`.</seg>
@@ -6388,6 +6423,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T031144Z" creationid="miura" creationdate="20261212T031144Z">
         <seg>``'xlsx'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>``4``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123830Z" creationid="miura" creationdate="20261212T123830Z">
+        <seg>``4``</seg>
       </tuv>
     </tu>
     <tu>
