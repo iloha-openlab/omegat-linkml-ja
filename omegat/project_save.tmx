@@ -969,6 +969,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Data Harmonizer</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124338Z" creationid="miura" creationdate="20261212T124318Z">
+        <seg>Data Harmonizer</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Data can be retrieved from the database using the `load` subcommand:</seg>
@@ -2723,6 +2731,23 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Koza</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124335Z" creationid="miura" creationdate="20261212T124335Z">
+        <seg>Koza</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Large Language Models</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124432Z" creationid="miura" creationdate="20261212T124432Z">
+        <seg>大規模言語モデル</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Later on we will explore generation of other downstream artefacts like SQL CREATE TABLE statements and markdown documentation.</seg>
@@ -2944,6 +2969,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055529Z" creationid="miura" creationdate="20261211T055529Z">
         <seg>LinkMLは、データのキュレーション、マッピング、取り込み、整理を大幅に容易にする汎用ツールの、拡大を続ける[エコシステム](../ecosystem)の一部です</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>LinkML is part of a growing ecosystem of tools; these may be at varying levels of maturity</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124313Z" creationid="miura" creationdate="20261212T124210Z">
+        <seg>LinkMLは、成長し続けるツールのエコシステムの一部です。ツールの成熟度は、それぞれがそれぞれの段階にあります</seg>
       </tuv>
     </tu>
     <tu>
@@ -4221,6 +4254,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Schemasheets</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124348Z" creationid="miura" creationdate="20261212T124348Z">
+        <seg>Schemasheets</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Scope</seg>
@@ -4543,12 +4584,30 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Templated OWL generation</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124423Z" creationid="miura" creationdate="20261212T124423Z">
+        <seg>テンプレート化されたOWL生成</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>The JSON-Schema that is generated should be the same as in the previous example:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010918Z" creationid="miura" creationdate="20261212T010918Z">
         <seg>生成されるJSONスキーマは、前の例と同じになるはずです：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The LinkML Ecosystem</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124207Z" creationid="miura" creationdate="20261212T124207Z">
+        <seg>LinkMLエコシステム</seg>
       </tuv>
     </tu>
     <tu>
@@ -5258,6 +5317,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Tools that build off or enhance LinkML</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124215Z" creationid="miura" creationdate="20261212T124215Z">
+        <seg>LinkMLを基にしたり強化したりするツール</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Top level class; slots of this class will become top level properties in the json-schema</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T122210Z" creationid="miura" creationdate="20261212T122210Z">
@@ -5552,6 +5620,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T013401Z" creationid="miura" creationdate="20261212T012711Z">
         <seg>CLI で設定された値は、グローバルな`linkml_config.yaml` ファイルで設定されます。これは設定の最下位ソースであり、そのため `.env`  ファイルやその他のローカル設定によって上書きされます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Valve and Nanobot</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124439Z" creationid="miura" creationdate="20261212T124439Z">
+        <seg>Valve と Nanobot</seg>
       </tuv>
     </tu>
     <tu>
@@ -6146,6 +6223,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv xml:lang="en">
+        <seg>[DataHarmonizer](https://github.com/Public-Health-Bioinformatics/DataHarmonizer) is a ontology-based curation tool that is being adapter to LinkML</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124332Z" creationid="miura" creationdate="20261212T124332Z">
+        <seg>[DataHarmonizer](https://github.com/Public-Health-Bioinformatics/DataHarmonizer)は、LinkMLに適応が進められているオントロジーベースのカレーションツールです</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>[DataHarmonizer](https://github.com/Public-Health-Bioinformatics/DataHarmonizer) is an ontology-based curation tool that is being adapted to LinkML</seg>
@@ -6181,6 +6267,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[Koza](https://github.com/monarch-initiative/koza) is a data transformation framework for LinkML models</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124346Z" creationid="miura" creationdate="20261212T124346Z">
+        <seg>[Koza](https://github.com/monarch-initiative/koza)はLinkMLモデル向けのデータ変換フレームワークです</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>[LinkML Metamodel docs](https://w3id.org/linkml/)</seg>
       </tuv>
@@ -6212,6 +6307,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055432Z" creationid="miura" creationdate="20261211T055432Z">
         <seg>[NMDC docs](https://microbiomedata.github.io/nmdc-schema/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[Nanobot](https://github.com/ontodev/nanobot.rs)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124446Z" creationid="miura" creationdate="20261212T124446Z">
+        <seg>[ナノボット](https://github.com/ontodev/nanobot.rs)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[OntoGPT](https://github.com/monarch-initiative/ontogpt) extracts LinkML-compliant data from unstructured text.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124435Z" creationid="miura" creationdate="20261212T124435Z">
+        <seg>[OntoGPT](https://github.com/monarch-initiative/ontogpt) 非構造化テキストからLinkML準拠データを抽出します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6265,10 +6378,27 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[Schemasheets](https://github.com/linkml/schemasheets) allows the specification of schemas via excel and google sheets</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124414Z" creationid="miura" creationdate="20261212T124414Z">
+        <seg>[Schemasheets](https://github.com/linkml/schemasheets) ha,Excel と Google スプレッドシートを通じてスキーマの指定が可能です</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[ShEx](../generators/shex)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005214Z" creationid="miura" creationdate="20261212T005214Z">
         <seg>[ShEx](../generators/shex)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[Valve](https://github.com/ontodev/valve.rs)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124444Z" creationid="miura" creationdate="20261212T124444Z">
+        <seg>[バルブ](https://github.com/ontodev/valve.rs)</seg>
       </tuv>
     </tu>
     <tu>
@@ -6346,6 +6476,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005352Z" creationid="miura" creationdate="20261212T005352Z">
         <seg>[java](https://linkml.io/linkml/generators/java.html)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[linkml-owl](https://github.com/linkml/linkml-owl) allows schemas to be used as templates for generating OWL ontologies from LinkML data</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124429Z" creationid="miura" creationdate="20261212T124429Z">
+        <seg>[linkml-owl](https://github.com/linkml/linkml-owl) スキーマを LinkML データから OWL オントロジーを生成するためのテンプレートとして使用できるようにします</seg>
       </tuv>
     </tu>
     <tu>
