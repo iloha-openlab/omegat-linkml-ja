@@ -247,6 +247,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Adding URIs to our schema</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010605Z" creationid="miura" creationdate="20261212T010605Z">
+        <seg>スキーマへの URI の追加</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>All complaints will be reviewed and investigated and will result in a response that is deemed necessary and appropriate to the circumstances.</seg>
@@ -1058,6 +1067,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>In LinkML, "slots" (aka fields) are first-class entities that can be declared outside of classes.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010905Z" creationid="miura" creationdate="20261212T010755Z">
+        <seg>LinkMLでは、「スロット」（別名：フィールド）は、クラスの外でも宣言できるファーストクラスのエンティティです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>In LinkML, the `tree_root` slot is used to designate a class as the root of a tree structure.</seg>
@@ -1073,6 +1090,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065836Z" creationid="miura" creationdate="20261211T065836Z">
         <seg>「データの取り扱い」(../data/csvs) では、このようなデータをTSV形式で表現する方法について学びます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>In both cases, we provide the value as a CURIE, and include a *prefixes* map that maps CURIEs to URIs.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010618Z" creationid="miura" creationdate="20261212T010618Z">
+        <seg>どちらの場合も、値をCURIEとして提供し、CURIEをURIにマッピングする*プレフィックス*マップを含めます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1118,6 +1144,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T003452Z" creationid="miura" creationdate="20261212T003452Z">
         <seg>オープンで受け入れやすい環境を育むため、私たち貢献者およびメンテナーは、年齢、体型、障がい、民族、 性徴、性自認および性表現、経験の程度、学歴、社会経済的地位、国籍、容姿、人種、宗教、あるいは性的アイデンティティや性的指向にかかわらず、誰もがハラスメントのない環境でプロジェクトやコミュニティに参加できるよう尽力することを誓います。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>In the previous section we saw how to use JSON-Schema validators.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010717Z" creationid="miura" creationdate="20261212T010717Z">
+        <seg>前のセクションでは、JSON-Schema バリデータを使用する方法について見てきました。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1228,6 +1263,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Let's enhance our schema, using two schema slots:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010607Z" creationid="miura" creationdate="20261212T010607Z">
+        <seg>2つのスキーマスロットを使ってスキーマを強化しましょう:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Let's fix the second issue.</seg>
@@ -1270,6 +1314,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005512Z" creationid="miura" creationdate="20261212T005512Z">
         <seg>LinkML では、*列挙型*、つまり管理された文字列値の集合を指定することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>LinkML also allows the use of ShEx (future versions will allow SPARQL)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010725Z" creationid="miura" creationdate="20261212T010725Z">
+        <seg>LinkMLではShExの使用も可能です（今後のバージョンではSPARQLにも対応する予定です）。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1452,6 +1505,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>More Info</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010728Z" creationid="miura" creationdate="20261212T010728Z">
+        <seg>詳細情報</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>More complex data are also often hierarchical.</seg>
@@ -1476,6 +1538,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070030Z" creationid="miura" creationdate="20261211T070030Z">
         <seg>さらに、「Container」クラスはモデルのルートクラスとしてもマークされています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>NOTE: currently you need to declare your own type object and map this to `rdf:type` for typing information to be shown</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010703Z" creationid="miura" creationdate="20261212T010703Z">
+        <seg>注：現在、型情報を表示するには、独自の「object」型を宣言し、これを `rdf:type` にマッピングする必要があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1550,6 +1621,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Note that the prefixes are hidden but the effect is to reuse URIs such as [schema:telephone](http://schema.org/telephone)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010643Z" creationid="miura" creationdate="20261212T010643Z">
+        <seg>接頭辞は非表示になっていますが、実際には [schema:telephone](http://schema.org/telephone) のような URI が再利用される点にご注意ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Note that we haven't declared ranges for some fields, but the *default_range* directive at the schema level ensures things default to string.</seg>
@@ -1583,6 +1663,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005527Z" creationid="miura" creationdate="20261212T005527Z">
         <seg>それでは、データを収集してみましょう！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Now let's try converting the same YAML/JSON using the enhanced schema</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010640Z" creationid="miura" creationdate="20261212T010640Z">
+        <seg>では、強化スキーマを使って同じ YAML/JSON を変換してみましょう</seg>
       </tuv>
     </tu>
     <tu>
@@ -1806,6 +1895,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054613Z" creationid="miura" creationdate="20261211T054613Z">
         <seg>強力でありながら使いやすい[セマンティック列挙](../schemas/enums.md)で、必要に応じてオントロジーによって裏付けられることも可能です</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Previously we have seen examples of schemas that declare fields/slots using an `attributes` slot under the relevant class.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010750Z" creationid="miura" creationdate="20261212T010750Z">
+        <seg>これまで、関連するクラスの `attributes` スロットを使用してフィールドやスロットを宣言するスキーマの例を見てきました。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2086,6 +2184,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Slots and attributes</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010747Z" creationid="miura" creationdate="20261212T010747Z">
+        <seg>スロットと属性</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Success!</seg>
@@ -2198,6 +2305,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T003341Z" creationid="miura" creationdate="20261212T003341Z">
         <seg>`linkml-validate` コマンドは、無数のバリデータ実装に対応できるラッパーです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>The attribute syntax is just a convenient layer on this, but explicit declaration of slots is often preferred for reuse.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010758Z" creationid="miura" creationdate="20261212T010758Z">
+        <seg>属性の構文は、単にこれを便利にするための仕組みに過ぎませんが、再利用の観点からは、スロットを明示的に宣言する方が好まれることがよくあります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2445,6 +2561,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>This can be visualized using [rdf-grapher](https://www.ldf.fi/service/rdf-grapher) as:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010647Z" creationid="miura" creationdate="20261212T010647Z">
+        <seg>これは、[rdf-grapher](https://www.ldf.fi/service/rdf-grapher) を使用して、次のように可視化できます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>This can lead to *silos*, and the need to create mappings and transformations between different representations of the same data; for example, if your JSON documents need to work in concert with your relational database or graph store.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054742Z" creationid="miura" creationdate="20261211T054742Z">
@@ -2663,6 +2788,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055733Z" creationid="miura" creationdate="20261211T055733Z">
         <seg>LinkMLを使ってスプレッドシートを整理する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Using Shape Languages</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010711Z" creationid="miura" creationdate="20261212T010711Z">
+        <seg>シェイプ言語の使用</seg>
       </tuv>
     </tu>
     <tu>
@@ -2978,6 +3112,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>You can also generate JSON-LD context files that can be used to add semantics to JSON documents:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010658Z" creationid="miura" creationdate="20261212T010658Z">
+        <seg>また、JSONドキュメントにセマンティクスを追加するために使用できるJSON-LDコンテキストファイルを生成することもできます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>You can also use the <bpt i="1" x="1">&lt;g1&gt;</bpt>official Docker/OCI image for LinkML<ept i="1">&lt;/g1&gt;</ept>:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034622Z" creationid="miura" creationdate="20261210T034622Z">
@@ -3243,6 +3386,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[Working with RDF Data](../data/rdf)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010739Z" creationid="miura" creationdate="20261212T010739Z">
+        <seg>[RDFデータの扱い](../data/rdf)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>[identifier](https://w3id.org/linkml/identifier) slot</seg>
       </tuv>
@@ -3410,6 +3562,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>class_uri: to declare a URI/IRI for a class</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010609Z" creationid="miura" creationdate="20261212T010609Z">
+        <seg>class_uri:クラスのURI/IRIを宣言する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>code for use by developers (data class in Python, Java, and Typescript, ORMs, enumerations)</seg>
@@ -3569,10 +3730,26 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>personinfo-semantic.yaml:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010637Z" creationid="miura" creationdate="20261212T010637Z">
+        <seg>personinfo-semantic.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>personinfo.yaml:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060007Z" creationid="miura" creationdate="20261211T060007Z">
         <seg>personinfo.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>rdf-visualization</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010653Z" creationid="miura" creationdate="20261212T010653Z">
+        <seg>rdf-visualization</seg>
       </tuv>
     </tu>
     <tu>
@@ -3582,6 +3759,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005307Z" creationid="miura" creationdate="20261212T005307Z">
         <seg>これを実行してください:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>slot_uri: the same thing for a slot</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010615Z" creationid="miura" creationdate="20261212T010612Z">
+        <seg>slot_uri：スロットについても同様です</seg>
       </tuv>
     </tu>
     <tu>
