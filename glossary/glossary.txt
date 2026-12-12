@@ -18,3 +18,4 @@ default	デフォルト設定
 field	フィールド
 entities	エンティティ
 first-class	ファーストクラス
+generators	ジェネレータ
