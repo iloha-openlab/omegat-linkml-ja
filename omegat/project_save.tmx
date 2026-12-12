@@ -518,6 +518,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Configuration for the model, should be a dictionary conforming to [`ConfigDict`][pydantic.config.ConfigDict].</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013033Z" creationid="miura" creationdate="20261212T013033Z">
+        <seg>モデルの設定は、['ConfigDict'][pydantic.config.ConfigDict]に準拠した辞書である必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Contents:</seg>
@@ -2633,6 +2642,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Read config settings from, in order of priority from high to low, where high priorities override lower priorities:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013035Z" creationid="miura" creationdate="20261212T013035Z">
+        <seg>設定設定を、優先度が高い順に、低い優先度を優先する順に読み取ってください。ここでは、高優先度が低い優先度を上書きします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Registering your schema</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012226Z" creationid="miura" creationdate="20261212T012226Z">
@@ -4707,6 +4725,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>in a ``.env`` file in the working directory</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013310Z" creationid="miura" creationdate="20261212T013044Z">
+        <seg>ワーキングディレクトリ内の ``.env`` ファイル内</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>in a ``linkml_config.yaml`` file in the working directory</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013258Z" creationid="miura" creationdate="20261212T013050Z">
+        <seg>ワーキングディレクトリ内の``linkml_config.yaml`` ファイル内</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>in a `linkml_config.yaml` file in the working directory</seg>
@@ -4716,12 +4750,28 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>in environment variables like ``export LINKML_LOG_DIR=~/``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013321Z" creationid="miura" creationdate="20261212T013041Z">
+        <seg>環境変数で ``export LINKML_LOG_DIR=~/``</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>in environment variables like `export LINKML_LOG_DIR=~/`</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012529Z" creationid="miura" creationdate="20261212T012529Z">
         <seg>環境変数で「export LINKML_LOG_DIR=~/」</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>in the ``tool.linkml.config`` table in a ``pyproject.toml`` file in the working directory</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013244Z" creationid="miura" creationdate="20261212T013052Z">
+        <seg>ワーキングディレクトリ内の  ``pyproject.toml``ファイル内の ``tool.linkml.config``テーブル内</seg>
       </tuv>
     </tu>
     <tu>
@@ -4740,6 +4790,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012524Z" creationid="miura" creationdate="20261212T012524Z">
         <seg>クラスコンストラクタに渡される引数(ユーザーが設定不可)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>in the global ``linkml_config.yaml`` file in the platform-specific data directory (use ``linkml config get config_file`` to find its location)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013132Z" creationid="miura" creationdate="20261212T013132Z">
+        <seg>プラットフォーム固有のデータディレクトリにあるグローバルな ``linkml config get config_file`` ファイル内にあります(その場所を確認するには  ``linkml config get config_file`` を使用してください)</seg>
       </tuv>
     </tu>
     <tu>
@@ -4927,6 +4985,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010349Z" creationid="miura" creationdate="20261212T010349Z">
         <seg>変換プロセスでは一部のエラーが隠される場合があります。例えば、スロットが範囲整数で文字列として指定されている場合、暗黙変換が用いられます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>the default values in the :class:`.GlobalConfig` model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013218Z" creationid="miura" creationdate="20261212T013218Z">
+        <seg>:class:`.GlobalConfig`モデルのデフォルト値</seg>
       </tuv>
     </tu>
     <tu>
