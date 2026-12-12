@@ -1091,6 +1091,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Datalog reasoning</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125624Z" creationid="miura" creationdate="20261212T125614Z">
+        <seg>データログのリーズニング</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Demonstrate semantic interoperability</seg>
@@ -2502,6 +2510,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065251Z" creationid="miura" creationdate="20261211T065251Z">
         <seg>RDFに詳しい方であれば、まず最初に気づくのは、プロパティやクラスに対して標準のURIを再利用していないという点でしょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>If you are looking to contribute to the LinkML framework itself, see the :ref:`maintainers` guide.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125545Z" creationid="miura" creationdate="20261212T125545Z">
+        <seg>LinkMLフレームワーク自体に貢献したい場合は、 :ref:`maintainers`ガイドを参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4447,6 +4463,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Schema Developers Guide</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125514Z" creationid="miura" creationdate="20261212T125514Z">
+        <seg>スキーマ開発者ガイド</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Schemasheets</seg>
       </tuv>
@@ -4479,6 +4504,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054559Z" creationid="miura" creationdate="20261211T054559Z">
         <seg>完全な例については [PersonSchema](https://github.com/linkml/linkml/tree/main/examples/PersonSchema) を参照してください</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>See [this presentation](https://lbnl.zoom.us/rec/share/chiJad2dFzJcnvHWnMXjVLOhuTv9z9izp5wcdvfc_EEdXDgpD9EcUiEHot4d8jVk.-qE8OtMpb-06lVi2?startTime=1686841814000) from the LinkML community meeting.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125611Z" creationid="miura" creationdate="20261212T125611Z">
+        <seg>LinkML コミュニティミーティングの[このプレゼンテーション](https://lbnl.zoom.us/rec/share/chiJad2dFzJcnvHWnMXjVLOhuTv9z9izp5wcdvfc_EEdXDgpD9EcUiEHot4d8jVk.-qE8OtMpb-06lVi2?startTime=1686841814000)を参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5414,6 +5448,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010455Z" creationid="miura" creationdate="20261212T010455Z">
         <seg>このセクションでは、[リンクデータ/RDF](https://www.w3.org/standards/semanticweb/data)と組み合わせてLinkMLを活用する方法について解説します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This section is for Python developers who want to use the LinkML framework programmatically to build schemas, work with data, and integrate LinkML into their applications.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125520Z" creationid="miura" creationdate="20261212T125520Z">
+        <seg>このセクションは、LinkMLフレームワークをプログラム的に活用してスキーマを構築し、データを扱い、LinkMLをアプリケーションに統合したいPython開発者のためのものです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6751,6 +6794,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>[linkml-datalog](https://github.com/linkml/linkml-datalog) allows rule-based reasoning over linkml data</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125723Z" creationid="miura" creationdate="20261212T125723Z">
+        <seg>[linkml-datalog](https://github.com/linkml/linkml-datalog) は、linkmlデータを俯瞰したルールベースのリーズニングを提供します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>[linkml-owl](https://github.com/linkml/linkml-owl) allows schemas to be used as templates for generating OWL ontologies from LinkML data</seg>
@@ -6864,6 +6915,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005357Z" creationid="miura" creationdate="20261212T005357Z">
         <seg>JavaScript開発者向けの[TypeScriptジェネレーター](https://linkml.io/linkml/generators/typescript.html)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[valve2linkml](https://github.com/tmprd/valve-linkml/blob/master/valve_linkml/linkml2valve.py) provides a layer of interoperability between these frameworks.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125602Z" creationid="miura" creationdate="20261212T125602Z">
+        <seg>[valve2linkml](https://github.com/tmprd/valve-linkml/blob/master/valve_linkml/linkml2valve.py) はこれらのフレームワーク間の相互運用性の層を提供します。</seg>
       </tuv>
     </tu>
     <tu>
