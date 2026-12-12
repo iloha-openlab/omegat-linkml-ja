@@ -77,6 +77,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>**Review PRs in a timely manner.** Average time-to-review is the clearest signal of a CODEOWNER's commitment.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004738Z" creationid="miura" creationdate="20261212T004738Z">
+        <seg>**プルリクエストは速やかにレビューしてください。** 平均レビュー所要時間は、CODEOWNERの取り組み姿勢を示す最も明確な指標となります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>*note for core developers and contributors*: consult the [maintainers guide](../maintainers/contributing) for using this codebase from GitHub</seg>
@@ -112,6 +121,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>A CODEOWNER who knows they will be slow on a PR — too busy, on holiday, in a release crunch — is expected to say so in the PR and propose a longer window; staying communicative is what matters, silence is not.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004852Z" creationid="miura" creationdate="20261212T004852Z">
+        <seg>PRの対応が遅れることが分かっている共同所有者（多忙、休暇中、リリース直前の繁忙期など）は、その旨をPRの中で明記し、より長い猶予期間を提案することが求められます。重要なのはコミュニケーションを絶やさないことであり、沈黙することではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>A bridge between frameworks</seg>
@@ -123,10 +141,28 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>A few generators are self-contained enough that core-team review adds little.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004949Z" creationid="miura" creationdate="20261212T004942Z">
+        <seg>一部のジェネレーターは十分に自己完結しているため、コアチームレビューはほとんど役に立ちません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>A rapidly growing toolchain</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055018Z" creationid="miura" creationdate="20261211T055018Z">
         <seg>急速に拡大するツールチェーン</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>A structural check on these expectations is built into the workflow: **all PRs require review from at least one other person who is not the author**, including PRs authored by CODEOWNERS or core developers.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004904Z" creationid="miura" creationdate="20261212T004904Z">
+        <seg>これらの期待事項に対する構造的なチェックがワークフローに組み込まれています。**すべてのプルリクエスト（PR）は、作成者以外の少なくとも1名によるレビューが必要**であり、これはCODEOWNERSやコア開発者が作成したPRも例外ではありません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -172,6 +208,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004039Z" creationid="miura" creationdate="20261212T004039Z">
         <seg>帰属</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Avoiding review bottlenecks: the 1-month fallback</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005022Z" creationid="miura" creationdate="20261212T005022Z">
+        <seg>レビューのボトルネックを回避する：1か月のフォールバック策</seg>
       </tuv>
     </tu>
     <tu>
@@ -241,6 +286,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004704Z" creationid="miura" creationdate="20261212T004704Z">
         <seg>CODEOWNERSには、以下のことが求められます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>CODEOWNERS is a stewardship signal, **not a veto**.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005027Z" creationid="miura" creationdate="20261212T005027Z">
+        <seg>「CODEOWNERS」はスチュワードシップのシグナルであり、**拒否権ではありません**。</seg>
       </tuv>
     </tu>
     <tu>
@@ -497,6 +551,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>Exceptions (holidays, unusually complex PRs, release cycles) are normal and expected; persistent multi-week silence is a sign that the stewardship arrangement needs to be revisited.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004843Z" creationid="miura" creationdate="20261212T004843Z">
+        <seg>例外（祝日、異常に複雑なPR、リリースサイクルなど）はごく普通であり、想定の範囲内です。しかし、数週間にわたって連絡が途絶えたままの状態が続く場合は、管理体制の見直しが必要であるという兆候です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>Exercises</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065309Z" creationid="miura" creationdate="20261211T065309Z">
@@ -510,6 +573,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004638Z" creationid="miura" creationdate="20261212T004638Z">
         <seg>CODEOWNERSの期待</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Experiment: delegating self-contained areas</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004935Z" creationid="miura" creationdate="20261212T004935Z">
+        <seg>実験：独立した領域の委譲</seg>
       </tuv>
     </tu>
     <tu>
@@ -696,6 +768,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070047Z" creationid="miura" creationdate="20261211T070042Z">
         <seg>とはいえ、ルートクラスを明示的に指定しておくのが望ましい慣習です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>If CODEOWNERS become unresponsive, the project must still be able to move.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005031Z" creationid="miura" creationdate="20261212T005031Z">
+        <seg>共同所有者が連絡が取れなくなった場合でも、プロジェクトは引き続き進められるようにしなければなりません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1453,6 +1534,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>Rules covering them are marked `EXPERIMENT` in [`.github/CODEOWNERS`](https://github.com/linkml/linkml/blob/main/.github/CODEOWNERS).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005014Z" creationid="miura" creationdate="20261212T005014Z">
+        <seg>これらに関するルールは、[`.github/CODEOWNERS`](https://github.com/linkml/linkml/blob/main/.github/CODEOWNERS) において `EXPERIMENT` とマークされています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>Running the following command will result in errors printed to the console:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002601Z" creationid="miura" creationdate="20261212T002601Z">
@@ -1655,6 +1745,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>The cultural expectation is that most PRs in an owned area receive a substantive review within roughly **two weeks** of review being requested.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004835Z" creationid="miura" creationdate="20261212T004835Z">
+        <seg>管理する領域のPRは、レビュー依頼からおよそ**2週間**以内に実質的なレビューを受け取れることが、慣習的に期待されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>The current default is to use a JSON Schema validator.</seg>
@@ -1693,6 +1791,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>The following fallback applies to every path with a CODEOWNER:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005034Z" creationid="miura" creationdate="20261212T005034Z">
+        <seg>以下のフォールバックは、CODEOWNER が指定されているすべてのパスに適用されます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>The goal is to let those areas move at the pace of the people who care about them rather than at the pace of core-team availability.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005008Z" creationid="miura" creationdate="20261212T005008Z">
+        <seg>その目的は、これらの分野が、コアチームの都合に合わせて進むのではなく、その分野に関心を持つ人々のペースに合わせて進められるようにすることです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>The language is designed to allow for both simple use cases such as describing the column headers in a spreadsheet through to creating a complex interlinked schema.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054507Z" creationid="miura" creationdate="20261211T054507Z">
@@ -1706,6 +1822,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034614Z" creationid="miura" creationdate="20261210T034614Z">
         <seg>最新バージョンは常に以下のようにインストールできます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>The mechanisms below — the 1-month fallback, the project-direction override, and the stepping-down process — exist within that frame.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004914Z" creationid="miura" creationdate="20261212T004914Z">
+        <seg>以下の仕組み――1か月のフォールバック、プロジェクト方針による上書き、および段階的縮小プロセス――は、その枠組みの中に存在しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1823,6 +1948,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004454Z" creationid="miura" creationdate="20261212T004454Z">
         <seg>これにより、書き込み権限を持つユーザーが、コアチームの承認なしに、未割り当て領域に影響を与えるプルリクエストをマージできてしまうという脆弱性が解消されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>This does not preclude participants, at their discretion, from occasionally explicitly requesting approval from the core-team for some reason.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005002Z" creationid="miura" creationdate="20261212T005002Z">
+        <seg>とはいえ、参加者が何らかの理由で、自らの判断により、時折コアチームに明示的に承認を求めることを妨げるものではありません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2077,6 +2211,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>We have not yet adopted a formal numeric threshold here — the [1-month fallback](#avoiding-review-bottlenecks-the-1-month-fallback) is the safety net, not the target.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004857Z" creationid="miura" creationdate="20261212T004857Z">
+        <seg>ここではまだ正式な数値基準は設けておりません――[1か月のフォールバック](#avoiding-review-bottlenecks-the-1-month-fallback)は安全策であり、目標ではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>We have successfully fixed one of the issues with the data!</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T003331Z" creationid="miura" creationdate="20261212T003331Z">
@@ -2125,6 +2268,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004632Z" creationid="miura" creationdate="20261212T004603Z">
         <seg>可能な限り、各ルールには**少なくとも2名**を記載するようにしてください。そうすることで、1人のスチュワードが不在の場合でも、レビューが滞ることがなくなります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Where trusted, established community members know such an area well, we hand it to them outright: they review each other's changes and merge without core-team sign-off.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T004956Z" creationid="miura" creationdate="20261212T004956Z">
+        <seg>その分野に精通した、信頼のおけるベテランのコミュニティメンバーがいる場合は、その分野を彼らに全面的に任せています。彼らは互いの変更内容をレビューし、コアチームの承認なしにマージを行います。</seg>
       </tuv>
     </tu>
     <tu>
