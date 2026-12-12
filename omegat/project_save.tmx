@@ -23,6 +23,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>(you can skip this section if you are not concerned with interacting with data instances via Python)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010029Z" creationid="miura" creationdate="20261212T010029Z">
+        <seg>(Python によるデータインスタンスとのやり取りに関心がない場合は、このセクションを飛ばしても構いません)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>**A default (`*`) rule** requiring `@linkml/core-team` approval on any path not covered by a more specific rule.</seg>
@@ -730,6 +739,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>First compile to jsonschema.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010243Z" creationid="miura" creationdate="20261212T010243Z">
+        <seg>まずはjsonschemaにコンパイルします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>First create a file</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060002Z" creationid="miura" creationdate="20261211T060002Z">
@@ -881,6 +899,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Here we use the biomedical ontology PATO to provide codes/terms for statuses like living and dead:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010020Z" creationid="miura" creationdate="20261212T010020Z">
+        <seg>ここでは、生者・死者といった状態のコードや用語を提供するために、生物医学的存在論PATOを用います。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>How do we express that?</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065524Z" creationid="miura" creationdate="20261211T065524Z">
@@ -966,6 +993,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065240Z" creationid="miura" creationdate="20261211T065240Z">
         <seg>RDFについて詳しくなくても大丈夫です！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If you prefer you can use your own JSON Schema validator.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010240Z" creationid="miura" creationdate="20261212T010158Z">
+        <seg>ご希望であれば、独自の JSON スキーマバリデータを使うこともできます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1159,6 +1195,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>Let's go ahead and fix the data, changing Dracula's vital status from UNDEAD to UNKNOWN:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005955Z" creationid="miura" creationdate="20261212T005955Z">
+        <seg>それでは、データを修正して、ドラキュラの生存状況を「UNDEAD」から「UNKNOWN」に変更しましょう：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>Let's start with a simple data file that contains more than one instance of person.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065818Z" creationid="miura" creationdate="20261211T065818Z">
@@ -1303,6 +1348,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>Mapping Enums to vocabularies</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010008Z" creationid="miura" creationdate="20261212T010008Z">
+        <seg>列挙型の語彙へのマッピング</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>Marking one class to serve as the root of the tree (as "container" of the other classes) is especially important when serializing and deserializing data.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065732Z" creationid="miura" creationdate="20261211T065732Z">
@@ -1386,6 +1440,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002402Z" creationid="miura" creationdate="20261212T002402Z">
         <seg>次に、スキーマに制約を追加する方法について見ていきます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Next we will explore more aspects of the modeling language</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010035Z" creationid="miura" creationdate="20261212T010035Z">
+        <seg>次に、モデリング言語のさらなる側面を探っていきます</seg>
       </tuv>
     </tu>
     <tu>
@@ -1618,6 +1681,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005501Z" creationid="miura" creationdate="20261212T005429Z">
         <seg>パート6:列挙(Enumeration)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Part 7: Slots and inheritance</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010149Z" creationid="miura" creationdate="20261212T010149Z">
+        <seg>パート7:スロットと相続</seg>
       </tuv>
     </tu>
     <tu>
@@ -2284,6 +2356,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>This doesn't affect the basic behavior of tools that use the schema - however, it does provide a better basis for schema mapping, and it does affect the behavior of generated RDF.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010016Z" creationid="miura" creationdate="20261212T010016Z">
+        <seg>これは、スキーマを使用するツールの基本的な動作には影響しませんが、スキーママッピングのためのより良い基盤を提供するとともに、生成されるRDFの動作には影響を与えます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>This doesn't necessarily reflect a "real world" entity in our domain, it's just a convenient holder for our data.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065936Z" creationid="miura" creationdate="20261211T065936Z">
@@ -2296,6 +2377,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002631Z" creationid="miura" creationdate="20261212T002614Z">
         <seg>これは、わたしたちのデータに2つの問題があることを示しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>This involves converting LinkML to JSON-Schema - note that there are some features of LinkML not supported by JSON-Schema, so the current validator is not guaranteed to be complete.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010233Z" creationid="miura" creationdate="20261212T010155Z">
+        <seg>これにはLinkMLをJSON-Schemaに変換する作業が含まれますが、LinkMLの一部機能はJSON-Schemaでサポートされていないため、現在はバリデータの完全性は保証されません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2314,6 +2403,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004431Z" creationid="miura" creationdate="20261212T004431Z">
         <seg>このページでは、LinkMLでの使用方法についてのみ説明しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This should now validate successfully:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010000Z" creationid="miura" creationdate="20261212T010000Z">
+        <seg>これで以下が正常に検証されるはずです:</seg>
       </tuv>
     </tu>
     <tu>
@@ -2395,6 +2493,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055702Z" creationid="miura" creationdate="20261211T055702Z">
         <seg>チュートリアル</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Unlike the `linkml-validate` command, the `gen-json-schema` command does not attempt to automatically infer which class in your schema to use for validation.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010246Z" creationid="miura" creationdate="20261212T010246Z">
+        <seg>'linkml-validate' コマンドとは異なり、'gen-json-schema' コマンドは、スキーマ内のどのクラスをバリデーションに使用するかを自動的に推論しようとはしません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Use in Python</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010027Z" creationid="miura" creationdate="20261212T010027Z">
+        <seg>Python での使用</seg>
       </tuv>
     </tu>
     <tu>
@@ -2629,6 +2745,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>We will now enhance our enums and map the different values to terms from vocabularies or ontologies.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010012Z" creationid="miura" creationdate="20261212T010012Z">
+        <seg>それでは、列挙型を拡張し、それぞれの値を語彙やオントロジーに含まれる用語に紐付けます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Where possible, each rule should list **at least two people** so review is not blocked when one steward is unavailable.</seg>
       </tuv>
@@ -2800,6 +2925,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055602Z" creationid="miura" creationdate="20261211T055602Z">
         <seg>[DataHarmonizer](https://github.com/Public-Health-Bioinformatics/DataHarmonizer)は、LinkMLに適応が進められているオントロジーベースのカレーションツールです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>[Enum Definition](https://w3id.org/linkml/EnumDefinition) class</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010045Z" creationid="miura" creationdate="20261212T010045Z">
+        <seg>[列挙型の定義](https://w3id.org/linkml/EnumDefinition) クラス</seg>
       </tuv>
     </tu>
     <tu>
@@ -3075,6 +3209,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>data-fixed.yaml:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005958Z" creationid="miura" creationdate="20261212T005958Z">
+        <seg>data-fixed.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>data.json:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060323Z" creationid="miura" creationdate="20261211T060323Z">
@@ -3163,6 +3305,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>personinfo-mapped.yaml:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010025Z" creationid="miura" creationdate="20261212T010025Z">
+        <seg>personinfo-mapped.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>personinfo.yaml:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060007Z" creationid="miura" creationdate="20261211T060007Z">
@@ -3206,6 +3356,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>then use this code:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010032Z" creationid="miura" creationdate="20261212T010032Z">
+        <seg>その場合は、次のコードを使用してください：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>using *pattern* to force a field to conform to a regular expression</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002432Z" creationid="miura" creationdate="20261212T002432Z">
@@ -3219,6 +3378,23 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055417Z" creationid="miura" creationdate="20261211T055417Z">
         <seg>スキーマの検証とリンティング</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{ref}`Enums vs strings &lt;faq/modeling:why would i want to use enums over strings?&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010119Z" creationid="miura" creationdate="20261212T010049Z">
+        <seg>{ref}`Enums vs strings &lt;faq/modeling:why would i want to use enums over strings?&gt;`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>{ref}`LinkML Schemas: Enums &lt;schemas/models:enums&gt;`</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T010041Z" creationid="miura" creationdate="20261212T010041Z">
+        <seg>{ref}`LinkMLスキーマ：列挙型 &lt;schemas/models:enums&gt;`</seg>
       </tuv>
     </tu>
 <!-- Alternative translations -->
