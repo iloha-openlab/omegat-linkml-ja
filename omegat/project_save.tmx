@@ -70,6 +70,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>**Core-team override.** If discussion does not produce convergence and the change is consistent with documented LinkML design principles, the [`core-team`](https://github.com/orgs/linkml/teams/core-team) may approve and merge the PR over the CODEOWNER's objection.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125105Z" creationid="miura" creationdate="20261212T125105Z">
+        <seg>**コアチームのオーバーライド。** 議論で収斂が見られず、変更が文書化されたLinkML設計原則に沿った場合、[コアチーム](https://github.com/orgs/linkml/teams/core-team)はCODEOWNERの異議を無視してPRを承認し統合することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>**Derived Schemas**: Inference rules for schemas - for example how [is_a](https://w3id.org/linkml/is_a) is used.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T014844Z" creationid="miura" creationdate="20261212T014844Z">
@@ -83,6 +92,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004725Z" creationid="miura" creationdate="20261212T004725Z">
         <seg>**LinkMLの設計原則に沿って開発を行ってください。** プロジェクトにおいてアーキテクチャの方向性（メタモデル、ジェネレータインターフェース、検証セマンティクス、スキーマ駆動型ワークフロー）が確立されている場合、担当領域における変更はそれらと整合性を保つ必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Discussion first.** Most disagreements resolve when both sides articulate the underlying design principle and trade-off explicitly, in the PR or in a linked governance issue.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125042Z" creationid="miura" creationdate="20261212T125042Z">
+        <seg>**まずは議論から。**ほとんどの意見の相違は、双方が基礎となる設計原則やトレードオフを明確に、PRや関連するガバナンス問題で明確に述べることで解決します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -127,6 +145,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T014850Z" creationid="miura" creationdate="20261212T014830Z">
         <seg>**インスタンス**:LinkMLに含まれるインスタンスデータの形式定義。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>**Intent.** The goal is to prevent stalled PRs, not to route around stewards.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124900Z" creationid="miura" creationdate="20261212T124900Z">
+        <seg>**意図。** 目的は停滞したプルリクエストを防ぐことであって、スチュワードを迂回することではありません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -685,12 +711,30 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>CODEOWNERS exist to ensure technical review by someone familiar with an area; they are not a veto over the project's overall direction.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125017Z" creationid="miura" creationdate="20261212T125017Z">
+        <seg>CODEOWNERSは、その分野に精通した者による技術審査を確保するために存在します。彼らはプロジェクトの全体的な方向性に対する拒否権を持つものではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>CODEOWNERS is a stewardship signal, **not a veto**.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005027Z" creationid="miura" creationdate="20261212T005027Z">
         <seg>「CODEOWNERS」はスチュワードシップのシグナルであり、**拒否権ではありません**。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>CODEOWNERS, the PR author, and any interested core developers should engage at this level before escalating.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125051Z" creationid="miura" creationdate="20261212T125051Z">
+        <seg>CODEOWNERやPR担当、そして関心のあるコア開発者は、エスカレーションする前にこのレベルで関与すべきです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1500,6 +1544,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>From time to time the project will need to make a change that a CODEOWNER opposes — a coordinated change across generators, a deprecation, a meta-model evolution, or a course correction in how an area is built.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125022Z" creationid="miura" creationdate="20261212T125022Z">
+        <seg>時には、プロジェクトがCODEOWNERが反対する変更を行う必要があることもあります――発電機間の協調的な変更、廃止、メタモデルの進化、あるいはエリアの構築方法の軌道修正などです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Further details of specific enforcement policies may be posted separately.</seg>
@@ -2033,6 +2086,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>GitHub's branch protection cannot enforce a time-based fallback automatically: if "Require review from Code Owners" is enabled, CODEOWNER approval is required indefinitely.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124956Z" creationid="miura" creationdate="20261212T124956Z">
+        <seg>GitHubのブランチ保護は時間ベースのフォールバックを自動的に強制できません。「コードオーナーからのレビューを要求」が有効になっている場合、CODEOWNERの承認は無期限に必要となります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Given a schema:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T011443Z" creationid="miura" creationdate="20261212T011443Z">
@@ -2242,6 +2304,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>If a CODEOWNER consistently cannot meet the 1-month window, consider stepping down (see [Stepping down](#stepping-down)) or adding co-owners so that review is not dependent on a single person.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124939Z" creationid="miura" creationdate="20261212T124939Z">
+        <seg>CODEOWNERが1か月の期間を一貫して守れない場合は、退任([退任](#stepping)を参照))を考えるか、共同所有者を追加して、審査が一人の人物に依存しないようにすることを検討します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>If a ``value`` is absent, the key is deleted from the global yaml config.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015505Z" creationid="miura" creationdate="20261212T015505Z">
@@ -2389,6 +2459,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030743Z" creationid="miura" creationdate="20261212T030743Z">
         <seg>別の形式(e.g. html)を指定する場合は、各エンティティタイプごとにテンプレートを組み込んだtemplate_directory引数を指定する必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Implementation note</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124947Z" creationid="miura" creationdate="20261212T124947Z">
+        <seg>実装ノート</seg>
       </tuv>
     </tu>
     <tu>
@@ -4859,6 +4937,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The following escape hatches apply, in order of preference:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125024Z" creationid="miura" creationdate="20261212T125024Z">
+        <seg>以下の脱出ハッチが、好みの順に適用されます:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>The following fallback applies to every path with a CODEOWNER:</seg>
@@ -5299,6 +5386,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>To make this policy effective in GitHub's UI, an [admin](contributor-hierarchy.md) may temporarily remove the CODEOWNER requirement for a specific PR once the month has elapsed, or the policy may be encoded in a bot in the future.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125005Z" creationid="miura" creationdate="20261212T125005Z">
+        <seg>このポリシーをGitHubのUIで効果的にするためには、[admin](contributor-hierarchy.md)が1か月経過後に特定のPRに対するCODEOWNER要件を一時的に解除したり、将来的にボットにポリシーがエンコードされる場合があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>To see an example of data not validating:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060220Z" creationid="miura" creationdate="20261211T060220Z">
@@ -5393,6 +5489,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010246Z" creationid="miura" creationdate="20261212T010246Z">
         <seg>'linkml-validate' コマンドとは異なり、'gen-json-schema' コマンドは、スキーマ内のどのクラスをバリデーションに使用するかを自動的に推論しようとはしません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Until then, the policy is honour-based: core developers should invoke it sparingly and transparently.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125010Z" creationid="miura" creationdate="20261212T125010Z">
+        <seg>それまでは、この方針は名誉に基づくものであり、コア開発者はそれを控えめかつ透明性を持って適用すべきです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5963,10 +6068,28 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>When project direction and a CODEOWNER disagree</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125012Z" creationid="miura" creationdate="20261212T125012Z">
+        <seg>プロジェクトの方向性とCODEOWNERが意見が合わない場合</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>When setting values from the cli, keys for nested models are separated with a `.`.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012622Z" creationid="miura" creationdate="20261212T012622Z">
         <seg>cli から値を設定する際、入れ子モデルのキーは '.' で区切られます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>When the fallback is used, the CODEOWNER remains the CODEOWNER; they may still push back on the merge via follow-up issues or revert PRs if they believe the change was wrong.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124909Z" creationid="miura" creationdate="20261212T124909Z">
+        <seg>フォールバックが使用された場合でも、CODEOWNERはCODEOWNERのままです。変更が間違っていたと判断した場合、その後の問題を通じてマージに反対したり、PRを元に戻したりすることができます。</seg>
       </tuv>
     </tu>
     <tu>
