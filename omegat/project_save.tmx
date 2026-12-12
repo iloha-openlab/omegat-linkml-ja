@@ -1318,10 +1318,51 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Generate SHACL turtle from a LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025747Z" creationid="miura" creationdate="20261212T025747Z">
+        <seg>LinkMLモデルからSHAC Turtleを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate SPARQL queries for validation</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025819Z" creationid="miura" creationdate="20261212T025819Z">
+        <seg>バリデーションのためのSPARQLクエリーを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate SQL DDL representation</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025844Z" creationid="miura" creationdate="20261212T025829Z">
+        <seg>SQL DDL表現</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate SQL DDL representation.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025835Z" creationid="miura" creationdate="20261212T025835Z">
+        <seg>SQL DDL表現を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Generate [SQL Schemas](../generators/sqltable) or  [SQL Alchemy](../generators/sqlalchemy) for use with relational databases and validate your database with [SQL Validation](../generators/sqlvalidation)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054852Z" creationid="miura" creationdate="20261211T054836Z">
         <seg>リレーショナルデータベースで使用するための [SQLスキーマ](../generators/sqltable) または [SQL Alchemy](../generators/sqlalchemy) を生成し、[SQL Validation](../generators/sqlvalidation) を使用してデータベースの検証をができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate a ShEx Schema for a LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025801Z" creationid="miura" creationdate="20261212T025801Z">
+        <seg>LinkMLモデルからShExスキーマを生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1374,6 +1415,22 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Generate an RDF representation of a LinkML...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025723Z" creationid="miura" creationdate="20261212T025723Z">
+        <seg>LinkMLモデルからRDF表現を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate an entire project LinkML schema</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025616Z" creationid="miura" creationdate="20261212T025616Z">
+        <seg>プロジェクト全体のLinkMLスキーマを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Generate documentation folder from a...</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T023752Z" creationid="miura" creationdate="20261212T020257Z">
@@ -1419,6 +1476,30 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T025407Z" creationid="miura" creationdate="20261212T025407Z">
         <seg>LinkMLモデルからjsonld @context定義を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate proto representation of LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025636Z" creationid="miura" creationdate="20261212T025636Z">
+        <seg>LinkMLモデルあｋらproto表現を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate pydantic classes to represent a...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025649Z" creationid="miura" creationdate="20261212T025649Z">
+        <seg>LinkMLモデルからpydanticクラスを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate python classes to represent a...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025712Z" creationid="miura" creationdate="20261212T025712Z">
+        <seg>LinkMLモデルからpython .クラスを生成します。</seg>
       </tuv>
     </tu>
     <tu>
