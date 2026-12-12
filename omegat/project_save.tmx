@@ -70,6 +70,42 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>**Affiliation:** German BioImaging e.V.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131535Z" creationid="miura" creationdate="20261212T131535Z">
+        <seg>**所属:** German BioImaging e.V.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Affiliation:** Indiana University</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131739Z" creationid="miura" creationdate="20261212T131739Z">
+        <seg>**所属:** インディアナ大学</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Affiliation:** National Archives of the Netherlands, TextPast</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131833Z" creationid="miura" creationdate="20261212T131833Z">
+        <seg>**所属:** オランダ国立公文書館、TextPast</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Affiliation:** National Library of Medicine</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131715Z" creationid="miura" creationdate="20261212T131715Z">
+        <seg>**所属:** 国立医学図書館</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>**Affiliation:** NeverBlink</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131401Z" creationid="miura" creationdate="20261212T131401Z">
@@ -101,6 +137,24 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131509Z" creationid="miura" creationdate="20261212T131509Z">
         <seg>**所属:** TIB および NFDI4Chem</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Affiliation:** Thomas Jefferson National Accelerator Facility</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131602Z" creationid="miura" creationdate="20261212T131602Z">
+        <seg>**所属:** トーマス・ジェファーソン国立加速器施設</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Affiliation:** University of North Carolina Chapel Hill</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131638Z" creationid="miura" creationdate="20261212T131638Z">
+        <seg>**所属:** ノースカロライナ大学チャペルヒル校</seg>
       </tuv>
     </tu>
     <tu>
@@ -282,10 +336,34 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>**Presenter:** Anne Thessen</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131636Z" creationid="miura" creationdate="20261212T131636Z">
+        <seg>**プレゼンター:** Anne Thessen</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>**Presenter:** Bruce W. Herr II</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131736Z" creationid="miura" creationdate="20261212T131736Z">
+        <seg>**Presenter:** Bruce W. Herr II</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>**Presenter:** Damien Goutte-Gattat</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131531Z" creationid="miura" creationdate="20261212T131531Z">
         <seg>**Presenter:** Damien Goutte-Gattat</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>**Presenter:** Diana McSpadden</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131559Z" creationid="miura" creationdate="20261212T131559Z">
+        <seg>**Presenter:** Diana McSpadden</seg>
       </tuv>
     </tu>
     <tu>
@@ -306,10 +384,44 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>**Presenter:** Matthew Diller</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131713Z" creationid="miura" creationdate="20261212T131702Z">
+        <seg>**プレゼンター:**  Mathew Diller</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>**Presenter:** Philip Strömert</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131507Z" creationid="miura" creationdate="20261212T131507Z">
         <seg>**プレゼンター:**  Philip Strömert</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>**Presenter:** Simon Kemper</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131829Z" creationid="miura" creationdate="20261212T131829Z">
+        <seg>**Presenter:** Simon Kemper</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Project:** [doi.org/10.18141/3376151](https://doi.org/10.18141/3376151)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131603Z" creationid="miura" creationdate="20261212T131603Z">
+        <seg>**プロジェクト:** [doi.org/10.18141/3376151](https://doi.org/10.18141/3376151)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Project:** [github.com/NIH-NLM/myositis_cdes](https://github.com/NIH-NLM/myositis_cdes)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131717Z" creationid="miura" creationdate="20261212T131717Z">
+        <seg>**プロジェクト:** [github.com/NIH-NLM/myositis_cdes](https://github.com/NIH-NLM/myositis_cdes)</seg>
       </tuv>
     </tu>
     <tu>
@@ -333,6 +445,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>**Project:** [github.com/gouttegd/linkml-guidelines](https://github.com/gouttegd/linkml-guidelines)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131537Z" creationid="miura" creationdate="20261212T131537Z">
+        <seg>**プロジェクト:** [github.com/gouttegd/linkml-guidelines](https://github.com/gouttegd/linkml-guidelines)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>**Project:** [github.com/ncihtan/htan2-data-model](https://github.com/ncihtan/htan2-data-model)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131257Z" creationid="miura" creationdate="20261212T131257Z">
@@ -342,10 +463,37 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>**Project:** [github.com/netwerk-digitaal-erfgoed/heritage_custodian](https://github.com/netwerk-digitaal-erfgoed/heritage_custodian)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131839Z" creationid="miura" creationdate="20261212T131839Z">
+        <seg>**プロジェクト:** [github.com/netwerk-digitaal-erfgoed/heritage_custodian](https://github.com/netwerk-digitaal-erfgoed/heritage_custodian)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Project:** [humanatlas.io](https://humanatlas.io)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131740Z" creationid="miura" creationdate="20261212T131740Z">
+        <seg>**プロジェクト:** [humanatlas.io](https://humanatlas.io)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>**Project:** [nfdi-de.github.io/dcat-ap-plus/latest](https://nfdi-de.github.io/dcat-ap-plus/latest/)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131511Z" creationid="miura" creationdate="20261212T131511Z">
         <seg>**プロジェクト:** [nfdi-de.github.io/dcat-ap-plus/latest](https://nfdi-de.github.io/dcat-ap-plus/latest/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Projects:** [github.com/linkml/linkml-microschema-profile](https://github.com/linkml/linkml-microschema-profile), [github.com/linkml/clinical-microschemas](https://github.com/linkml/clinical-microschemas), [github.com/linkml/bdc-variable-library](https://github.com/linkml/bdc-variable-library)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131641Z" creationid="miura" creationdate="20261212T131641Z">
+        <seg>**プロジェクト:** [github.com/linkml/linkml-microschema-profile](https://github.com/linkml/linkml-microschema-profile)、[github.com/linkml/clinical-microschemas](https://github.com/linkml/clinical-microschemas)、[github.com/linkml/bdc-variable-library](https://github.com/linkml/bdc-variable-library)</seg>
       </tuv>
     </tu>
     <tu>
@@ -409,6 +557,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130920Z" creationid="miura" creationdate="20261212T130920Z">
         <seg>**Slack**: 『参加するにはこのフォームを送信&lt;https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog&gt;』_</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Slides:** &lt;https://doi.org/10.5281/zenodo.24793891&gt;</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131741Z" creationid="miura" creationdate="20261212T131741Z">
+        <seg>**スライド:** &lt;https://doi.org/10.5281/zenodo.24793891&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -700,10 +857,28 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>A Common Data Element (CDE) is a standardized representation of a measurement or survey question and its permissible answers.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131645Z" creationid="miura" creationdate="20261212T131645Z">
+        <seg>共通データ要素(CDE)とは、測定や調査の質問とその許容回答の標準化された表現です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>A LinkML-based metadata framework for the Open Microscopy Metadata model to enable easy extension, data exchange with instrument manufacturers, and integration with related models.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130726Z" creationid="miura" creationdate="20261212T130726Z">
         <seg>Open Microscopy Metadata モデル向けのLinkMLベースのメタデータフレームワークで、機器メーカーとの簡単な拡張、データ交換、関連モデルとの統合を可能にします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>A Shared LinkML Metadata Schema for FAIR, Machine-Actionable Scientific Data, Models, Agents, and Resources</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131553Z" creationid="miura" creationdate="20261212T131553Z">
+        <seg>FAIR、機械操作可能な科学データ、モデル、エージェント、リソースのための共有LinkMLメタデータスキーマ</seg>
       </tuv>
     </tu>
     <tu>
@@ -1029,6 +1204,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>As AI, scientific machine learning, and agentic workflows become central to Department of Energy (DOE) science, machine-actionable metadata must cover not only datasets but also models, agents, software, and computing resources.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131609Z" creationid="miura" creationdate="20261212T131609Z">
+        <seg>AI、科学的機械学習、エージェントワークフローがエネルギー省(DOE)の科学の中心となる中、機械で実行可能なメタデータはデータセットだけでなく、モデル、エージェント、ソフトウェア、コンピューティングリソースもカバーしなければなりません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>As always, you can consult the [FAQ](../faq/index) if you have issues.</seg>
@@ -1211,6 +1395,24 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T031000Z" creationid="miura" creationdate="20261212T031000Z">
         <seg>デフォルトでは、tree_rootからアクセス可能なすべてのエンティティが含まれます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>CDEs are standardized pairs of questions and allowed responses that are intended to be reused in multiple studies.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131722Z" creationid="miura" creationdate="20261212T131722Z">
+        <seg>CDEは、複数の研究で再利用されることを想定した、標準化された質問ペアと許容された回答のことです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>CDEs were designed to facilitate interoperability across biomedical studies, but do not yet meet this computability need.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131649Z" creationid="miura" creationdate="20261212T131649Z">
+        <seg>CDEは生物医学研究間の相互運用性を促進するために設計されましたが、まだこの計算可能性の要件を満たしていません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1488,6 +1690,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055659Z" creationid="miura" creationdate="20261211T055659Z">
         <seg>目次：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Controlled vocabularies, persistent identifiers, and typed relationships connect artifacts into a navigable scientific resource network.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131616Z" creationid="miura" creationdate="20261212T131616Z">
+        <seg>制御された語彙、永続的な識別子、型付き関係が遺物をナビゲート可能な科学リソースネットワークに結びつけます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1894,6 +2105,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Each card pairs validated structured data with human-readable context, enabling automated processing and understanding.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131613Z" creationid="miura" creationdate="20261212T131613Z">
+        <seg>各カードは、検証済みの構造化データと人間が読みやすい文脈を組み合わせ、自動処理と理解を可能にします。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Embedded diagrams in documentation via `gen-doc`</seg>
@@ -2161,6 +2381,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>FAIR-aligned features include discovery, access, interoperability, reuse, governance, and AI use.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131615Z" creationid="miura" creationdate="20261212T131615Z">
+        <seg>FAIRに整合した特徴には、発見、アクセス、相互運用性、再利用、ガバナンス、AI利用が含まれます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Feature: Easy to author schemas</seg>
@@ -2274,6 +2503,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>For example, the QUAREP-LiMi Consortium is migrating its model for image acquisition metadata from XML Schema to LinkML; the Imaging-PHD project will use LinkML to define its Persistent Hardware Descriptors; and LinkML is under consideration to define at least parts of the Next Generation File Format (OME-NGFF, aka “OME-Zarr”).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131542Z" creationid="miura" creationdate="20261212T131542Z">
+        <seg>例えば、QUAREP-LiMiコンソーシアムは画像取得メタデータのモデルをXMLスキーマからLinkMLへ移行しています。Imaging-PHDプロジェクトではLinkMLを用いて永続ハードウェアディスクリプタを定義する予定です。LinkMLは次世代ファイルフォーマット(OME-NGFF、別名「OME-Zarr」)の少なくとも一部を定義する計画が進められています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>For example, to generate a Mermaid ER diagram:</seg>
@@ -2359,6 +2597,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130656Z" creationid="miura" creationdate="20261212T130656Z">
         <seg>スプレッドシートから検証済みデータ入力まで:Vibeコーディング、LinkMLスキーマおよびGH Pagesデータハーモナイザーインスタンス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>From this, we created clinical microschemas for numerical measurements, disease status, procedure status, and drug exposures, specifying required metadata, units, and plausible value ranges.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131655Z" creationid="miura" creationdate="20261212T131655Z">
+        <seg>これをもとに、数値測定、疾患状態、処置状態、薬物曝露に関する臨床マイクロスキーマを作成し、必要なメタデータ、単位、および妥当な値範囲を指定しました。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2843,6 +3090,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Generating the Human Reference Atlas KG</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131732Z" creationid="miura" creationdate="20261212T131732Z">
+        <seg>ヒューマンリファレンスアトラスKGの生成</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Generator class to use.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T031226Z" creationid="miura" creationdate="20261212T031226Z">
@@ -2955,6 +3211,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Governance, sensitivity, licensing, and access details enable responsible reuse by humans and machines.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131619Z" creationid="miura" creationdate="20261212T131619Z">
+        <seg>ガバナンス、センシティブ、ライセンス、アクセスの詳細により、人間と機械による責任ある再利用が可能になります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Gracefully accepting constructive criticism</seg>
@@ -3036,6 +3301,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Heritage/Data Custodian</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131825Z" creationid="miura" creationdate="20261212T131825Z">
+        <seg>ヘリテージ/データ・カストディアン</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Hibernate (Java)</seg>
       </tuv>
@@ -3068,6 +3342,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125245Z" creationid="miura" creationdate="20261212T125245Z">
         <seg>CODEOWNERステータスへの昇格方法</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>However, NIH CDEs specific to the instruments and assessments used for myositis research have not yet been developed.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131726Z" creationid="miura" creationdate="20261212T131726Z">
+        <seg>しかし、筋炎研究に用いられる機器や評価に特化したNIHのCDEはまだ開発されていません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3519,6 +3802,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>In total, we developed 852 CDEs in LinkML that are being deposited for reuse in REDCap electronic data capture forms and the NIH CDE Repository.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131731Z" creationid="miura" creationdate="20261212T131731Z">
+        <seg>合計で852件のCDEをLinkMLで開発し、REDCap電子データキャプチャフォームやNIH CDEリポジトリへの再利用のために保存しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Include ER diagram of the entire schema on index page.</seg>
       </tuv>
@@ -3691,6 +3983,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131522Z" creationid="miura" creationdate="20261212T131522Z">
         <seg>これは、任意のドメインがインポートして独自のDCAT-AP準拠アプリケーションプロファイルに特化できる汎用クラスとプロパティセットを提供します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>It provides standard terminologies and data structures for describing specimens, biological structures, and spatial positions of experimental datasets and ontology-linked reference anatomical structures (ASs), cell types (CTs), and biomarkers (Bs).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131812Z" creationid="miura" creationdate="20261212T131812Z">
+        <seg>これは、実験データセットおよびオントロジーに連結された参照解剖構造(AS)、細胞型(CT)、バイオマーカー(Bs)の標本、生物学的構造、空間的位置を記述するための標準用語とデータ構造を提供します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3996,6 +4297,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>LinkML Common Data Element Microschemas to Support Reuse of Myositis Clinical Research Data</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131700Z" creationid="miura" creationdate="20261212T131700Z">
+        <seg>筋炎臨床研究データの再利用を支援するLinkML共通データ要素マイクロスキーマ</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>LinkML Global Configuration</seg>
       </tuv>
@@ -4249,6 +4559,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130332Z" creationid="miura" creationdate="20261212T130332Z">
         <seg>Maia Kapur</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Making the “Common” in CDEs More Common Using LinkML and Microschemas</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131626Z" creationid="miura" creationdate="20261212T131626Z">
+        <seg>LinkMLとマイクロスキーマを用いてCDEにおける「共通」をより一般的にする</seg>
       </tuv>
     </tu>
     <tu>
@@ -5556,6 +5875,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Recently, US Congress appropriated funding for the development of CDEs for chronic autoimmune diseases to help accelerate clinical research in this area.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131724Z" creationid="miura" creationdate="20261212T131724Z">
+        <seg>最近、米国議会は慢性自己免疫疾患のCDE開発のための資金を割り当て、この分野の臨床研究を加速させました。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Recording</seg>
       </tuv>
@@ -5614,6 +5942,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060309Z" creationid="miura" creationdate="20261211T060309Z">
         <seg>リレーショナルデータベース</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Relationships such as is derived from, is trained on, processes, and runs on support provenance, workflow composition, and grounded agent reasoning.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131618Z" creationid="miura" creationdate="20261212T131618Z">
+        <seg>サポートの出所、学習、処理、そしてサポートの出所、ワークフロー構成、そして根拠のあるエージェントの推論に基づいて動くような関係性。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5978,6 +6315,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Session 2: Public-sector, library, geo &amp; cross-domain schemas</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131623Z" creationid="miura" creationdate="20261212T131623Z">
+        <seg>セッション2:公共部門、図書館、地理的およびクロスドメインスキーマ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Session-global configuration (see docs/config/index.md for documentation)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012833Z" creationid="miura" creationdate="20261212T012833Z">
@@ -6033,6 +6379,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015055Z" creationid="miura" creationdate="20261212T015055Z">
         <seg>LinkMLオーガニゼーション内には、モデルの進化に応じてサブセット化や変換を行うlinkml_transformer(https://github.com/linkml/linkml-transformer)、CURIE拡張を作成するプレフィックスマップ(https://github.com/linkml/prefixmaps)、LinkML準拠データの可視化を生成するlinkml-renderer(https://github.com/linkml/linkml-renderer)など、いくつかの新しいリポジトリが作成されました。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Several projects in the bioimaging community have adopted or are on the verge of adopting LinkML as the schema definition language of choice to formally describe imaging (meta)data.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131539Z" creationid="miura" creationdate="20261212T131539Z">
+        <seg>バイオイメージングコミュニティのいくつかのプロジェクトが、イメージング(メタデータ)データを正式に記述するためのスキーマ定義言語としてLinkMLを採用しているか、採用寸前にあります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6244,6 +6599,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>The Human Reference Atlas (HRA) for the healthy, adult body is being developed by a team of international, interdisciplinary experts across 25+ consortia.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131804Z" creationid="miura" creationdate="20261212T131804Z">
+        <seg>健康な成人体のためのヒューマン・リファレンス・アトラス(HRA)は、25+のコンソーシアムにまたがる国際的かつ学際的な専門家チームによって開発されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>The Human Tumor Atlas Network (HTAN) is a National Cancer Institute-funded program developing multimodal atlases of human cancers.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131325Z" creationid="miura" creationdate="20261212T131325Z">
@@ -6328,6 +6692,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T014758Z" creationid="miura" creationdate="20261212T014758Z">
         <seg>LinkML 仕様には永続的な URL があります:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The National Institutes of Health (NIH) Strategic Plan for Data Science promotes the use of common data elements (CDE) to enhance research data interoperability and reuse in adherence with FAIR principles.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131719Z" creationid="miura" creationdate="20261212T131719Z">
+        <seg>米国国立衛生研究所(NIH)のデータサイエンス戦略計画は、FAIR原則に準拠した研究データの相互運用性と再利用を高めるために共通データ要素(CDE)の利用を促進しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6579,6 +6952,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The guidelines aim to promote schemas that are easily reusable, composable, and extensible while preserving backward, and ideally forward, compatibility.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131548Z" creationid="miura" creationdate="20261212T131548Z">
+        <seg>ガイドラインは、後方互換性、理想的には前方互換性を維持しつつ、容易に再利用可能でコンポーザ可能かつ拡張可能なスキーマを促進することを目的としています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>The language is designed to allow for both simple use cases such as describing the column headers in a spreadsheet through to creating a complex interlinked schema.</seg>
@@ -6621,6 +7003,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125112Z" creationid="miura" creationdate="20261212T125112Z">
         <seg>異議申し立てはPRに記録され、削除されるわけではありません。CODEOWNERは変更が誤りだと判断した場合、PRの復帰やガバナンスの問題を提出することがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The presentation covers the schema, standards alignment, validation tools, and integration with emerging xCard registries and discovery services.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131621Z" creationid="miura" creationdate="20261212T131621Z">
+        <seg>プレゼンテーションでは、スキーマ、標準整合、検証ツール、そして新興の xCard レジストリやディスカバリーサービスとの統合について説明しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The presentation explains how the HRA Knowledge Graph is constructed including its extensible architecture, LinkML usage, automated normalization, enrichment, and publishing pipeline, Linked Open Data deployment, and access through SPARQL, REST APIs, and interactive applications.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131818Z" creationid="miura" creationdate="20261212T131818Z">
+        <seg>プレゼンテーションでは、HRAナレッジグラフの構築方法を説明し、その拡張可能なアーキテクチャ、LinkMLの活用、自動化された正規化、エンリッチメント、公開パイプライン、リンクオープンデータの展開、そしてSPARQL、REST API、インタラクティブアプリケーションを通じたアクセスについて説明しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6830,6 +7230,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This broadening adoption creates a need to ensure that independently developed LinkML schemas are interoperable.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131544Z" creationid="miura" creationdate="20261212T131544Z">
+        <seg>この採用の拡大により、独立して開発されたLinkMLスキーマが相互運用可能であることを確保する必要が生じています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>This can be visualized using [rdf-grapher](https://www.ldf.fi/service/rdf-grapher) as:</seg>
@@ -7027,6 +7436,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>This talk presents a shared LinkML-based framework and extensible “xCards” for describing these resources.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131612Z" creationid="miura" creationdate="20261212T131612Z">
+        <seg>本講演では、これらのリソースを記述するための共通のLinkMLベースのフレームワークと拡張可能な「xCards」を紹介します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>This talk will focus on the schema tooling.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131329Z" creationid="miura" creationdate="20261212T131329Z">
@@ -7081,6 +7499,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>To address this need, we are working with the International Myositis Assessment and Clinical Studies (IMACS) Group to develop CDEs for the myositis research community.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131727Z" creationid="miura" creationdate="20261212T131727Z">
+        <seg>このニーズに対応するため、私たちは国際筋炎評価臨床研究(IMACS)グループと協力し、筋炎研究コミュニティ向けのCDEを開発しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>To address this, we developed a generalizable LinkML microschema that defines an observation as a key-value pair.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131653Z" creationid="miura" creationdate="20261212T131653Z">
+        <seg>これに対応するため、観測値をキーと値のペアとして定義する一般化可能なLinkMLマイクロスキーマを開発しました。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>To create an ER diagram for selected classes, use the --classes option.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T031003Z" creationid="miura" creationdate="20261212T031003Z">
@@ -7094,6 +7530,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012233Z" creationid="miura" creationdate="20261212T012233Z">
         <seg>これを行うには、メインの[linkml-registry](https://linkml.io/linkml-registry/)メタデータファイル(こちら)にGitHubプルリクエスト(PR)を作成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>To enhance the interoperability and reusability of these CDEs, we used LinkML to develop data representation design patterns (i.e., bundles) that we mapped to ontologies and OMOP.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131729Z" creationid="miura" creationdate="20261212T131729Z">
+        <seg>これらのCDEの相互運用性と再利用性を高めるため、LinkMLを用いてデータ表現設計パターン(すなわちバンドル)を開発し、それをオントロジーやOMOPにマッピングしました。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7139,6 +7584,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034625Z" creationid="miura" creationdate="20261210T034625Z">
         <seg>イメージからシェルを起動するには：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>To that effect, we are establishing a set of guidelines and recommendations for schema authors, that we propose as a complement to LinkML’s own documentation.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131546Z" creationid="miura" creationdate="20261212T131546Z">
+        <seg>そのために、私たちは LinkML 自身のドキュメントを補完する形で、スキーマ作成者向けのガイドラインと推奨事項を策定しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7541,6 +7995,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>We aim to show that a computationally actionable CDE can support data validation and integration across disciplines at scale.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131659Z" creationid="miura" creationdate="20261212T131659Z">
+        <seg>計算的に実行可能なCDEが、大規模に学問分野間のデータ検証と統合を支援できることを示そうとしています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>We also interact with our community on our Slack channel and via a mailing list.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015139Z" creationid="miura" creationdate="20261212T015139Z">
@@ -7572,6 +8035,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005343Z" creationid="miura" creationdate="20261212T005334Z">
         <seg>また、[SQL Alchemy モデルの作成](https://linkml.io/linkml/generators/sqlalchemy.html)用のジェネレーターも提供しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>We are applying these microschemas to the NHLBI BioData Catalyst ® (BDC) to test their efficacy for cross-study data integration.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131656Z" creationid="miura" creationdate="20261212T131656Z">
+        <seg>これらのマイクロスキーマをNHLBI BioData Catalyst ®(BDC)に適用し、クロススタディデータ統合の有効性を検証しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7809,6 +8281,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>We will also create environmental microschemas to test cross-domain interoperability, linking clinical and geospatial data.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131657Z" creationid="miura" creationdate="20261212T131657Z">
+        <seg>また、臨床データと地理空間データを結びつけるクロスドメインの相互運用性を検証するための環境マイクロスキーマも作成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>We will get to this later.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065259Z" creationid="miura" creationdate="20261211T065259Z">
@@ -7961,6 +8442,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130408Z" creationid="miura" creationdate="20261212T130408Z">
         <seg>境界を越えた作業:[ゼブラフィッシュ表現型アトラスプロジェクト](https://zappfish.org/ 年)におけるLinkML</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Working with CDEs is largely manual, constrained by partially overlapping CDEs and metadata that are implied rather than explicit, limiting interoperability at scale.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131652Z" creationid="miura" creationdate="20261212T131652Z">
+        <seg>CDEの運用は主に手動で行われ、部分的に重複するCDEや、明示的ではなく暗黙のメタデータによって制約を受け、大規模での相互運用性が制限されています。</seg>
       </tuv>
     </tu>
     <tu>
