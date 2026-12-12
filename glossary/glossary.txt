@@ -19,3 +19,4 @@ field	フィールド
 entities	エンティティ
 first-class	ファーストクラス
 generators	ジェネレータ
+LinkML organization	LinkMLオーガニゼーション
