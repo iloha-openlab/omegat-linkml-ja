@@ -185,6 +185,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>**Realignment of stewardship.** If the misalignment between a CODEOWNER and the project's direction is persistent across many PRs in an area, repeated case-by-case overrides become a poor substitute for a clear stewardship arrangement.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125118Z" creationid="miura" creationdate="20261212T125118Z">
+        <seg>**スチュワードシップの再調整。** CODEOWNERとプロジェクトの方向性の不一致が、ある地域の多くのPRで持続する場合、ケースバイケースの繰り返されるオーバーライドは、明確なスチュワードシップの取り決めの代わりにはならない。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>**Required** Path to the LinkML schema YAML file</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030656Z" creationid="miura" creationdate="20261212T030656Z">
@@ -617,12 +626,39 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Be a member of the [`developers-collaborators`](https://github.com/orgs/linkml/teams/developers-collaborators) team.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125302Z" creationid="miura" creationdate="20261212T125302Z">
+        <seg>[開発者協力者](https://github.com/orgs/linkml/teams/developers-collaborators)チームのメンバーになりましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Because GitHub applies the *last* matching rule, the per-subsystem rules below still take precedence over the default for their own paths.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004500Z" creationid="miura" creationdate="20261212T004500Z">
         <seg>GitHubでは「*最後*に一致したルール」が適用されるため、以下のサブシステムごとのルールは、それぞれのパスに関してはデフォルトのルールよりも優先されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Before requesting CODEOWNER status for an area, you should:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125258Z" creationid="miura" creationdate="20261212T125258Z">
+        <seg>エリアのCODEOWNERステータスを申請する前に、次のことを行ってください:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Being a CODEOWNER is how a collaborator grows into reviewing and merging authority in a specific area.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125250Z" creationid="miura" creationdate="20261212T125250Z">
+        <seg>CODEOWNERであることは、コラボレーターが特定の分野における権限の審査と統合へと成長していく方法です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -729,6 +765,22 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>CODEOWNERS retain their role and their voice; what the override removes is the ability for a single person to indefinitely block a change the wider project supports.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125201Z" creationid="miura" creationdate="20261212T125201Z">
+        <seg>CODEOWNERSはその役割と発言権を保持します。しかし、オーバーライドによって失われるのは、プロジェクト全体が支える変更を一人の人物が無期限にブロックする能力です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>CODEOWNERS take on real responsibility — sustained review, area-level stewardship, mentoring — and the project depends on that work in ways that go beyond a sign-off button.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125232Z" creationid="miura" creationdate="20261212T125218Z">
+        <seg>CODEOWNERSは継続的なレビュー、領域レベルの管理、メンタリングといった真の責任を担い、プロジェクトは単なる承認ボタンを超えた形でその仕事に依存しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>CODEOWNERS, the PR author, and any interested core developers should engage at this level before escalating.</seg>
@@ -795,6 +847,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T003432Z" creationid="miura" creationdate="20261212T003432Z">
         <seg>行動規範</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Combined with the no-self-merge rule, the result is symmetrical: neither a CODEOWNER nor the core team can push a direction through an owned area without substantive engagement from someone else.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125210Z" creationid="miura" creationdate="20261212T125210Z">
+        <seg>自己統合禁止ルールと組み合わさることで、結果は対称的です。CODEOWNERもコアチームも、他の誰かの実質的な関与なしに所有エリア内で方向性を押し進めることができません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2139,6 +2200,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Have a track record of **sustained, quality contributions** to the area in question, demonstrated over an extended period.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125501Z" creationid="miura" creationdate="20261212T125501Z">
+        <seg>対象分野に対して長期間にわたって持続的かつ質の高い貢献を行ってきた実績があること。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Helpful in including deprecated classes and slots in a separate YAML, and including it when necessary but not by default (e.g. in documentation or for backwards compatibility)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030841Z" creationid="miura" creationdate="20261212T030841Z">
@@ -2187,6 +2257,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065524Z" creationid="miura" creationdate="20261211T065524Z">
         <seg>それをどう表現すればいいのでしょうか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>How to ascend to CODEOWNER status</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125245Z" creationid="miura" creationdate="20261212T125245Z">
+        <seg>CODEOWNERステータスへの昇格方法</seg>
       </tuv>
     </tu>
     <tu>
@@ -2432,6 +2511,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065240Z" creationid="miura" creationdate="20261211T065240Z">
         <seg>RDFについて詳しくなくても大丈夫です！</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If you are not yet, see the [contributor hierarchy](contributor-hierarchy.md) for how to join.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125322Z" creationid="miura" creationdate="20261212T125322Z">
+        <seg>まだ参加していない場合は、[投稿者階層](contributor-hierarchy.md)で参加方法を確認してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2743,6 +2831,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>It is the primary path between ["collaborator"](contributor-hierarchy.md) and ["core developer"](contributor-hierarchy.md).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125254Z" creationid="miura" creationdate="20261212T125254Z">
+        <seg>これは、[共同研究者](contributor-hierarchy.md)と[コア開発者](contributor-hierarchy.md)の間の主要な経路です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>JSON Schema</seg>
       </tuv>
@@ -2931,6 +3028,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T011156Z" creationid="miura" creationdate="20261212T011156Z">
         <seg>JSONスキーマを見てみましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Like the 1-month fallback, this escape hatch is intended to keep the project moving, not to route around stewards.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125145Z" creationid="miura" creationdate="20261212T125145Z">
+        <seg>1か月のバックアップと同様に、この脱出ハッチはプロジェクトを進めさせるためのものであり、スチュワードを迂回するためのものではありません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4840,6 +4946,23 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>The appropriate response is to revisit ownership of the area; see [Stepping down](#stepping-down).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125139Z" creationid="miura" creationdate="20261212T125122Z">
+        <seg>適切な対応は、その領域の所有権を再検討することです。[退任](#stepping-down)を参照。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The arrangement is **collaborative**: stewardship comes with real decision-making weight in an area, and a steward who has carried that work should not feel their judgement is treated as advisory or their voice as one input among many.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125221Z" creationid="miura" creationdate="20261212T125221Z">
+        <seg>この取り決めは**協働的**です。スチュワードシップには、その分野における実際の意思決定の重みが伴います。そして、その仕事を担ってきたスチュワードは、自分の判断が助言として扱われたり、声が多くの意見のひとつに過ぎないと感じるべきではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>The attribute syntax is just a convenient layer on this, but explicit declaration of slots is often preferred for reuse.</seg>
@@ -5006,6 +5129,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010409Z" creationid="miura" creationdate="20261212T010409Z">
         <seg>次のセクションでは、RDFデータの取り扱いについて解説します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The objection is recorded in the PR — it is not erased — and the CODEOWNER may follow up with a revert PR or a governance issue if they believe the change was wrong.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125112Z" creationid="miura" creationdate="20261212T125112Z">
+        <seg>異議申し立てはPRに記録され、削除されるわけではありません。CODEOWNERは変更が誤りだと判断した場合、PRの復帰やガバナンスの問題を提出することがあります。</seg>
       </tuv>
     </tu>
     <tu>
