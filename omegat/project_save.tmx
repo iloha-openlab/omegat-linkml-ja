@@ -177,6 +177,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>.env file</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012759Z" creationid="miura" creationdate="20261212T012742Z">
+        <seg>.env ファイル</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg><bpt i="1" x="1">&lt;g1&gt;</bpt>linkml<ept i="1">&lt;/g1&gt;</ept></seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034258Z" creationid="miura" creationdate="20261210T034258Z">
@@ -253,6 +261,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004904Z" creationid="miura" creationdate="20261212T004904Z">
         <seg>これらの期待事項に対する構造的なチェックがワークフローに組み込まれています。**すべてのプルリクエスト（PR）は、作成者以外の少なくとも1名によるレビューが必要**であり、これはCODEOWNERSやコア開発者が作成したPRも例外ではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>API</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012826Z" creationid="miura" creationdate="20261212T012826Z">
+        <seg>API</seg>
       </tuv>
     </tu>
     <tu>
@@ -684,6 +700,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Distinct from generator and project configs, which control the behavior of specific generators and projects, respectively.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012844Z" creationid="miura" creationdate="20261212T012844Z">
+        <seg>ジェネレーターやプロジェクト設定とは別で、それぞれ特定のジェネレーターやプロジェクトの動作を制御します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Don't worry if you don't know much about JSON-Schema.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060106Z" creationid="miura" creationdate="20261211T060106Z">
@@ -786,6 +811,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065105Z" creationid="miura" creationdate="20261211T065105Z">
         <seg>スキーマの例: [ [PersonInfo](https://github.com/linkml/linkml/blob/main/examples/PersonSchema/personinfo.yaml) | [Biolink](https://github.com/biolink/biolink-model/blob/master/biolink-model.yaml) | [LinkML](https://github.com/linkml/linkml-model/blob/main/linkml_model/model/schema/meta.yaml) | [SSSOM](https://github.com/mapping-commons/sssom/blob/master/src/sssom_schema/schema/sssom_schema.yaml) ]</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv xml:lang="en">
+        <seg>Examples</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012736Z" creationid="miura" creationdate="20261212T012736Z">
+        <seg>例</seg>
       </tuv>
     </tu>
     <tu>
@@ -1119,6 +1153,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Global LinkML configuration that determines the behavior of linkml in a given shell session.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012837Z" creationid="miura" creationdate="20261212T012837Z">
+        <seg>特定のシェルセッションにおけるlinkmlの動作を決定するグローバルLinkML構成。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Global configuration in linkml uses [`pydantic-settings`](https://docs.pydantic.dev/latest/concepts/pydantic_settings/)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012507Z" creationid="miura" creationdate="20261212T012507Z">
@@ -1239,6 +1282,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005031Z" creationid="miura" creationdate="20261212T005031Z">
         <seg>共同所有者が連絡が取れなくなった場合でも、プロジェクトは引き続き進められるようにしなければなりません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>If ``config_file`` is relative, make it absolute underneath user_dir</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013029Z" creationid="miura" creationdate="20261212T012847Z">
+        <seg>もし ``config_file`` が相対フォルダ指定なら、必ずユーザディレクトリ配下にしてください</seg>
       </tuv>
     </tu>
     <tu>
@@ -2772,6 +2823,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010935Z" creationid="miura" creationdate="20261212T010935Z">
         <seg>{ref}`FAQ：属性とスロットの違い &lt;faq/modeling:when should i use attributes vs slots?&gt;` をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Session-global configuration (see docs/config/index.md for documentation)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012833Z" creationid="miura" creationdate="20261212T012833Z">
+        <seg>セッショングローバル構成(ドキュメントについてはdocs/config/index.mdを参照)</seg>
       </tuv>
     </tu>
     <tu>
@@ -4471,6 +4531,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv xml:lang="en">
+        <seg>cli</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012822Z" creationid="miura" creationdate="20261212T012822Z">
+        <seg>CLI</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>code for use by developers (data class in Python, Java, and Typescript, ORMs, enumerations)</seg>
@@ -4582,6 +4651,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055504Z" creationid="miura" creationdate="20261211T055504Z">
         <seg>簡単な[スキーマのプログラム操作](../developers/manipulating-schemas)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>env vars</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012815Z" creationid="miura" creationdate="20261212T012740Z">
+        <seg>環境変数</seg>
       </tuv>
     </tu>
     <tu>
@@ -4710,6 +4787,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>linkml_config.yaml</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012739Z" creationid="miura" creationdate="20261212T012739Z">
+        <seg>linkml_config.yaml</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>or alternatively using the sqlite3 module from Python (if you don't have sqlite3 installed)</seg>
@@ -4748,6 +4833,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060007Z" creationid="miura" creationdate="20261211T060007Z">
         <seg>personinfo.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>pyproject.toml</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012752Z" creationid="miura" creationdate="20261212T012752Z">
+        <seg>pyproject.toml</seg>
       </tuv>
     </tu>
     <tu>
