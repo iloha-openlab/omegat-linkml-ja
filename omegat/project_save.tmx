@@ -1351,6 +1351,46 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Generate SQL validation queries from...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025910Z" creationid="miura" creationdate="20261212T025910Z">
+        <seg>LinkMLモデルからSQL 検証クエリを.生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate SSSOM TSV to represent a LinkML...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025930Z" creationid="miura" creationdate="20261212T025930Z">
+        <seg>LinkMLモデルからSSSOM TSVを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate TSV summary files for viewing in...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T025950Z" creationid="miura" creationdate="20261212T025950Z">
+        <seg>TSVサマリーファイルを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate TerminusDB JSON-LD schema from a...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030022Z" creationid="miura" creationdate="20261212T030022Z">
+        <seg>LinkMLモデルからTerminusDB JSON-LD スキーマを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Generate YARRRML mappings from a LinkML...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030152Z" creationid="miura" creationdate="20261212T030152Z">
+        <seg>LinkMLのモデルから YARRRML マッピングを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Generate [SQL Schemas](../generators/sqltable) or  [SQL Alchemy](../generators/sqlalchemy) for use with relational databases and validate your database with [SQL Validation](../generators/sqlvalidation)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054852Z" creationid="miura" creationdate="20261211T054836Z">
@@ -4272,6 +4312,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015817Z" creationid="miura" creationdate="20261212T015817Z">
         <seg>ユーティリティ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Validate input and produce fully resolved...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030120Z" creationid="miura" creationdate="20261212T030120Z">
+        <seg>入力を検証して、完全に解決したモデルを生成します。</seg>
       </tuv>
     </tu>
     <tu>
