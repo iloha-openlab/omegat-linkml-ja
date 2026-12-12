@@ -870,6 +870,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Community Meetings</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125959Z" creationid="miura" creationdate="20261212T125959Z">
+        <seg>コミュニティミーティング</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Compilation to [SHACL](../generators/shacl) and [ShEx](../generators/shex)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054704Z" creationid="miura" creationdate="20261211T054704Z">
@@ -1079,6 +1088,23 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T124338Z" creationid="miura" creationdate="20261212T124318Z">
         <seg>Data Harmonizer</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Data Rendering</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125838Z" creationid="miura" creationdate="20261212T125807Z">
+        <seg>データ可視化</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Data Transformation</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125746Z" creationid="miura" creationdate="20261212T125746Z">
+        <seg>データ変換</seg>
       </tuv>
     </tu>
     <tu>
@@ -2873,6 +2899,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Join the LinkML community for regular sessions featuring presentations on LinkML applications, best practices, and community projects.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130002Z" creationid="miura" creationdate="20261212T130002Z">
+        <seg>LinkMLコミュニティに参加し、LinkMLアプリケーション、ベストプラクティス、コミュニティプロジェクトに関する定期セッションに参加しましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Keys</seg>
       </tuv>
@@ -3733,6 +3768,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Ontology Access Kit</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125932Z" creationid="miura" creationdate="20261212T125932Z">
+        <seg>オントロジーアクセスキット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Optional Java 17 record implementation (deprecated, use --template-variant=records instead)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T122049Z" creationid="miura" creationdate="20261212T122049Z">
@@ -3813,6 +3857,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010950Z" creationid="miura" creationdate="20261212T010950Z">
         <seg>組織は人と異なる特性を持っている場合もありますが、共通する要素もあるかもしれません。例えば、一意の識別子や名前などです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Organizers</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130045Z" creationid="miura" creationdate="20261212T130045Z">
+        <seg>主催者</seg>
       </tuv>
     </tu>
     <tu>
@@ -4422,6 +4475,23 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>SOLR</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125903Z" creationid="miura" creationdate="20261212T125903Z">
+        <seg>SOLR</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>SPARQL templates</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125925Z" creationid="miura" creationdate="20261212T125925Z">
+        <seg>SPARQLテンプレート</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>SQL Alchemy (Python)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012414Z" creationid="miura" creationdate="20261212T012414Z">
@@ -4460,6 +4530,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065213Z" creationid="miura" creationdate="20261211T065213Z">
         <seg>SQLデータベース</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>SSSOM-py</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125940Z" creationid="miura" creationdate="20261212T125940Z">
+        <seg>SSSOM-py</seg>
       </tuv>
     </tu>
     <tu>
@@ -4592,6 +4670,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010935Z" creationid="miura" creationdate="20261212T010935Z">
         <seg>{ref}`FAQ：属性とスロットの違い &lt;faq/modeling:when should i use attributes vs slots?&gt;` をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Semantic DSL</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125857Z" creationid="miura" creationdate="20261212T125857Z">
+        <seg>セマンティックDSL</seg>
       </tuv>
     </tu>
     <tu>
@@ -5029,6 +5116,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030329Z" creationid="miura" creationdate="20261212T030329Z">
         <seg>そのコマンドは実際には `linkml generate (full)` ではなく、CLI のドキュメント化に使っているパッケージの特有の仕様です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The community meeting is hosted on the third Thursday of the month 8:00 AM PT / 4:00 PM UTC.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130004Z" creationid="miura" creationdate="20261212T130004Z">
+        <seg>コミュニティミーティングは毎月第3木曜日、午前8時(PT)/午後4時(UTC)に開催されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6636,6 +6732,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>[OAK](https://incatools.github.io/ontology-access-kit/) is a Python library for accessing ontologies and vocabularies</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125936Z" creationid="miura" creationdate="20261212T125936Z">
+        <seg>[OAK](https://incatools.github.io/ontology-access-kit/)は、オントロジーや語彙にアクセスするためのPythonライブラリです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>[OntoGPT](https://github.com/monarch-initiative/ontogpt) extracts LinkML-compliant data from unstructured text.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T124435Z" creationid="miura" creationdate="20261212T124435Z">
@@ -6812,6 +6917,30 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[linkml-renderer](https://github.com/linkml/linkml-renderer) allows linkml data to be rendered as markdowm or HTML.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125831Z" creationid="miura" creationdate="20261212T125810Z">
+        <seg>[linkml-renderer](https://github.com/linkml/linkml-renderer) linkmlデータをmarkdowmまたはHTMLとして可視化します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[linkml-solr](https://github.com/linkml/linkml-solr) allows linkml data to be indexed and queried from SOLR</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125920Z" creationid="miura" creationdate="20261212T125907Z">
+        <seg>[linkml-solr](https://github.com/linkml/linkml-solr)は、SOLRからlinkmlデータをインデックス化し、クエリ可能にします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[linkml-transformer](https://github.com/linkml/linkml-transformer) allows data to be transformed between linkml models</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125804Z" creationid="miura" creationdate="20261212T125749Z">
+        <seg>[linkml-transformer](https://github.com/linkml/linkml-transformer)LinkMLモデル間でデータ変換を提供します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[maximum_value](https://w3id.org/linkml/maximum_value) slot</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010431Z" creationid="miura" creationdate="20261212T010431Z">
@@ -6832,6 +6961,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002330Z" creationid="miura" creationdate="20261212T002330Z">
         <seg>[multivalued](https://w3id.org/linkml/multivalued) スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[plugin-link](https://github.com/plugin-healthcare/plugin-link) allows linkml to be viewed interactively using Svelte Flow.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125853Z" creationid="miura" creationdate="20261212T125853Z">
+        <seg>[プラグインリンク](https://github.com/plugin-healthcare/plugin-link) は Svelte Flow を使って linkml をインタラクティブに表示します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6893,11 +7030,38 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[semdsl](https://github.com/linkml/semantic-dsl) allows for grammars to be embedded in LinkML models</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125901Z" creationid="miura" creationdate="20261212T125901Z">
+        <seg>[semdsl](https://github.com/linkml/semantic-dsl) は、LinkML モデルに文法を埋め込むことを可能にします</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>[software carpentry guide](https://swcarpentry.github.io/git-novice/)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012200Z" creationid="miura" creationdate="20261212T011715Z">
         <seg>[ソフトウェアカーペントリーのガイド](https://swcarpentry.github.io/git-novice/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[sparqlfun](https://github.com/linkml/sparqlfun) is a framework for generating and executing queries against sparql endpoints</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125929Z" creationid="miura" creationdate="20261212T125929Z">
+        <seg>[sparqlfun](https://github.com/linkml/sparqlfun)は、sparqlエンドポイントに対してクエリを生成・実行するためのフレームワークです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[sssom-py](https://github.com/mapping-commons/sssom-py) is a toolkit for managing mappings and is driven by a linkml schema</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T125952Z" creationid="miura" creationdate="20261212T125952Z">
+        <seg>[sssom-py](https://github.com/mapping-commons/sssom-py)はマッピング管理のためのツールキットで、LinkMLスキーマによって駆動されます</seg>
       </tuv>
     </tu>
     <tu>
