@@ -185,6 +185,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>**Join us for the 2026 Virtual LinkML Community Symposium!**</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131122Z" creationid="miura" creationdate="20261212T131122Z">
+        <seg>**2026年バーチャルLinkMLコミュニティシンポジウムにぜひご参加ください!**</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>**LinkedIn group**: `join &lt;https://www.linkedin.com/groups/14303246/&gt;`_</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130922Z" creationid="miura" creationdate="20261212T130922Z">
@@ -207,6 +216,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T014859Z" creationid="miura" creationdate="20261212T014859Z">
         <seg>**マッピング**:インスタンスデータを辞書およびグラフ表現にシリアライズおよびデシリアライズします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Mastodon**: `follow us &lt;https://fosstodon.org/@linkml&gt;`_</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130924Z" creationid="miura" creationdate="20261212T130924Z">
+        <seg>**マストドン**:「フォローして&lt;https://fosstodon.org/@linkml&gt;」_</seg>
       </tuv>
     </tu>
     <tu>
@@ -319,6 +337,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>**YouTube**: `watch &lt;https://www.youtube.com/@LinkML-org&gt;`_</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130925Z" creationid="miura" creationdate="20261212T130925Z">
+        <seg>**YouTube**: 『watch &lt;https://www.youtube.com/@LinkML-org&gt;』_</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>**[Community Meeting Agenda](https://docs.google.com/document/d/1MStpDyh9LOZYJTjLtnpOsNYc3HaeU-bz0CHAI9xOjfQ/edit?tab=t.0#heading=h.6sqkx1xhumse)**: In this document you can find the Zoom link to join the monthly call along with other helpful content.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130241Z" creationid="miura" creationdate="20261212T130241Z">
@@ -396,6 +423,78 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012759Z" creationid="miura" creationdate="20261212T012742Z">
         <seg>.env ファイル</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>15:00–15:10: [Welcome](symposium-2026-schedule.md#welcome)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131225Z" creationid="miura" creationdate="20261212T131225Z">
+        <seg>15:00–15:10: [ようこそ](symposium-2026-schedule.md#welcome)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>15:00–15:45: [Welcome &amp; Keynote](symposium-2026-schedule.md#welcome--keynote)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131216Z" creationid="miura" creationdate="20261212T131216Z">
+        <seg>15:00–15:45: [ウェルカム&amp;基調講演](symposium-2026-schedule.md#welcome--keynote)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>15:10–16:20: [Session 3: Tools, generators &amp; workflows I](symposium-2026-schedule.md#session-3-tools-generators--workflows-i)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131226Z" creationid="miura" creationdate="20261212T131226Z">
+        <seg>15:10–16:20: [セッション3: ツール、ジェネレーター、ワークフロー I](symposium-2026-schedule.md#session-3-tools-generators--workflows-i)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>15:45–15:55: Break</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131217Z" creationid="miura" creationdate="20261212T131217Z">
+        <seg>15:45–15:55:休憩</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>15:55–17:25: [Session 1: Schemas &amp; domain modelling](symposium-2026-schedule.md#session-1-schemas--domain-modelling)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131218Z" creationid="miura" creationdate="20261212T131218Z">
+        <seg>15:55–17:25: [セッション1: スキーマとドメインモデリング](symposium-2026-schedule.md#session-1-schemas--domain-modelling)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM: auto</prop>
+      <tuv xml:lang="en">
+        <seg>17:25–17:35: Break</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131219Z" creationid="miura" creationdate="20261212T131219Z">
+        <seg>[参考] 17:25–17:35:休憩</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>17:35–18:50: [Session 2: Public-sector, library, geo &amp; cross-domain schemas](symposium-2026-schedule.md#session-2-public-sector-library-geo--cross-domain-schemas)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131220Z" creationid="miura" creationdate="20261212T131220Z">
+        <seg>17:35–18:50: [セッション2: パブリックセクター、ライブラリー、ジオおよびクロスドメインスキーマ](symposium-2026-schedule.md#session-2-public-sector-library-geo--cross-domain-schemas)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>18:50–19:00: [Wrap Up](symposium-2026-schedule.md#wrap-up)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131222Z" creationid="miura" creationdate="20261212T131222Z">
+        <seg>18:50–19:00: [Wrap Up](symposium-2026-schedule.md#wrap-up)</seg>
       </tuv>
     </tu>
     <tu>
@@ -513,6 +612,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>About the Symposium</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131124Z" creationid="miura" creationdate="20261212T131124Z">
+        <seg>シンポジウムについて</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>ActiveRecord (Ruby)</seg>
       </tuv>
@@ -609,6 +717,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>All presenters share our open science philosophy, and every talk links to an openly accessible project.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131129Z" creationid="miura" creationdate="20261212T131129Z">
+        <seg>すべての発表者はオープンサイエンスの理念を共有しており、すべての講演はオープンにアクセス可能なプロジェクトにリンクしています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>All presenters, whether from academia, non-profit, or industry, share our **Open Science philosophy**.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130134Z" creationid="miura" creationdate="20261212T130134Z">
@@ -622,6 +739,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054657Z" creationid="miura" creationdate="20261211T054657Z">
         <seg>すべてのスキーマには、対応するJSON-LDコンテキストがあります</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>All times are in UTC, and the schedule is currently under review and subject to change.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131208Z" creationid="miura" creationdate="20261212T131208Z">
+        <seg>すべての時刻はUTCで、スケジュールは現在見直し中で変更される可能性があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -694,6 +820,23 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Any community member is welcome to join the office hours to get support.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131002Z" creationid="miura" creationdate="20261212T131002Z">
+        <seg>コミュニティの方なら誰でもサポートを受けるためにオフィスアワーに参加できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>April 2</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131046Z" creationid="miura" creationdate="20261212T131046Z">
+        <seg>4月2日</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Arguments</seg>
       </tuv>
@@ -752,6 +895,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004039Z" creationid="miura" creationdate="20261212T004039Z">
         <seg>帰属</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>August 6</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131100Z" creationid="miura" creationdate="20261212T131100Z">
+        <seg>8月6日</seg>
       </tuv>
     </tu>
     <tu>
@@ -1120,6 +1271,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Contact Sarah Gehrke on [Slack](https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog) and they can direct you to someone who can help.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131117Z" creationid="miura" creationdate="20261212T131117Z">
+        <seg>[Slack](https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog)のSarah Gehrkeに連絡すれば、助けてくれる人を紹介してくれるでしょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Contents:</seg>
@@ -1386,6 +1546,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130616Z" creationid="miura" creationdate="20261212T130616Z">
         <seg>David Linke</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>December 2 and 3, 2026 from 15:00 – 19:00 UTC (16:00–20:00 CET Berlin/Paris, 07:00–11:00 PST US West)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131135Z" creationid="miura" creationdate="20261212T131135Z">
+        <seg>2026年12月2日および3日 15:00 – 19:00 UTC(ベルリン/パリ 16:00–20:00 CET、米国西西 07:00–11:00 PST)</seg>
       </tuv>
     </tu>
     <tu>
@@ -2566,6 +2735,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Here is a quick look at both days.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131207Z" creationid="miura" creationdate="20261212T131207Z">
+        <seg>ここでは両日の簡単な振り返りをご紹介します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Here is our example schema, with an example enumeration:</seg>
@@ -2896,6 +3074,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130228Z" creationid="miura" creationdate="20261212T130228Z">
         <seg>プレゼンテーションをオンラインに掲載したくない場合は、発表前に会議主催者にその旨を伝える責任があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If you need support from the core developer team, please reach out to us via Slack (find the sign up link [here](https://linkml.io/linkml/get-involved/index.html)) or make a ticket in the [LinkML repo](https://github.com/linkml/linkml/).&lt;br&gt; &lt;br&gt; Monthly LinkML Office hours are a time every month where Core LinkML developers will be available for LinkML community users to pop in to ask questions, get feedback, or support for their LinkML projects.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130939Z" creationid="miura" creationdate="20261212T130939Z">
+        <seg>コア開発者チームのサポートが必要な場合は、Slack(登録リンク[こちら](https://linkml.io/linkml/get-involved/index.html))でご連絡いただくか、[LinkMLリポジトリ](https://github.com/linkml/linkml/)でチケットを提出してください。&lt;br&gt; &lt;br&gt; 毎月のLinkMLオフィスアワーは、Core LinkML開発者が毎月参加し、LinkMLコミュニティユーザーが質問したりフィードバックを受けたり、LinkMLプロジェクトのサポートを受けたりする時間です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3276,10 +3463,26 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>July 2</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131057Z" creationid="miura" creationdate="20261212T131057Z">
+        <seg>7月2日</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>June 20, 2025</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130742Z" creationid="miura" creationdate="20261212T130742Z">
         <seg>June 20, 2025</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>June 4</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131053Z" creationid="miura" creationdate="20261212T131053Z">
+        <seg>6月4日</seg>
       </tuv>
     </tu>
     <tu>
@@ -3733,6 +3936,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Logistics</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131017Z" creationid="miura" creationdate="20261212T131017Z">
+        <seg>ロジ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Maia Kapur</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130332Z" creationid="miura" creationdate="20261212T130332Z">
@@ -3828,6 +4039,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>May 7</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131040Z" creationid="miura" creationdate="20261212T131026Z">
+        <seg>5月7日</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Merge imports into source file (default=mergeimports)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030635Z" creationid="miura" creationdate="20261212T030635Z">
@@ -3876,6 +4096,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T072613Z" creationid="miura" creationdate="20261211T072613Z">
         <seg>テストデータセットを修正し、クラーク・ケントの別名として「スーパーマン」と「マン・オブ・スティール」を含めるようにしてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Monthly LinkML Office Hours</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130927Z" creationid="miura" creationdate="20261212T130927Z">
+        <seg>月間 LinkML オフィスアワー</seg>
       </tuv>
     </tu>
     <tu>
@@ -4143,6 +4372,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>November 5</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131112Z" creationid="miura" creationdate="20261212T131112Z">
+        <seg>11月5日</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Now let's collect some data!</seg>
@@ -4231,12 +4468,38 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>October 1</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131109Z" creationid="miura" creationdate="20261212T131109Z">
+        <seg>10月1日</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Off by default so output is reproducible across runs.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030459Z" creationid="miura" creationdate="20261212T030459Z">
         <seg>デフォルトでオフにしておき、出力が実行間で再現可能になるようにしています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Office Hour Dates</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131020Z" creationid="miura" creationdate="20261212T131020Z">
+        <seg>オフィスアワーの日程</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Office hours are no longer being held on a regular basis as of 2027.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130929Z" creationid="miura" creationdate="20261212T130929Z">
+        <seg>2027年以降、オフィスアワーは定期的に開催されなくなりました。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4511,6 +4774,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060103Z" creationid="miura" creationdate="20261211T060103Z">
         <seg>アウトプット:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Over two days, presenters from across the LinkML community will share their work on schemas, domain modelling, tools, generators, workflows, and AI.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131126Z" creationid="miura" creationdate="20261212T131126Z">
+        <seg>2日間にわたり、LinkMLコミュニティ全体から集まった発表者が、スキーマ、ドメインモデリング、ツール、ジェネレーター、ワークフロー、AIに関する自身の研究成果を共有します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4876,6 +5148,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Questions?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131114Z" creationid="miura" creationdate="20261212T131114Z">
+        <seg>質問は?</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Quick Install Guide</seg>
@@ -4955,12 +5236,39 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv xml:lang="en">
+        <seg>Recordings</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131158Z" creationid="miura" creationdate="20261212T131158Z">
+        <seg>録画</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Register for the Symposium</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131202Z" creationid="miura" creationdate="20261212T131202Z">
+        <seg>シンポジウムへの登録</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Registering your schema</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012226Z" creationid="miura" creationdate="20261212T012226Z">
         <seg>スキーマの登録</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Registration closed at 23:00 on December 1, 2026.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131204Z" creationid="miura" creationdate="20261212T131204Z">
+        <seg>登録は2026年12月1日23時に締め切られました。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5121,6 +5429,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Schedule and Abstracts</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131205Z" creationid="miura" creationdate="20261212T131205Z">
+        <seg>スケジュールと要旨</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Schema Developers Guide</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125514Z" creationid="miura" creationdate="20261212T125514Z">
@@ -5262,6 +5579,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Select a session to see its talks on the schedule page.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131210Z" creationid="miura" creationdate="20261212T131210Z">
+        <seg>セッションを選択すると、スケジュールページでその講演内容を確認できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Semantic Converters for Power Systems Data Interoperability and Agentic AI</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130412Z" creationid="miura" creationdate="20261212T130412Z">
@@ -5284,6 +5610,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030835Z" creationid="miura" creationdate="20261212T030835Z">
         <seg>ナビゲーション用に別の種類(クラス、スロットなど)を別々のサブフォルダに分けて出力</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>September 3</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131103Z" creationid="miura" creationdate="20261212T131103Z">
+        <seg>9月3日</seg>
       </tuv>
     </tu>
     <tu>
@@ -5624,6 +5958,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The Zoom link for the Symposium will be shared after you register.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131153Z" creationid="miura" creationdate="20261212T131153Z">
+        <seg>シンポジウムのZoomリンクは、ご登録後に共有されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>The [`.github/CODEOWNERS`](https://github.com/linkml/linkml/blob/main/.github/CODEOWNERS) file is how we route PRs to the people who actually maintain each area.</seg>
@@ -5937,6 +6280,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>The symposium will be posted on the [LinkML YouTube channel](https://www.youtube.com/@LinkML-org), so you can watch any talks you miss.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131200Z" creationid="miura" creationdate="20261212T131200Z">
+        <seg>シンポジウムは[LinkML YouTubeチャンネル](https://www.youtube.com/@LinkML-org)に掲載されますので、見逃した講演をご覧いただけます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>The top level takes its value from the document's root class.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T122322Z" creationid="miura" creationdate="20261212T122322Z">
@@ -5995,6 +6347,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060319Z" creationid="miura" creationdate="20261211T060319Z">
         <seg>これらを相互に変換する際にはさまざまな複雑な点がありますが、YAMLとJSONは基本的にLinkMLと互換性があります</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>There is no agenda!</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T130959Z" creationid="miura" creationdate="20261212T130942Z">
+        <seg>Agendaはありません!</seg>
       </tuv>
     </tu>
     <tu>
@@ -6718,6 +7078,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Virtual LinkML Symposium 2026</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131119Z" creationid="miura" creationdate="20261212T131119Z">
+        <seg>バーチャルLinkMLシンポジウム2026</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Visualizing</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070114Z" creationid="miura" creationdate="20261211T070114Z">
@@ -7012,6 +7381,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>When</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131141Z" creationid="miura" creationdate="20261212T131132Z">
+        <seg>開催日程</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>When handling range constraints, include all descendants of the range class instead of just the range class</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T123819Z" creationid="miura" creationdate="20261212T123754Z">
@@ -7043,6 +7420,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T124909Z" creationid="miura" creationdate="20261212T124909Z">
         <seg>フォールバックが使用された場合でも、CODEOWNERはCODEOWNERのままです。変更が間違っていたと判断した場合、その後の問題を通じてマージに反対したり、PRを元に戻したりすることができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Where</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131148Z" creationid="miura" creationdate="20261212T131143Z">
+        <seg>会場</seg>
       </tuv>
     </tu>
     <tu>
@@ -7162,6 +7547,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>You can find each project link on the abstracts page.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131131Z" creationid="miura" creationdate="20261212T131131Z">
+        <seg>各プロジェクトリンクは要旨ページでご覧いただけます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>You can generate SQL Alchemy classes using:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012446Z" creationid="miura" creationdate="20261212T012446Z">
@@ -7175,6 +7569,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005255Z" creationid="miura" creationdate="20261212T005255Z">
         <seg>これで、次のようなコードを書くことができます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>You can read the abstract for every presentation on the [abstracts page](symposium-2026-abstracts.md).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131211Z" creationid="miura" creationdate="20261212T131211Z">
+        <seg>すべてのプレゼンテーションの要旨は、[abstracts page](symposium-2026-abstracts.md)で読むことができます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7290,6 +7693,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055945Z" creationid="miura" creationdate="20261211T055945Z">
         <seg>最初のスキーマ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Zoom.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131151Z" creationid="miura" creationdate="20261212T131151Z">
+        <seg>Zoom.</seg>
       </tuv>
     </tu>
     <tu>
@@ -7760,6 +8171,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>[Thursday, December 3, 2026](symposium-2026-schedule.md#thursday-december-3-2026) (15:00–19:00)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131223Z" creationid="miura" creationdate="20261212T131223Z">
+        <seg>[2026年12月3日、木曜日](symposium-2026-schedule.md#thursday-december-3-2026)(15:00–19:00)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>[Validating dynamic value sets with linkml-term-validator](https://docs.google.com/presentation/d/1lhdDImxBQDaj8yFgpRYF_pnCTNDVn3Ilkb_pHfoR7Po/edit?slide=id.p#slide=id.p)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130605Z" creationid="miura" creationdate="20261212T130605Z">
@@ -7782,6 +8202,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005242Z" creationid="miura" creationdate="20261212T005242Z">
         <seg>[現在、他の言語のサポートを積極的に追加しています](https://linkml.io/linkml/faq/general.html#is-linkml-only-for-python-developers)。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[Wednesday, December 2, 2026](symposium-2026-schedule.md#wednesday-december-2-2026) (15:00–19:00)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131214Z" creationid="miura" creationdate="20261212T131214Z">
+        <seg>[2026年12月2日水曜日](symposium-2026-schedule.md#wednesday-december-2-2-2026)(15:00–19:00)</seg>
       </tuv>
     </tu>
     <tu>
