@@ -468,6 +468,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Also emit a &lt;schema&gt;.frame.jsonld file with @embed rules for framing</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124115Z" creationid="miura" creationdate="20261212T124115Z">
+        <seg>また、&lt;schema&gt;フレーミングに関する@embedルールを含む.frame.jsonldファイルを発行します</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Alternative: Use the official Docker/OCI image</seg>
@@ -571,6 +579,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005022Z" creationid="miura" creationdate="20261212T005022Z">
         <seg>レビューのボトルネックを回避する：1か月のフォールバック策</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Base URI for model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124045Z" creationid="miura" creationdate="20261212T124045Z">
+        <seg>モデルの基本URI</seg>
       </tuv>
     </tu>
     <tu>
@@ -972,6 +989,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Deprecated compatibility option; structured patterns are resolved automatically.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123851Z" creationid="miura" creationdate="20261212T123851Z">
+        <seg>非推奨の互換性オプション;構造化されたパターンは自動的に解決されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Details:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005045Z" creationid="miura" creationdate="20261212T005045Z">
@@ -1047,6 +1073,41 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T072449Z" creationid="miura" creationdate="20261211T072449Z">
         <seg>`gen-doc` によるドキュメントへの図の埋め込み</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Emit a &lt;schema&gt;.frame.jsonld file with @context embedded directly (single file)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124138Z" creationid="miura" creationdate="20261212T124138Z">
+        <seg>.&lt;schema&gt;frame.jsonld ファイルを、@context を直接埋め込んだ .frame.jsonld ファイルを(単一ファイル)エミットします</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Emit context for model elements (default=--model)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124057Z" creationid="miura" creationdate="20261212T124057Z">
+        <seg>モデル要素のコンテキストを出力する(デフォルト=--モデル)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Emit context for prefixes (default=--prefixes)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124047Z" creationid="miura" creationdate="20261212T124047Z">
+        <seg>プレフィックスのコンテキストをエミットする(デフォルト=--プレフィックス)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Emit non-JSON-LD compliant prefixes as an object (deprecated: use gen-prefix-map instead).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124101Z" creationid="miura" creationdate="20261212T124101Z">
+        <seg>非JSON-LD準拠のプレフィックスをオブジェクトとして出します(非推奨の場合、代わりにgen-prefix-mapを使用)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1788,6 +1849,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate jsonld @context definition from LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124042Z" creationid="miura" creationdate="20261212T124042Z">
+        <seg>LinkML モデルから jsonld @context 定義を生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Generate jsonld @context definition from...</seg>
       </tuv>
@@ -2206,6 +2276,24 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If set (default), optional slots also accept an explicit JSON null.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123900Z" creationid="miura" creationdate="20261212T123900Z">
+        <seg>設定(デフォルト)の場合、オプションスロットは明示的な JSON null も受け付けます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If set, expand subproperty_of constraints to enum constraints.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123857Z" creationid="miura" creationdate="20261212T123857Z">
+        <seg>設定されている場合、subproperty_of制約を列挙型制約に展開します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>If there is still no response, the fallback applies.</seg>
@@ -2565,6 +2653,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055712Z" creationid="miura" creationdate="20261211T055712Z">
         <seg>JSON Schema</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>JSONLD context file (default: https://w3id.org/linkml/meta.context.jsonld and &lt;model&gt;.prefixes.context.jsonld)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123920Z" creationid="miura" creationdate="20261212T123920Z">
+        <seg>JSONLD コンテキストファイル(デフォルト:https://w3id.org/linkml/meta.context.jsonld および &lt;model&gt;.prefixes.context.jsonld)</seg>
       </tuv>
     </tu>
     <tu>
@@ -3578,6 +3675,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Output file name</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124150Z" creationid="miura" creationdate="20261212T124150Z">
+        <seg>出力ファイル名</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Output format</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030437Z" creationid="miura" creationdate="20261212T030437Z">
@@ -3785,6 +3891,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012553Z" creationid="miura" creationdate="20261212T012553Z">
         <seg>プレフィックス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Preserve original LinkML names in JSON Schema output (e.g., for $defs, properties, $ref targets).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123854Z" creationid="miura" creationdate="20261212T123854Z">
+        <seg>JSON スキーマ出力(例:$defs、プロパティ、$refターゲット)に元の LinkML 名を保持します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4307,6 +4422,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Since the context is embedded within the JSON-LD document, only the boolean instance attributes are formally supported, e.g. "output" and "base" are not applicable.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123932Z" creationid="miura" creationdate="20261212T123932Z">
+        <seg>コンテキストは JSON-LD ドキュメント内に埋め込まれているため、正式にはサポートされるのは boolean インスタンス属性のみであり、例:「output」や「base」は適用されません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Slots and attributes</seg>
@@ -4366,6 +4490,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030455Z" creationid="miura" creationdate="20261212T030455Z">
         <seg>スタンプ出力にはgeneration_dateタイムスタンプが記載されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Status: incomplete</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123914Z" creationid="miura" creationdate="20261212T123914Z">
+        <seg>ステータス:未完成</seg>
       </tuv>
     </tu>
     <tu>
@@ -4523,6 +4656,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070008Z" creationid="miura" creationdate="20261211T070008Z">
         <seg>`Container` クラスには、3つの重要な特徴があります：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The `emit_metadata` value is forced to be False.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123945Z" creationid="miura" creationdate="20261212T123945Z">
+        <seg>`emit_metadata` 値は False に強制されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5184,6 +5325,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030415Z" creationid="miura" creationdate="20261212T030415Z">
         <seg>この動作を無効にするには --no-expand-subproperty-of を使用してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Use --no-include-null to forbid explicit null on optional slots.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123904Z" creationid="miura" creationdate="20261212T123904Z">
+        <seg>--no-include-null を使用して、任意のスロットで明示的な null を禁止します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6379,6 +6529,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>``'json'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123907Z" creationid="miura" creationdate="20261212T123907Z">
+        <seg>``'json'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>``'jsonld'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124037Z" creationid="miura" creationdate="20261212T124037Z">
+        <seg>``'jsonld'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>``'markdown'``</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030955Z" creationid="miura" creationdate="20261212T030955Z">
@@ -6986,6 +7152,31 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>json</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123909Z" creationid="miura" creationdate="20261212T123909Z">
+        <seg>json</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>jsonld | json</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124039Z" creationid="miura" creationdate="20261212T124039Z">
+        <seg>jsonld | json</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>kwargs passed to the JSONLD Context generator when instantiated.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123924Z" creationid="miura" creationdate="20261212T123924Z">
+        <seg>kwargsはインスタンス化時にJSONLDコンテキストジェネレーターに渡されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>linkml config</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015603Z" creationid="miura" creationdate="20261212T015603Z">
@@ -7071,6 +7262,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030929Z" creationid="miura" creationdate="20261212T030929Z">
         <seg>mermaid_class_diagram | plantuml_class_diagram | er_diagram</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>multiple kwargs like `-k {key} {value}` can be passed</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T124021Z" creationid="miura" creationdate="20261212T124021Z">
+        <seg> `-k {key} {value}`  のような複数のキーワード引数を渡すことができます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>name | title</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T123847Z" creationid="miura" creationdate="20261212T123847Z">
+        <seg>name | title</seg>
       </tuv>
     </tu>
     <tu>
