@@ -68,6 +68,42 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Affiliation:** NeverBlink</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131401Z" creationid="miura" creationdate="20261212T131401Z">
+        <seg>**所属:** NeverBlink</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Affiliation:** Renaissance Computing Institute</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131437Z" creationid="miura" creationdate="20261212T131437Z">
+        <seg>**所属:** ルネッサンス・コンピューティング研究所</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Affiliation:** Sage Bionetworks</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131248Z" creationid="miura" creationdate="20261212T131248Z">
+        <seg>**提携:** Sage Bionetworks</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Affiliation:** TIB &amp; NFDI4Chem</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131509Z" creationid="miura" creationdate="20261212T131509Z">
+        <seg>**所属:** TIB および NFDI4Chem</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>**Clock start.** The month starts when review is formally requested — typically when the PR is opened in a non-draft state, or when it is moved out of draft and a CODEOWNER is auto-requested as reviewer.</seg>
@@ -237,6 +273,82 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>**Presenter:** Aditi Gopalan</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131322Z" creationid="miura" creationdate="20261212T131246Z">
+        <seg>**プレゼンター:** Aditi Gopalan</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>**Presenter:** Damien Goutte-Gattat</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131531Z" creationid="miura" creationdate="20261212T131531Z">
+        <seg>**Presenter:** Damien Goutte-Gattat</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>**Presenter:** Kacper Grzymkowski</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131356Z" creationid="miura" creationdate="20261212T131356Z">
+        <seg>**プレゼンター:** Kacper Grzymkowski</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>**Presenter:** Mahir Morshed</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131435Z" creationid="miura" creationdate="20261212T131435Z">
+        <seg>**プレゼンター:** Mahir Morshed</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>**Presenter:** Philip Strömert</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131507Z" creationid="miura" creationdate="20261212T131507Z">
+        <seg>**プレゼンター:**  Philip Strömert</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Project:** [github.com/NeverBlink-OSS/ohi](https://github.com/NeverBlink-OSS/ohi)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131403Z" creationid="miura" creationdate="20261212T131403Z">
+        <seg>**プロジェクト:** [github.com/NeverBlink-OSS/ohi](https://github.com/NeverBlink-OSS/ohi)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Project:** [github.com/frink-okn/schema-gen](https://github.com/frink-okn/schema-gen)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131439Z" creationid="miura" creationdate="20261212T131439Z">
+        <seg>**プロジェクト:** [github.com/frink-okn/schema-gen](https://github.com/frink-okn/schema-gen)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Project:** [github.com/ncihtan/htan2-data-model](https://github.com/ncihtan/htan2-data-model)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131257Z" creationid="miura" creationdate="20261212T131257Z">
+        <seg>**プロジェクト:** [github.com/ncihtan/htan2-data-model](https://github.com/ncihtan/htan2-data-model)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Project:** [nfdi-de.github.io/dcat-ap-plus/latest](https://nfdi-de.github.io/dcat-ap-plus/latest/)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131511Z" creationid="miura" creationdate="20261212T131511Z">
+        <seg>**プロジェクト:** [nfdi-de.github.io/dcat-ap-plus/latest](https://nfdi-de.github.io/dcat-ap-plus/latest/)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>**Realignment of stewardship.** If the misalignment between a CODEOWNER and the project's direction is persistent across many PRs in an area, repeated case-by-case overrides become a poor substitute for a clear stewardship arrangement.</seg>
@@ -297,6 +409,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130920Z" creationid="miura" creationdate="20261212T130920Z">
         <seg>**Slack**: 『参加するにはこのフォームを送信&lt;https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog&gt;』_</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Slides:** &lt;https://doi.org/10.5281/zenodo.24820875&gt;</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131405Z" creationid="miura" creationdate="20261212T131405Z">
+        <seg>**スライド:** &lt;https://doi.org/10.5281/zenodo.24820875&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -471,6 +592,24 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>16:20–16:30: Break</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131228Z" creationid="miura" creationdate="20261212T131228Z">
+        <seg>16:20–16:30:休憩</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>16:30–17:40: [Session 4: LinkML × AI / agentic and curation workflows](symposium-2026-schedule.md#session-4-linkml--ai--agentic-and-curation-workflows)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131230Z" creationid="miura" creationdate="20261212T131230Z">
+        <seg>16:30–17:40: [セッション4: LinkML × AI / agentic and curation ワークフロー](symposium-2026-schedule.md#session-4-linkml--ai---agentic-and-curation-workflows)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">TM: auto</prop>
       <tuv xml:lang="en">
         <seg>17:25–17:35: Break</seg>
@@ -491,10 +630,28 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>17:40–17:50: Break</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131231Z" creationid="miura" creationdate="20261212T131231Z">
+        <seg>17:40–17:50:休憩</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>18:50–19:00: [Wrap Up](symposium-2026-schedule.md#wrap-up)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131222Z" creationid="miura" creationdate="20261212T131222Z">
         <seg>18:50–19:00: [Wrap Up](symposium-2026-schedule.md#wrap-up)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>18:50–19:00: [Wrap Up](symposium-2026-schedule.md#wrap-up-1)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131235Z" creationid="miura" creationdate="20261212T131235Z">
+        <seg>18:50–19:00: [Wrap Up](symposium-2026-schedule.md#wrap-up-1)</seg>
       </tuv>
     </tu>
     <tu>
@@ -621,6 +778,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Abstracts are listed in the same order as the [schedule](symposium-2026-schedule.md).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131241Z" creationid="miura" creationdate="20261212T131241Z">
+        <seg>要旨は、[スケジュール](symposium-2026-schedule.md)と同じ順序で掲載されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>ActiveRecord (Ruby)</seg>
       </tuv>
@@ -703,6 +869,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130410Z" creationid="miura" creationdate="20261212T130410Z">
         <seg>Alex Anderson</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Aligning OKN Graphs with LinkML Representations</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131427Z" creationid="miura" creationdate="20261212T131427Z">
+        <seg>OKNグラフをLinkML表現と整合させる</seg>
       </tuv>
     </tu>
     <tu>
@@ -792,6 +967,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005324Z" creationid="miura" creationdate="20261212T005324Z">
         <seg>代替案</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Although this representation primarily assists in identifying opportunities for entity and predicate alignment across those graphs, the session also goes over automatic graph documentation based on entity metadata, linking schemas made for fundamental RDF ontologies for dependency tracking, and ultimately assisting external tools to optimize SPARQL query construction by reducing exploratory effort.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131444Z" creationid="miura" creationdate="20261212T131444Z">
+        <seg>この表現は主に、これらのグラフ間でエンティティおよび述語のアラインメントの機会を特定するのに役立ちますが、セッションではエンティティメタデータに基づく自動グラフドキュメント、依存関係追跡のための基本的なRDFオントロジー用スキーマのリンク、そして最終的には探索作業を削減することでSPARQLクエリ構築を最適化するための外部ツールの活用も解説します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1138,6 +1322,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>ChemDCAT-AP is the first such domain profile, built for chemistry and catalysis research data.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131525Z" creationid="miura" creationdate="20261212T131525Z">
+        <seg>ChemDCAT-APは、化学および触媒研究データ向けに構築された初のドメインプロファイルです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Chris Mungall</seg>
       </tuv>
@@ -1196,6 +1389,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015342Z" creationid="miura" creationdate="20261212T015342Z">
         <seg>コマンド</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Common practices for interoperable LinkML schemas in the bioimaging community</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131527Z" creationid="miura" creationdate="20261212T131527Z">
+        <seg>バイオイメージングコミュニティにおける相互運用可能なLinkMLスキーマの一般的な実践</seg>
       </tuv>
     </tu>
     <tu>
@@ -1286,6 +1488,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055659Z" creationid="miura" creationdate="20261211T055659Z">
         <seg>目次：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Conversions to LinkML have so far been mostly done by hand or on a case-by-case basis.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131412Z" creationid="miura" creationdate="20261212T131412Z">
+        <seg>LinkMLへの変換はこれまで主に手作業かケースバイケースで行われてきました。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1455,6 +1666,33 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T011210Z" creationid="miura" creationdate="20261212T011210Z">
         <seg>クラスにおけるスロットのカスタマイズ：スロットの使用方法</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>DCAT-AP+ &amp; ChemDCAT-AP: Building domain-specific subprofiles of DCAT-AP with LinkML</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131449Z" creationid="miura" creationdate="20261212T131449Z">
+        <seg>DCAT-AP+ &amp; ChemDCAT-AP:LinkML を用いた DCAT-AP のドメイン固有のサブプロファイル構築</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>DCAT-AP+ is a LinkML-based extension of the DCAT Application Profile 3.0 that adds a provenance layer for describing how a dataset was generated and what it is about, using the Starting Point Terms of PROV-O, the QUDT ontology, and Dublin Core Terms.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131517Z" creationid="miura" creationdate="20261212T131517Z">
+        <seg>DCAT-AP+は、DCAT Application Profile 3.0のLinkMLベースの拡張であり、PROV-OのStarting Point Terms、QUDTオントロジー、Dublin Core Termsを用いて、データセットがどのように生成され、何を目的としているのかを記述するためのプロヴィナンス層を追加します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>DCAT-AP+ is domain-agnostic.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131520Z" creationid="miura" creationdate="20261212T131520Z">
+        <seg>DCAT-AP+はドメインに依存しない。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1644,6 +1882,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065255Z" creationid="miura" creationdate="20261211T065255Z">
         <seg>心配しないで!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Each build generates reports on added and obsolete terms.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131334Z" creationid="miura" creationdate="20261212T131334Z">
+        <seg>各ビルドは、追加された用語や廃止された用語に関するレポートを生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1991,6 +2238,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>For HTAN Phase 2, we rebuilt the data model in LinkML, creating twelve modules that cover clinical, biospecimen, sequencing, single-cell, imaging, spatial omics, and mass spectrometry imaging data.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131327Z" creationid="miura" creationdate="20261212T131327Z">
+        <seg>HTAN フェーズ2では、LinkMLでデータモデルを再構築し、臨床、バイオサンプル、シーケンシング、単細胞、画像診断、空間オミクス、質量分析イメージングデータをカバーする12のモジュールを作成しました。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>For a full list of generators see [generators](https://linkml.io/linkml/generators/index.html)</seg>
@@ -2006,6 +2262,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004331Z" creationid="miura" creationdate="20261212T004331Z">
         <seg>この行動規範に関するよくある質問への回答については、https://www.contributor-covenant.org/faq をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>For each, we describe the strategies we used to recover as much information as possible.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131424Z" creationid="miura" creationdate="20261212T131424Z">
+        <seg>それぞれについて、できるだけ多くの情報を回復するために用いた戦略を説明します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3420,6 +3685,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>It provides a generic set of classes and properties that any domain can import and specialize into its own DCAT-AP conformant application profile.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131522Z" creationid="miura" creationdate="20261212T131522Z">
+        <seg>これは、任意のドメインがインポートして独自のDCAT-AP準拠アプリケーションプロファイルに特化できる汎用クラスとプロパティセットを提供します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>JSON Schema</seg>
       </tuv>
@@ -3467,6 +3741,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131057Z" creationid="miura" creationdate="20261212T131057Z">
         <seg>7月2日</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Jump to an Abstract</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131242Z" creationid="miura" creationdate="20261212T131242Z">
+        <seg>要旨へジャンプ</seg>
       </tuv>
     </tu>
     <tu>
@@ -3558,6 +3841,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T124432Z" creationid="miura" creationdate="20261212T124432Z">
         <seg>大規模言語モデル</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Large vocabularies, such as ICD-O-3, are generated from upstream ontology releases at build time rather than maintained manually.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131332Z" creationid="miura" creationdate="20261212T131332Z">
+        <seg>ICD-O-3のような大規模な語彙は、手動で保守されるのではなく、ビルド時にアップストリームのオントロジーリリースから生成されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3772,6 +4064,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055025Z" creationid="miura" creationdate="20261211T055025Z">
         <seg>LinkMLは、相互に組み合わさった2つの部分と考えることができます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>LinkML everything: How are we turning hundreds of ontologies to LinkML</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131338Z" creationid="miura" creationdate="20261212T131338Z">
+        <seg>LinkML すべて:何百ものオントロジーを LinkML に変換するにはどうやって?</seg>
       </tuv>
     </tu>
     <tu>
@@ -4698,6 +4999,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Our earlier work on SAREF-LinkML showed that ontologies can be converted with good results, but left open the question whether the approach can be scaled.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131415Z" creationid="miura" creationdate="20261212T131415Z">
+        <seg>SAREF-LinkMLに関する以前の研究では、オントロジーは良好な結果で変換できることが示されましたが、このアプローチがスケール可能なかどうかは未解決のままでした。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Our first schema consists of a single *class* `Person`, with a number of *slots*:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055956Z" creationid="miura" creationdate="20261211T055956Z">
@@ -5150,6 +5460,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Questions and Support</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131236Z" creationid="miura" creationdate="20261212T131236Z">
+        <seg>質問とサポート</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Questions?</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131114Z" creationid="miura" creationdate="20261212T131114Z">
@@ -5207,6 +5526,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130551Z" creationid="miura" creationdate="20261212T130551Z">
         <seg>RareLink/REDCap + LinkML with Adam Graefe</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Reach out to Sarah Gehrke (sarah@tislab.org) or Nico Matentzoglu (nicolas.matentzoglu@gmail.com) via email or Slack.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131238Z" creationid="miura" creationdate="20261212T131238Z">
+        <seg>Sarah Gehrke(sarah@tislab.org)またはNico Matentzoglu(nicolas.matentzoglu@gmail.com)にメールまたはSlackで連絡してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5342,6 +5670,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Running LinkML in Production at the Human Tumor Atlas Network</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131245Z" creationid="miura" creationdate="20261212T131245Z">
+        <seg>ヒト腫瘍アトラスネットワークでの本番環境でのLinkMLの実行</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Running the following command will result in errors printed to the console:</seg>
@@ -5442,6 +5779,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125514Z" creationid="miura" creationdate="20261212T125514Z">
         <seg>スキーマ開発者ガイド</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Schema pull requests undergo multi-agent LLM review to check inheritance and test coverage against repository rules.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131335Z" creationid="miura" creationdate="20261212T131335Z">
+        <seg>スキーマプルリクエストはマルチエージェントによるLLMレビューを受け、継承の確認やリポジトリルールとのカバレッジテストを行います。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5618,6 +5964,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131103Z" creationid="miura" creationdate="20261212T131103Z">
         <seg>9月3日</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Session 1: Schemas &amp; domain modelling</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131244Z" creationid="miura" creationdate="20261212T131244Z">
+        <seg>セッション1:スキーマとドメインモデリング</seg>
       </tuv>
     </tu>
     <tu>
@@ -5836,6 +6191,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Symposium 2026 Abstracts</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131239Z" creationid="miura" creationdate="20261212T131239Z">
+        <seg>シンポジウム 2026 要旨</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>TSVs/spreadsheets</seg>
       </tuv>
@@ -5875,6 +6239,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130718Z" creationid="miura" creationdate="20261212T130718Z">
         <seg>データモデルベースの取り込みパイプラインパイロット: [dm-bip](https://github.com/linkml/dm-bip)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The Human Tumor Atlas Network (HTAN) is a National Cancer Institute-funded program developing multimodal atlases of human cancers.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131325Z" creationid="miura" creationdate="20261212T131325Z">
+        <seg>ヒト腫瘍アトラス・ネットワーク(HTAN)は、国立がん研究所(NISA)が資金提供する、ヒトがんのマルチモーダルアトラスを作成するプログラムです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6260,12 +6633,30 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The results give an empirical picture of how well OWL and LinkML map onto each other in practice, and point to concrete improvements for both the conversion tools and ontology publishing practices.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131425Z" creationid="miura" creationdate="20261212T131425Z">
+        <seg>結果は、OWLとLinkMLが実際にどれほどうまく互いにマッピングされているかを実証的に示し、変換ツールとオントロジー出版手法の双方における具体的な改善を示しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>The second says that we are missing the required `full_name` slot on the second entry in the person list (`/persons/1`).</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002656Z" creationid="miura" creationdate="20261212T002656Z">
         <seg>2つ目のエラーメッセージによると、人物リスト（`/persons/1`）の2番目のエントリに、必須の`full_name`スロットが欠落しているとのことです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The session will also cover some challenges in coercing arbitrary RDF to use the LinkML metamodel, including OWL restrictions, multi-class domains and ranges, and redundancy due to inferred triples, as well as customizations to LinkML runtime processing scripts that try to handle some of these.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131445Z" creationid="miura" creationdate="20261212T131445Z">
+        <seg>セッションでは、任意のRDFにLinkMLメタモデルの使用を強制する際の課題、OWL制約、マルチクラスドメインと範囲、推論トリプルによる冗長性、さらにこれらの処理を試みるLinkMLランタイム処理スクリプトのカスタマイズも取り上げます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6284,6 +6675,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131200Z" creationid="miura" creationdate="20261212T131200Z">
         <seg>シンポジウムは[LinkML YouTubeチャンネル](https://www.youtube.com/@LinkML-org)に掲載されますので、見逃した講演をご覧いただけます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The talk will focus on conversion fidelity: which constructs are preserved, and which are lost.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131421Z" creationid="miura" creationdate="20261212T131421Z">
+        <seg>講演では、コンバージョンの忠実さに焦点を当てます:どの構成要素が保存され、どの構成要素が失われるのか。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6364,6 +6764,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030846Z" creationid="miura" creationdate="20261212T030846Z">
         <seg>これらはインライン例を作るために使われます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>These modules are organized as an inheritance chain, starting from a shared core file class and extending to specific assay classes.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131328Z" creationid="miura" creationdate="20261212T131328Z">
+        <seg>これらのモジュールは、共有コアファイルクラスから始まり、特定のアッセイクラスへと拡張される継承チェーンとして組織されています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6544,6 +6953,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This question became practical with ohi.dev, a package manager for ontologies, which needs hundreds of ontologies, in many formats.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131417Z" creationid="miura" creationdate="20261212T131417Z">
+        <seg>この問題は、ohi.dev というオントロジー用パッケージマネージャーによって実用的なものとなりました。このパッケージは、さまざまな形式で数百のオントロジーを必要とします。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>This section demonstrates how to work with LinkML in conjunction with [Linked Data/ RDF](https://www.w3.org/standards/semanticweb/data).</seg>
@@ -6559,6 +6977,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125520Z" creationid="miura" creationdate="20261212T125520Z">
         <seg>このセクションは、LinkMLフレームワークをプログラム的に活用してスキーマを構築し、データを扱い、LinkMLをアプリケーションに統合したいPython開発者のためのものです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This session discusses representing ontologies and detailed relationship statistics of RDF graphs in the Open Knowledge Network (okn.us, formerly the Proto-OKN) in the LinkML schema format.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131442Z" creationid="miura" creationdate="20261212T131442Z">
+        <seg>本セッションでは、Open Knowledge Network(okn.us、旧 Proto-OKN)における LinkML スキーマ形式における RDF グラフのオントロジーと詳細な関係統計の表現について議論します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6595,6 +7022,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T014817Z" creationid="miura" creationdate="20261212T014817Z">
         <seg>この仕様は一般ユーザーではなく、LinkMLツールの実装者を対象としています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This talk will focus on the schema tooling.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131329Z" creationid="miura" creationdate="20261212T131329Z">
+        <seg>この講演ではスキーマツールに焦点を当てます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6685,6 +7121,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060220Z" creationid="miura" creationdate="20261211T060220Z">
         <seg>データが検証されない例を見るには:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>To solve it, we developed OWL tooling for ohi LinkML, and applied it to a large corpus of ontologies.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131418Z" creationid="miura" creationdate="20261212T131418Z">
+        <seg>これを解決するために、ohi LinkML用のOWLツールを開発し、それを膨大なオントロジーのコーパスに適用しました。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7212,6 +7657,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>We convert each LinkML class into a flat Draft-07 JSON Schema, which Synapse uses for project metadata validation.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131331Z" creationid="miura" creationdate="20261212T131331Z">
+        <seg>各LinkMLクラスをフラットなDraft-07 JSONスキーマに変換し、Synapseはこれをプロジェクトのメタデータ検証に使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>We could do this by making the range of `status` a string, and allowing the data provider to fill this with any value.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005438Z" creationid="miura" creationdate="20261212T005438Z">
@@ -7335,6 +7789,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>We then analyse the main sources of failure: limits in LinkML expressivity, and quality problems in the source ontologies.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131423Z" creationid="miura" creationdate="20261212T131423Z">
+        <seg>次に、失敗の主な原因であるLinkML表現性の限界やソースオントロジーにおける品質問題を分析します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>We use yaml comment syntax (i.e the part after `#`) for comments - these are ignored by the parser.</seg>
@@ -7359,6 +7822,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010012Z" creationid="miura" creationdate="20261212T010012Z">
         <seg>それでは、列挙型を拡張し、それぞれの値を語彙やオントロジーに含まれる用語に紐付けます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>We will share our successes, challenges, and key lessons learned.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131337Z" creationid="miura" creationdate="20261212T131337Z">
+        <seg>私たちは成功例、課題、そして得られた重要な教訓を共有していきます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7453,6 +7925,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030827Z" creationid="miura" creationdate="20261212T030806Z">
         <seg>ドキュメント内で、クラスやスロットなどの長文(場合によっては複数行にまたがる)説明を削るかどうか</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>While more ontology languages have appeared recently, most existing ontologies are still only available in OWL.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T131409Z" creationid="miura" creationdate="20261212T131409Z">
+        <seg>近年、より多くのオントロジー言語が登場しましたが、既存のほとんどのオントロジーは依然としてOWLでのみ利用可能です。</seg>
       </tuv>
     </tu>
     <tu>
