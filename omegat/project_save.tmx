@@ -1340,6 +1340,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Forwarded to the underlying ``DataframeGenerator`` (and the SchemaLoader used to materialize the metamodel) so ``gen-pandera`` accepts the same flag every other LinkML generator CLI does.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031223Z" creationid="miura" creationdate="20261212T031223Z">
+        <seg>基盤となる``DataframeGenerator``(およびメタモデルをマテリア化するためのSchemaLoader)に転送され、 ``gen-pandera`` は他のすべてのLinkMLジェネレーターCLIが受け付けるのと同じフラグを受け付けます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Further details of specific enforcement policies may be posted separately.</seg>
@@ -1363,6 +1371,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T023538Z" creationid="miura" creationdate="20261212T020249Z">
         <seg>LinkMLモデルからCSV/TSVファイルを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate Excel representation of a LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031110Z" creationid="miura" creationdate="20261212T031110Z">
+        <seg>LinkML モデルの Excel 表現を生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -1403,6 +1420,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T025345Z" creationid="miura" creationdate="20261212T025345Z">
         <seg>LinkMLモデルからJSONLDファイルを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate Pandera classes to represent a LinkML model</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031149Z" creationid="miura" creationdate="20261212T031149Z">
+        <seg>LinkML モデルを表すための Pandera クラスを生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -1712,6 +1738,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generator class to use.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031226Z" creationid="miura" creationdate="20261212T031226Z">
+        <seg>使用するジェネレータークラス。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Generators</seg>
       </tuv>
@@ -1945,6 +1980,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T031045Z" creationid="miura" creationdate="20261212T031016Z">
         <seg>Trueの場合は、インラインでなくても参照をたどります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If True, then only the tree_root and entities reachable from the root are drawn</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031104Z" creationid="miura" creationdate="20261212T031104Z">
+        <seg>Trueの場合、ルートから到達可能なtree_rootとエンティティのみが描画されます</seg>
       </tuv>
     </tu>
     <tu>
@@ -2236,6 +2280,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030451Z" creationid="miura" creationdate="20261212T030451Z">
         <seg>出力にメタデータを含める</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Include mixin classes in the generated Excel workbook/workbooks</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031128Z" creationid="miura" creationdate="20261212T031128Z">
+        <seg>生成される Excel ブックにmixin クラスを含める</seg>
       </tuv>
     </tu>
     <tu>
@@ -2753,6 +2805,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Merge imports into source file.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031155Z" creationid="miura" creationdate="20261212T031155Z">
+        <seg>インポートをソースファイルに統合します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Metamodel Specification</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T072627Z" creationid="miura" creationdate="20261211T072627Z">
@@ -2828,6 +2889,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010703Z" creationid="miura" creationdate="20261212T010703Z">
         <seg>注：現在、型情報を表示するには、独自の「object」型を宣言し、これを `rdf:type` にマッピングする必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Name of Excel spreadsheet to be created, or name of directory to create split workbooks in</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031142Z" creationid="miura" creationdate="20261212T031142Z">
+        <seg>作成するExcelスプレッドシートの名前、または分割ワークブックを作成するディレクトリ名</seg>
       </tuv>
     </tu>
     <tu>
@@ -3141,10 +3211,34 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>Optional jinja2 template directory within module (not used with --package)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031429Z" creationid="miura" creationdate="20261212T031429Z">
+        <seg>オプションのモジュール内のjinja2テンプレート(--packageと併用不可</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Optional jinja2 template to use for class generation (not used with --package)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031351Z" creationid="miura" creationdate="20261212T031351Z">
+        <seg>クラス生成時のオプションの jinja2 テンプレート (--packageと併用不可)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Options</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T020241Z" creationid="miura" creationdate="20261212T020241Z">
         <seg>オプション</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Options: ['PanderaDataframeGenerator', 'PolarsSchemaDataframeGenerator'] (not used with --package)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031300Z" creationid="miura" creationdate="20261212T031300Z">
+        <seg>オプション: ['PanderaDataframeGenerator', 'PolarsSchemaDataframeGenerator'] ( --packageと併用不可)</seg>
       </tuv>
     </tu>
     <tu>
@@ -3930,6 +4024,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T013859Z" creationid="miura" creationdate="20261212T012516Z">
         <seg>設定の優先度</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Split model into separate Excel workbooks/files, one for each class</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031114Z" creationid="miura" creationdate="20261212T031114Z">
+        <seg>モデルを別々のExcelブック/ファイルに分割し、各クラスごとに1つずつ</seg>
       </tuv>
     </tu>
     <tu>
@@ -5831,6 +5934,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>``'xlsx'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031144Z" creationid="miura" creationdate="20261212T031144Z">
+        <seg>``'xlsx'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>``False``</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030503Z" creationid="miura" creationdate="20261212T030503Z">
@@ -6415,6 +6526,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>markdown | mermaid</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031107Z" creationid="miura" creationdate="20261212T031107Z">
+        <seg>markdown | mermaid</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>markdown | rst | html | latex</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030957Z" creationid="miura" creationdate="20261212T030957Z">
@@ -6667,6 +6786,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010529Z" creationid="miura" creationdate="20261212T010529Z">
         <seg>`semweb_context` からの標準的なセマンティックウェブプレフィックスのインポートを追加しました</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>xlsx</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031146Z" creationid="miura" creationdate="20261212T031146Z">
+        <seg>xlsx</seg>
       </tuv>
     </tu>
     <tu>
