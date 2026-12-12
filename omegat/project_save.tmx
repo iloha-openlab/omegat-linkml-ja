@@ -43,6 +43,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>**Clock start.** The month starts when review is formally requested — typically when the PR is opened in a non-draft state, or when it is moved out of draft and a CODEOWNER is auto-requested as reviewer.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005051Z" creationid="miura" creationdate="20261212T005051Z">
+        <seg>**期間の開始。** 期間は、レビューが正式に依頼された時点で開始されます。通常、PRがドラフト状態以外で作成されたとき、またはドラフト状態から移行され、CODEOWNERがレビュー担当として自動的に依頼されたときです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>**Develop in line with LinkML's design principles.** Where the project has established architectural directions (the meta-model, generator interfaces, validation semantics, schema-driven workflows), changes in your area should remain consistent with them.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004725Z" creationid="miura" creationdate="20261212T004725Z">
@@ -61,10 +70,28 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>**Good-faith escalation.** Before invoking the fallback, the PR author (or an interested core developer) should ping the CODEOWNER at least once in the PR and wait a few days.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005127Z" creationid="miura" creationdate="20261212T005127Z">
+        <seg>**誠意あるエスカレーション。** フォールバックを発動する前に、PRの作成者（または関心のあるコア開発者）は、PR内でCODEOWNERに少なくとも1回は連絡を取り、数日間待つ必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>**Governance rules** — `CODEOWNERS` itself and the governance documents in `docs/maintainers/` are owned by `@linkml/core-team` to prevent accidental self-appointments.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004529Z" creationid="miura" creationdate="20261212T004529Z">
         <seg>**ガバナンスに関する規則** — `CODEOWNERS` 自体および `docs/maintainers/` にあるガバナンス文書は、意図しない自己任命を防ぐため、`@linkml/core-team` が所有しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>**If no CODEOWNER has reviewed a PR within one month of review being requested, any member of the [`core-team`](https://github.com/orgs/linkml/teams/core-team) may approve and merge it.**</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005042Z" creationid="miura" creationdate="20261212T005042Z">
+        <seg>**レビュー依頼から1か月以内に、共同所有者の誰もそのPRをレビューしなかった場合、[`core-team`](https://github.com/orgs/linkml/teams/core-team)のメンバーであれば誰でも、そのPRを承認し、マージすることができます。**</seg>
       </tuv>
     </tu>
     <tu>
@@ -83,6 +110,42 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004738Z" creationid="miura" creationdate="20261212T004738Z">
         <seg>**プルリクエストは速やかにレビューしてください。** 平均レビュー所要時間は、CODEOWNERの取り組み姿勢を示す最も明確な指標となります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**Scope.** The fallback applies to review approval only.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005147Z" creationid="miura" creationdate="20261212T005147Z">
+        <seg>**スコープ。** フォールバックはレビュー承認にのみ適用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>**What counts as "review".** Any substantive review activity by a CODEOWNER counts: an approval, a "changes requested" review, or review comments that engage with the content of the PR.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005106Z" creationid="miura" creationdate="20261212T005106Z">
+        <seg>**「レビュー」とは何を指すのか。** 共同所有者による実質的なレビュー活動はすべて対象となります。具体的には、承認、「変更依頼」のレビュー、またはプルリクエストの内容に言及したレビューコメントなどが該当します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>**Who can invoke it.** Any member of `core-team` can provide the fallback approval.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005134Z" creationid="miura" creationdate="20261212T005134Z">
+        <seg>**誰がこれを実行できるか。** `core-team` のメンバーであれば誰でも、フォールバック承認を行うことができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>*If you are not a developer, you can skip this section*.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005234Z" creationid="miura" creationdate="20261212T005234Z">
+        <seg>*開発者でない場合は、このセクションをスキップしても構いません*。</seg>
       </tuv>
     </tu>
     <tu>
@@ -159,6 +222,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>A single "LGTM" without looking counts; a thumbs-up reaction does not.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005121Z" creationid="miura" creationdate="20261212T005121Z">
+        <seg>確認せずに投稿された「LGTM」は1回としてカウントされますが、「いいね」のリアクションはカウントされません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>A structural check on these expectations is built into the workflow: **all PRs require review from at least one other person who is not the author**, including PRs authored by CODEOWNERS or core developers.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004904Z" creationid="miura" creationdate="20261212T004904Z">
@@ -190,6 +262,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034618Z" creationid="miura" creationdate="20261210T034618Z">
         <seg>代替案:公式のDocker/OCIイメージを使用する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Alternatives</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005324Z" creationid="miura" creationdate="20261212T005324Z">
+        <seg>代替案</seg>
       </tuv>
     </tu>
     <tu>
@@ -421,6 +502,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060113Z" creationid="miura" creationdate="20261211T060113Z">
         <seg>データの作成と検証</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Details:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005045Z" creationid="miura" creationdate="20261212T005045Z">
+        <seg>詳細:</seg>
       </tuv>
     </tu>
     <tu>
@@ -675,6 +765,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>For illustration, we will take the schema we developed in the last section:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005246Z" creationid="miura" creationdate="20261212T005246Z">
+        <seg>例として、前のセクションで作成したスキーマを取り上げます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>For the purposes of this tutorial, the simplest setup is to use a virtual environment, and then install linkml:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055925Z" creationid="miura" creationdate="20261211T055925Z">
@@ -723,6 +822,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054852Z" creationid="miura" creationdate="20261211T054836Z">
         <seg>リレーショナルデータベースで使用するための [SQLスキーマ](../generators/sqltable) または [SQL Alchemy](../generators/sqlalchemy) を生成し、[SQL Validation](../generators/sqlvalidation) を使用してデータベースの検証をができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generating a Python datamodel</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005244Z" creationid="miura" creationdate="20261212T005244Z">
+        <seg>Python データモデルの生成</seg>
       </tuv>
     </tu>
     <tu>
@@ -786,6 +894,24 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065719Z" creationid="miura" creationdate="20261211T065719Z">
         <seg>複数のクラスが `tree_root` としてマークされている場合、検証エラーが発生します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>If there is still no response, the fallback applies.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005130Z" creationid="miura" creationdate="20261212T005130Z">
+        <seg>それでも応答がない場合は、代替措置が適用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>If you are a developer and favor a language other than python, you may still be interested in this section.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005237Z" creationid="miura" creationdate="20261212T005237Z">
+        <seg>開発者の方で、Python以外の言語を好んでお使いの場合でも、このセクションにご興味をお持ちいただけるかもしれません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1001,6 +1127,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065818Z" creationid="miura" creationdate="20261211T065818Z">
         <seg>まずは、複数の「person」のインスタンスを含む簡単なデータファイルから始めましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>LinkML also includes a more lightweight Python object model maker for [generating Pydantic datamodels](https://linkml.io/linkml/generators/pydantic.html)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005330Z" creationid="miura" creationdate="20261212T005330Z">
+        <seg>LinkMLには、[Pydanticデータモデルの生成](https://linkml.io/linkml/generators/pydantic.html)を行うための、より軽量なPythonオブジェクトモデル生成ツールも含まれています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1247,6 +1382,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>Note you don't need to directly view the python - but your favorite IDE should be able to autocomplete and type check as expected</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005253Z" creationid="miura" creationdate="20261212T005253Z">
+        <seg>Pythonのコードを直接確認する必要はありませんが、お使いのIDEであれば、期待どおりに自動補完や型チェックが行えるはずです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>Now run the following command on the file you just created:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060059Z" creationid="miura" creationdate="20261211T060059Z">
@@ -1390,6 +1534,24 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Part 5: Using Python dataclasses</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005231Z" creationid="miura" creationdate="20261212T005231Z">
+        <seg>パート5:Pythonデータクラスの使用</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Perhaps this is not very impressive in itself, but having an object model that is guaranteed to be in sync with your data model can help with productivity and robustness of code.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005311Z" creationid="miura" creationdate="20261212T005311Z">
+        <seg>これ自体はあまり印象的ではないかもしれませんが、データモデルと同期していることが保証されているオブジェクトモデルを持つことは、生産性やコードの堅牢性の向上に役立ちます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Powerful yet easy to use [Semantic enumerations](../schemas/enums.md) that can optionally be backed by ontologies</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054613Z" creationid="miura" creationdate="20261211T054613Z">
@@ -1439,6 +1601,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T003918Z" creationid="miura" creationdate="20261212T003918Z">
         <seg>明示的な許可なしに、住所やメールアドレスなどの他人の個人情報を公開すること</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>Pushing new commits does not reset the clock.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005055Z" creationid="miura" creationdate="20261212T005055Z">
+        <seg>新しいコミットをプッシュしても、カウントダウンはリセットされません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1494,6 +1665,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065244Z" creationid="miura" creationdate="20261211T065244Z">
         <seg>RDFは、LinkMLを活用するための方法の一つに過ぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>RDF libraries and tools</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005220Z" creationid="miura" creationdate="20261212T005220Z">
+        <seg>RDFのライブラリとツール</seg>
       </tuv>
     </tu>
     <tu>
@@ -1661,6 +1841,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004415Z" creationid="miura" creationdate="20261212T004415Z">
         <seg>LinkMLの単一リポジトリには、多くのジェネレータ、バリデータ、サブシステムが含まれており、その数は1人では適切にレビューしきれないほどです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>The LinkML runtime</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005314Z" creationid="miura" creationdate="20261212T005314Z">
+        <seg>LinkMLランタイム</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>The LinkML runtime is a separate python library that provides methods needed by your generated datamodel classes, and utilities for converting your python objects into YAML, JSON, RDF, and TSV:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005317Z" creationid="miura" creationdate="20261212T005317Z">
+        <seg>LinkMLランタイムは、生成されたデータモデルクラスに必要なメソッドや、PythonオブジェクトをYAML、JSON、RDF、TSVに変換するためのユーティリティを提供する、独立したPythonライブラリです：</seg>
       </tuv>
     </tu>
     <tu>
@@ -1863,6 +2061,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
+        <seg>The use of generated code is an optional but convenient part of LinkML.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005239Z" creationid="miura" creationdate="20261212T005239Z">
+        <seg>生成されたコードの使用は、LinkMLのオプション機能ですが、便利な機能の一つです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
         <seg>The use of sexualized language or imagery and unwelcome sexual attention or advances</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T003857Z" creationid="miura" creationdate="20261212T003857Z">
@@ -1915,6 +2122,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>They are expected to do a normal substantive review — the fallback removes the *requirement* for CODEOWNER approval, not the need for *some* informed approval.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005144Z" creationid="miura" creationdate="20261212T005144Z">
+        <seg>彼らは通常の実質的レビューを行うことが求められており、その代替案はCODEOWNERの承認という*要件*を取り除くものであり、*ある程度*情報に基づく承認が必要になるわけではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>They do not need to be the PR author.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005136Z" creationid="miura" creationdate="20261212T005136Z">
+        <seg>必ずしもPRの作成者である必要はありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>This Code of Conduct applies both within project spaces and in public spaces when an individual is representing the project or its community.</seg>
@@ -1948,6 +2173,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004454Z" creationid="miura" creationdate="20261212T004454Z">
         <seg>これにより、書き込み権限を持つユーザーが、コアチームの承認なしに、未割り当て領域に影響を与えるプルリクエストをマージできてしまうという脆弱性が解消されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>This creates a python datamodel:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005250Z" creationid="miura" creationdate="20261212T005250Z">
+        <seg>これにより、Pythonのデータモデルが作成されます：</seg>
       </tuv>
     </tu>
     <tu>
@@ -2164,6 +2398,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>We also provide a generator for [creating SQL Alchemy models](https://linkml.io/linkml/generators/sqlalchemy.html)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005334Z" creationid="miura" creationdate="20261212T005334Z">
+        <seg>また、[SQLAlchemyモデルの作成](https://linkml.io/linkml/generators/sqlalchemy.html)用のジェネレータもご用意しております。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>We assume that you already have LinkML [installed](install)</seg>
@@ -2179,6 +2422,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065924Z" creationid="miura" creationdate="20261211T065924Z">
         <seg>このデータは、以下のスキーマを用いて記述することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>We can use a script that is distributed with LinkML to generate a python dataclasses model:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005248Z" creationid="miura" creationdate="20261212T005248Z">
+        <seg>LinkMLに同梱されているスクリプトを使用して、Pythonのdataclassesモデルを生成することができます：</seg>
       </tuv>
     </tu>
     <tu>
@@ -2333,6 +2585,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>You can now write code like:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005255Z" creationid="miura" creationdate="20261212T005255Z">
+        <seg>これで、次のようなコードを書くことができます：</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>You can use the linkml convert tool to convert your data to other formats, including RDF:</seg>
@@ -2387,6 +2648,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[Apache Jena](https://jena.apache.org/)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005225Z" creationid="miura" creationdate="20261212T005225Z">
+        <seg>[Apache Jena](https://jena.apache.org/)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[Biolink Model docs](https://biolink.github.io/biolink-model/)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055440Z" creationid="miura" creationdate="20261211T055440Z">
@@ -2417,6 +2686,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055602Z" creationid="miura" creationdate="20261211T055602Z">
         <seg>[DataHarmonizer](https://github.com/Public-Health-Bioinformatics/DataHarmonizer)は、LinkMLに適応が進められているオントロジーベースのカレーションツールです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[JSON-LD Context](../generators/jsonld-context)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005213Z" creationid="miura" creationdate="20261212T005213Z">
+        <seg>[JSON-LD Context](../generators/jsonld-context)</seg>
       </tuv>
     </tu>
     <tu>
@@ -2463,6 +2740,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[SHACL](../generators/shacl)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005215Z" creationid="miura" creationdate="20261212T005215Z">
+        <seg>[SHACL](../generators/shacl)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[SSSOM docs](https://w3id.org/sssom/)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055445Z" creationid="miura" creationdate="20261211T055445Z">
@@ -2476,6 +2761,23 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055554Z" creationid="miura" creationdate="20261211T055554Z">
         <seg>[SchemaSheets](https://linkml.io/schemasheets/) は、スプレッドシートとスキーマの相互変換を行います。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[ShEx](../generators/shex)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005214Z" creationid="miura" creationdate="20261212T005214Z">
+        <seg>[ShEx](../generators/shex)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>[We are actively adding support for other languages](https://linkml.io/linkml/faq/general.html#is-linkml-only-for-python-developers).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005242Z" creationid="miura" creationdate="20261212T005242Z">
+        <seg>[現在、他の言語のサポートを積極的に追加しています](https://linkml.io/linkml/faq/general.html#is-linkml-only-for-python-developers)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2496,10 +2798,34 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[pyshacl](https://github.com/RDFLib/pySHACL)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005227Z" creationid="miura" creationdate="20261212T005227Z">
+        <seg>[pyshacl](https://github.com/RDFLib/pySHACL)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[pyshex](https://github.com/hsolbrig/PyShEx)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005226Z" creationid="miura" creationdate="20261212T005226Z">
+        <seg>[pyshex](https://github.com/hsolbrig/PyShEx)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[range](https://w3id.org/linkml/range) slot</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002347Z" creationid="miura" creationdate="20261212T002347Z">
         <seg>[range](https://w3id.org/linkml/range) スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[rdflib](https://github.com/RDFLib/rdflib) (Python)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005223Z" creationid="miura" creationdate="20261212T005223Z">
+        <seg>[rdflib](https://github.com/RDFLib/rdflib) (Python)</seg>
       </tuv>
     </tu>
     <tu>
@@ -2687,11 +3013,45 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv xml:lang="en">
+        <seg>linkml-runtime-java (in progress)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005204Z" creationid="miura" creationdate="20261212T005204Z">
+        <seg>linkml-runtime-java（開発中）</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>personinfo.yaml:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060007Z" creationid="miura" creationdate="20261211T060007Z">
         <seg>personinfo.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>run this:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005307Z" creationid="miura" creationdate="20261212T005307Z">
+        <seg>これを実行してください:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>test.py:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005301Z" creationid="miura" creationdate="20261212T005301Z">
+        <seg>test.py:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>test_runtime.py:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T005321Z" creationid="miura" creationdate="20261212T005321Z">
+        <seg>test_runtime.py:</seg>
       </tuv>
     </tu>
     <tu>
