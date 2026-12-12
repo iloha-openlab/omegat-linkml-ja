@@ -221,6 +221,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>**FAIR principles and the IEDB: short-term improvements and a long-term vision of OBO-foundry mediated machine-actionable interoperability**.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132734Z" creationid="miura" creationdate="20261212T132734Z">
+        <seg>**FAIR原則とIEDB:OBO鋳造が媒介する機械的実行可能な相互運用性の短期的改善と長期的ビジョン**。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>**Good-faith escalation.** Before invoking the fallback, the PR author (or an interested core developer) should ping the CODEOWNER at least once in the PR and wait a few days.</seg>
@@ -1394,6 +1403,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004500Z" creationid="miura" creationdate="20261212T004500Z">
         <seg>GitHubでは「*最後*に一致したルール」が適用されるため、以下のサブシステムごとのルールは、それぞれのパスに関してはデフォルトのルールよりも優先されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Because the same slot can be reused in different classes (with each class potentially refining semantics using [slot_usage](https://w3id.org/linkml/slot_usage)), it can be useful to give a new "name" for the implicit class-specific version of that slot.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132926Z" creationid="miura" creationdate="20261212T132926Z">
+        <seg>同じスロットは異なるクラスで再利用可能であり(各クラスは[slot_usage](https://w3id.org/linkml/slot_usage)を使って意味を洗練する可能性があるため)、そのスロットの暗黙のクラス固有のバージョンに新しい「名前」を与えることが有用です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2633,6 +2651,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131424Z" creationid="miura" creationdate="20261212T131424Z">
         <seg>それぞれについて、できるだけ多くの情報を回復するために用いた戦略を説明します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>For example, if you have a slot `name`, and this is used in classes `Person` and `Organization`, and these are refined for each class (for example, "Organization" may refine the name slot to follow a particular regular expression).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T133021Z" creationid="miura" creationdate="20261212T133021Z">
+        <seg>例えば、スロット `name`があり、これはクラス`Person` と `Organization`で使われ、各クラスごとに絞り込まれます(例えば「Organization」は特定の正規表現に従うように名前スロットを絞り込むことがあります)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8646,6 +8672,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Vita R, et al.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132723Z" creationid="miura" creationdate="20261212T132723Z">
+        <seg>Vita R ほか。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>We aim to make this whole process easier for curators, data modelers, and inexperienced developers.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132450Z" creationid="miura" creationdate="20261212T132450Z">
@@ -9017,6 +9052,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010532Z" creationid="miura" creationdate="20261212T010532Z">
         <seg>このスキーマを、データレコードのコレクションとともに使用します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>What are induced slots?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T132913Z" creationid="miura" creationdate="20261212T132913Z">
+        <seg>誘導スロットとは何ですか?</seg>
       </tuv>
     </tu>
     <tu>
