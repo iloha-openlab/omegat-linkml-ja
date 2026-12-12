@@ -2391,6 +2391,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Some resources to help you:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T011519Z" creationid="miura" creationdate="20261212T011519Z">
+        <seg>参考になるリソース:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Success!</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060216Z" creationid="miura" creationdate="20261211T060216Z">
@@ -3218,6 +3227,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>We have created a [slide deck on GitHub](https://docs.google.com/presentation/u/0/d/1ydkB8y3cPYcDZYCT9DcENQk6gwWr0xR6/) for LinkML users</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T011756Z" creationid="miura" creationdate="20261212T011756Z">
+        <seg>LinkMLユーザー向けにGitHubの[スライドデッキ](https://docs.google.com/presentation/u/0/d/1ydkB8y3cPYcDZYCT9DcENQk6gwWr0xR6/)を作成しました</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>We have not yet adopted a formal numeric threshold here — the [1-month fallback](#avoiding-review-bottlenecks-the-1-month-fallback) is the safety net, not the target.</seg>
@@ -3766,6 +3784,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055542Z" creationid="miura" creationdate="20261211T055535Z">
         <seg>[schema-automator](https://github.com/linkml/schema-automator) は、既存の構造化および半構造化データソースからスキーマを自動生成します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[software carpentry guide](https://swcarpentry.github.io/git-novice/)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012200Z" creationid="miura" creationdate="20261212T011715Z">
+        <seg>[ソフトウェアカーペントリーのガイド](https://swcarpentry.github.io/git-novice/)</seg>
       </tuv>
     </tu>
     <tu>
