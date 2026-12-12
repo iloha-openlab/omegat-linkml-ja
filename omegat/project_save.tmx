@@ -3213,8 +3213,8 @@
       <tuv xml:lang="en">
         <seg>Optional jinja2 template directory within module (not used with --package)</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031429Z" creationid="miura" creationdate="20261212T031429Z">
-        <seg>オプションのモジュール内のjinja2テンプレート(--packageと併用不可</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031448Z" creationid="miura" creationdate="20261212T031429Z">
+        <seg>オプションのモジュール内のjinja2テンプレート(--packageと併用不可)</seg>
       </tuv>
     </tu>
     <tu>
@@ -3347,6 +3347,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060103Z" creationid="miura" creationdate="20261211T060103Z">
         <seg>アウトプット:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Package name where relevant for generated class files</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T031456Z" creationid="miura" creationdate="20261212T031456Z">
+        <seg>生成されたクラスファイルに関連するパッケージ名</seg>
       </tuv>
     </tu>
     <tu>
@@ -4576,6 +4585,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065936Z" creationid="miura" creationdate="20261211T065936Z">
         <seg>これは、必ずしも私たちのドメインにおける「現実世界」のエンティティを反映しているわけではなく、単にデータを格納するための便利な容器に過ぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>This generator produces idiomatic Go code with: - Structs for classes - Const blocks for enums - JSON tags for serialization - Struct embedding for inheritance</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T040610Z" creationid="miura" creationdate="20261212T040610Z">
+        <seg>このジェネレーターは、次の慣用的な Go コードを生成します: - クラス用の構造体 - 列挙用のコンステートブロック - 序列化用の JSON タグ - 継承のための構造体埋め込み</seg>
       </tuv>
     </tu>
     <tu>
