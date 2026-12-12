@@ -1169,12 +1169,11 @@
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Global configuration in linkml uses [`pydantic-settings`](https://docs.pydantic.dev/latest/concepts/pydantic_settings/)</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012507Z" creationid="miura" creationdate="20261212T012507Z">
-        <seg>linkml のグローバル構成は ['pydantic-settings'](https://docs.pydantic.dev/latest/concepts/pydantic_settings/) を使用します。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013831Z" creationid="miura" creationdate="20261212T012507Z">
+        <seg>linkml のグローバル構成は [`pydantic-settings`](https://docs.pydantic.dev/latest/concepts/pydantic_settings/) を使用します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2896,8 +2895,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv xml:lang="en">
         <seg>Sources</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012516Z" creationid="miura" creationdate="20261212T012516Z">
-        <seg>ソース</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013859Z" creationid="miura" creationdate="20261212T012516Z">
+        <seg>設定の優先度</seg>
       </tuv>
     </tu>
     <tu>
@@ -4710,12 +4709,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>in a `.env` file in the working directory</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012532Z" creationid="miura" creationdate="20261212T012532Z">
-        <seg>ワーキングディレクトリ内の '.env' ファイル内</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013755Z" creationid="miura" creationdate="20261212T012532Z">
+        <seg>ワーキングディレクトリ内の`.env`ファイル内</seg>
       </tuv>
     </tu>
     <tu>
@@ -4735,12 +4733,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>in a `linkml_config.yaml` file in the working directory</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012534Z" creationid="miura" creationdate="20261212T012534Z">
-        <seg>ワーキングディレクトリ内の 'linkml_config.yaml' ファイル内</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013744Z" creationid="miura" creationdate="20261212T012534Z">
+        <seg>ワーキングディレクトリ内の `linkml_config.yaml` ファイル内</seg>
       </tuv>
     </tu>
     <tu>
@@ -4752,12 +4749,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>in environment variables like `export LINKML_LOG_DIR=~/`</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012529Z" creationid="miura" creationdate="20261212T012529Z">
-        <seg>環境変数で「export LINKML_LOG_DIR=~/」</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013807Z" creationid="miura" creationdate="20261212T012529Z">
+        <seg>環境変数で `export LINKML_LOG_DIR=~/`</seg>
       </tuv>
     </tu>
     <tu>
@@ -4769,12 +4765,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>in the `tool.linkml.config` table in a `pyproject.toml` file in the working directory</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012537Z" creationid="miura" creationdate="20261212T012537Z">
-        <seg>ワーキングディレクトリ内の 'pyproject.toml' ファイル内の 'tool.linkml.config' テーブル内</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013732Z" creationid="miura" creationdate="20261212T012537Z">
+        <seg>ワーキングディレクトリ内の `pyproject.toml` ファイル内の `tool.linkml.config` テーブル内</seg>
       </tuv>
     </tu>
     <tu>
@@ -4795,12 +4790,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>in the global `linkml_config.yaml` file in the platform-specific data directory[^platformdirs] (use `linkml config get config_file` to find its location)</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T012540Z" creationid="miura" creationdate="20261212T012540Z">
-        <seg>プラットフォーム固有のデータディレクトリ[^platformdirs]にあるグローバルな'linkml_config.yaml'ファイル(その場所を見つけるには「linkml config get config_file」を使用してください)</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T013706Z" creationid="miura" creationdate="20261212T012540Z">
+        <seg>プラットフォーム固有のデータディレクトリ[^platformdirs]にあるグローバルな `linkml_config.yaml` ファイル(その場所を見つけるには  `linkml config get config_file`  を使用してください)</seg>
       </tuv>
     </tu>
     <tu>
