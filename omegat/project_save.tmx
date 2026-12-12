@@ -1382,6 +1382,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate Type checking utils</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030434Z" creationid="miura" creationdate="20261212T030434Z">
+        <seg>タイプチェックユーティリティの生成</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Generate YARRRML mappings from a LinkML...</seg>
       </tuv>
@@ -1540,6 +1549,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T025712Z" creationid="miura" creationdate="20261212T025712Z">
         <seg>LinkMLモデルからpython .クラスを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Generate slots induced through inheritance</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030430Z" creationid="miura" creationdate="20261212T030430Z">
+        <seg>継承によって誘導されたスロットを生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -1761,6 +1779,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005445Z" creationid="miura" creationdate="20261212T005445Z">
         <seg>しかし、その場合はデータが混沌としてしまい、「alive」や「living」といった文字列の調和など、解析を行う前に整理する必要があります</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If --expand-subproperty-of (default), slots with subproperty_of will generate union types containing all slot descendants.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030404Z" creationid="miura" creationdate="20261212T030404Z">
+        <seg>--expand-subproperty-of(デフォルト)の場合、subproperty_of を持つスロットはすべてのスロット子孫を含むユニオン型を生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2000,6 +2027,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065509Z" creationid="miura" creationdate="20261211T065509Z">
         <seg>このチュートリアルでは、コレクションと階層について解説します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Include metadata in output</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030451Z" creationid="miura" creationdate="20261212T030451Z">
+        <seg>出力にメタデータを含める</seg>
       </tuv>
     </tu>
     <tu>
@@ -2913,6 +2949,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Output format</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030437Z" creationid="miura" creationdate="20261212T030437Z">
+        <seg>出力形式</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">TM:[generic]</prop>
       <tuv xml:lang="en">
         <seg>Output:</seg>
@@ -3356,6 +3401,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>See https://github.com/linkml/linkml-runtime.js</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030349Z" creationid="miura" creationdate="20261212T030349Z">
+        <seg>https://github.com/linkml/linkml-runtime.js参照</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>See if you can iterate on the example data to get something that validates.</seg>
@@ -3713,6 +3766,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T065741Z" creationid="miura" creationdate="20261211T065741Z">
         <seg>`tree_root` とマークされたクラスは、シリアライズされたデータにおける最上位のオブジェクトとなります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The command isn't actually `linkml generate (full)` it's just a quirk of the package we use for documenting the cli</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030329Z" creationid="miura" creationdate="20261212T030329Z">
+        <seg>そのコマンドは実際には `linkml generate (full)` ではなく、CLI のドキュメント化に使っているパッケージの特有の仕様です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4214,6 +4275,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010246Z" creationid="miura" creationdate="20261212T010246Z">
         <seg>'linkml-validate' コマンドとは異なり、'gen-json-schema' コマンドは、スキーマ内のどのクラスをバリデーションに使用するかを自動的に推論しようとはしません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Use --no-expand-subproperty-of to disable this behavior.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030415Z" creationid="miura" creationdate="20261212T030415Z">
+        <seg>この動作を無効にするには --no-expand-subproperty-of を使用してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4880,6 +4950,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>You'll probably need to use the side navigation bar...</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030245Z" creationid="miura" creationdate="20261212T030245Z">
+        <seg>おそらくサイドナビゲーションバーを使う必要があるでしょう</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Your first schema</seg>
@@ -5249,6 +5327,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>``'text'``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030439Z" creationid="miura" creationdate="20261212T030439Z">
+        <seg>``'text'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>``True``</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030425Z" creationid="miura" creationdate="20261212T030425Z">
+        <seg>``True``</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>`description` of the dataset</seg>
@@ -5567,6 +5661,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>default</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030422Z" creationid="miura" creationdate="20261212T030422Z">
+        <seg>デフォルト</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>documentation and static sites</seg>
@@ -5769,6 +5871,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>linkml generate (full)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030334Z" creationid="miura" creationdate="20261212T030334Z">
+        <seg>linkml generate (full)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>linkml-model-template</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012216Z" creationid="miura" creationdate="20261212T012216Z">
@@ -5790,6 +5900,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012739Z" creationid="miura" creationdate="20261212T012739Z">
         <seg>linkml_config.yaml</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv xml:lang="en">
+        <seg>options</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030442Z" creationid="miura" creationdate="20261212T030442Z">
+        <seg>オプション</seg>
       </tuv>
     </tu>
     <tu>
@@ -5889,6 +6008,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005321Z" creationid="miura" creationdate="20261212T005321Z">
         <seg>test_runtime.py:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>text</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261212T030449Z" creationid="miura" creationdate="20261212T030449Z">
+        <seg>text</seg>
       </tuv>
     </tu>
     <tu>
