@@ -1224,6 +1224,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>An example of a type section might be:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010752Z" creationid="miura" creationdate="20261213T010752Z">
+        <seg>型セクションの例としては、次のようなものがあります:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>And even if you aren't using RDF yourself, declaring URIs for your schema elements can help make your data FAIR, and in particular can serve as hooks to interoperate data!</seg>
@@ -1499,6 +1508,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T070002Z" creationid="miura" creationdate="20261211T070002Z">
         <seg>しかし、それ以外にもさまざまな種類のデータを格納できる可能性があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>But this provides additional cues, e.g. that the value of this field is intended to be human-readable text.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010745Z" creationid="miura" creationdate="20261213T010745Z">
+        <seg>しかし、これは追加の手がかりを提供します。例えば、このフィールドの価値は人間が読みやすいテキストであることを意図しているということです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2289,6 +2307,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>E.g. you may want to define all narrative text fields as being amenable to spellchecking, or machine learning natural language processing, or special kinds of indexing in ElasticSearch/Solr</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010804Z" creationid="miura" creationdate="20261213T010804Z">
+        <seg>例えば、すべてのナラティブテキストフィールドをスペルチェックや機械学習による自然言語処理、またはElasticSearch/Solrで特別なインデックス作成に対応できるものに定義したいと考えるかもしれません</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Each build generates reports on added and obsolete terms.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131334Z" creationid="miura" creationdate="20261212T131334Z">
@@ -2381,6 +2408,24 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T015828Z" creationid="miura" creationdate="20261212T015810Z">
         <seg>サブコマンド一覧</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Enums also give you hooks into ontologies and vocabularies.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010908Z" creationid="miura" creationdate="20261213T010908Z">
+        <seg>列挙型はまた、存在論や語彙へのフックを与えてくれます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Enums provide a more controlled vocabulary than strings.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010813Z" creationid="miura" creationdate="20261213T010813Z">
+        <seg>列挙型は文字列よりも語彙をより制御された形で管理します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2762,6 +2807,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131424Z" creationid="miura" creationdate="20261212T131424Z">
         <seg>それぞれについて、できるだけ多くの情報を回復するために用いた戦略を説明します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>For example, if you have a slot `description` you may want to specify the range as your own type `NarrativeText` that maps to string behind the scenes.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010724Z" creationid="miura" creationdate="20261213T010724Z">
+        <seg>例えば、スロットに`description` がある場合、その範囲を独自のタイプ`NarrativeText` として指定し、裏側の文字列にマッピングする、という形で考えるとよいでしょう。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3764,6 +3817,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131726Z" creationid="miura" creationdate="20261212T131726Z">
         <seg>しかし、筋炎研究に用いられる機器や評価に特化したNIHのCDEはまだ開発されていません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>However, defining your own types can be good practice, as it can make your intent clearer.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010647Z" creationid="miura" creationdate="20261213T010647Z">
+        <seg>しかし、自分でタイプを定義することは良い練習になり、意図をより明確にすることができます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5387,6 +5449,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055640Z" creationid="miura" creationdate="20261211T055640Z">
         <seg>その他の例</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>More on enums:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010916Z" creationid="miura" creationdate="20261213T010916Z">
+        <seg>列挙についてさらに詳しく:</seg>
       </tuv>
     </tu>
     <tu>
@@ -7221,6 +7291,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Some applications may choose to interpret this in particular ways.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010756Z" creationid="miura" creationdate="20261213T010756Z">
+        <seg>一部のアプリケーションはこれを特定の方法で解釈することを選ぶことがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Some language features may be unsupported in some toolchains.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132237Z" creationid="miura" creationdate="20261212T132237Z">
@@ -7295,6 +7374,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130422Z" creationid="miura" creationdate="20261212T130422Z">
         <seg>Stephan Heunis</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Strictly speaking it is not necessary to define your own types, you can just use the builtin types (string, integer, etc).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010644Z" creationid="miura" creationdate="20261213T010644Z">
+        <seg>厳密に言えば、自分で型を定義する必要はありません。組み込み型(文字列、整数など)を使うだけで十分です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8171,6 +8259,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>They are also known as "literals" in RDF.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010641Z" creationid="miura" creationdate="20261213T010641Z">
+        <seg>これらはRDFでは「リテラル」とも呼ばれます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>They are authored in YAML and allow both rich expressivity while keeping things simple in a way that allows non-technical domain modelers to contribute.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054548Z" creationid="miura" creationdate="20261211T054548Z">
@@ -8703,6 +8800,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030909Z" creationid="miura" creationdate="20261212T030909Z">
         <seg>クラスドキュメントページでレンダリングするUML図の種類。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Types are scalar values such as integers or strings.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010637Z" creationid="miura" creationdate="20261213T010637Z">
+        <seg>型は整数や文字列などのスカラー値です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9599,6 +9705,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Why would I need to define my own types?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010634Z" creationid="miura" creationdate="20261213T010634Z">
+        <seg>なぜ自分でタイプを定義する必要があるのでしょうか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Why would I want to use enums over strings?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010807Z" creationid="miura" creationdate="20261213T010807Z">
+        <seg>なぜ文字列ではなく列挙型を使いたいのでしょうか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Without it, GitHub records the code-owner requirement but does not block merges.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004534Z" creationid="miura" creationdate="20261212T004534Z">
@@ -9809,6 +9933,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060417Z" creationid="miura" creationdate="20261211T060417Z">
         <seg>linkml 変換ツールを使って、データを RDF を含む他の形式に変換できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>You can validate categorical fields using enums, whereas with basic strings you don't have a built in way of validating if a string is valid.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010901Z" creationid="miura" creationdate="20261213T010901Z">
+        <seg>列挙型でカテゴリフィールドを検証できますが、基本的な文字列では文字列が有効かどうかを検証する仕組みがありません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10468,6 +10601,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010739Z" creationid="miura" creationdate="20261212T010739Z">
         <seg>[RDFデータの扱い](../data/rdf)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[derived models](../schemas/derived-models)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010620Z" creationid="miura" creationdate="20261213T010620Z">
+        <seg>[derived models](../schemas/derived-models)</seg>
       </tuv>
     </tu>
     <tu>
