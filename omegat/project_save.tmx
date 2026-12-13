@@ -2315,6 +2315,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Deprecated and without effect: values of uri, uriorcurie and the types derived from them are always IRIs.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T020600Z" creationid="miura" creationdate="20261213T020600Z">
+        <seg>非推奨かつ効果なし:uri、uriorcurie およびそれらから派生した型は常に IRI です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Deprecated compatibility option; structured patterns are resolved automatically.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T123851Z" creationid="miura" creationdate="20261212T123851Z">
@@ -2655,6 +2664,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T004843Z" creationid="miura" creationdate="20261212T004843Z">
         <seg>例外（祝日、異常に複雑なPR、リリースサイクルなど）はごく普通であり、想定の範囲内です。しかし、数週間にわたって連絡が途絶えたままの状態が続く場合は、管理体制の見直しが必要であるという兆候です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Exclude elements from URL-based external vocabulary imports while keeping local file imports.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T020542Z" creationid="miura" creationdate="20261213T020542Z">
+        <seg>ローカルファイルインポートは保持しつつ、URLベースの外部語彙インポートから要素を除外します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9664,6 +9682,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T122136Z" creationid="miura" creationdate="20261212T122136Z">
         <seg>指定されたテンプレートバリアントを使用する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Useful when extending ontologies (e.g. W3C VC v2) whose terms are @protected in their own JSON-LD context.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T020548Z" creationid="miura" creationdate="20261213T020548Z">
+        <seg>独自の JSON-LD コンテキストで@protectedされるオントロジー(例:W3C VC v2)を拡張する際に有用です。</seg>
       </tuv>
     </tu>
     <tu>
