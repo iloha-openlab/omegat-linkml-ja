@@ -934,6 +934,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>A class cannot have both such a slot and a slot named like its attribute, such as `from` and `from_`, and the generator reports an error for it.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012912Z" creationid="miura" creationdate="20261213T012853Z">
+        <seg>クラスは、そのようなスロットと属性名を付けたスロット(例えば `from`や `from_`)の両方を持つことができず、ジェネレータはエラーを報告します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>A few generators are self-contained enough that core-team review adds little.</seg>
@@ -1290,6 +1298,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131002Z" creationid="miura" creationdate="20261212T131002Z">
         <seg>コミュニティの方なら誰でもサポートを受けるためにオフィスアワーに参加できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Applications can make use of this metadata - e.g for compact property graph representations, ER-style visualizations of the schema, auto-inferring convenient shortcut slots.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T013149Z" creationid="miura" creationdate="20261213T013149Z">
+        <seg>アプリケーションはこのメタデータを活用できます。例えば、コンパクトなプロパティグラフ表現、スキーマのERスタイルの可視化、便利なショートカットスロットの自動推論などです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2232,6 +2249,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012313Z" creationid="miura" creationdate="20261212T012313Z">
         <seg>データベースからデータは「load」サブコマンドを使用して取得できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Data still uses the slot name: the field keeps it as its alias, and the column keeps it as its name.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012827Z" creationid="miura" creationdate="20261213T012827Z">
+        <seg>データは依然としてスロット名を使用します。フィールドはそれをエイリアスとして、列はスロット名を保持します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6440,6 +6466,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Other generators may not handle reserved names yet, so avoid them when you use those generators.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012923Z" creationid="miura" creationdate="20261213T012923Z">
+        <seg>他のジェネレーターはまだ予約名を扱っていない場合もあるので、それらのジェネレーターを使うときは避けてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Other strategies include</seg>
@@ -7163,6 +7198,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060309Z" creationid="miura" creationdate="20261211T060309Z">
         <seg>リレーショナルデータベース</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Relationships between classes can be defined in a few ways:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012930Z" creationid="miura" creationdate="20261213T012930Z">
+        <seg>クラス間の関係は、いくつかの方法で定義できます:</seg>
       </tuv>
     </tu>
     <tu>
@@ -8169,6 +8213,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>The Python generator also adds the trailing underscore, but its classes do not yet map between the two names when they load or dump data.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012921Z" creationid="miura" creationdate="20261213T012921Z">
+        <seg>Python ジェネレーターは後付けの下線も追加しますが、そのクラスはデータを読み込んだりダンプしたりする際に、まだ 2 つの名前の間に対応していません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>The Zoom link for the Symposium will be shared after you register.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131153Z" creationid="miura" creationdate="20261212T131153Z">
@@ -8609,6 +8662,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125112Z" creationid="miura" creationdate="20261212T125112Z">
         <seg>異議申し立てはPRに記録され、削除されるわけではありません。CODEOWNERは変更が誤りだと判断した場合、PRの復帰やガバナンスの問題を提出することがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The pages for these generators show the generated code.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012915Z" creationid="miura" creationdate="20261213T012915Z">
+        <seg>これらのジェネレーターのページには生成されたコードが表示されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10239,6 +10301,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>When two data classes are linked by a slot in one class definition, how is the reciprocal association expressed in LinkML?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012926Z" creationid="miura" creationdate="20261213T012926Z">
+        <seg>2つのデータクラスが1つのクラス定義内のスロットでリンクされている場合、LinkMLではその相互的な関連付けはどのように表現されるのでしょうか?</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Where</seg>
       </tuv>
@@ -10562,6 +10633,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131131Z" creationid="miura" creationdate="20261212T131131Z">
         <seg>各プロジェクトリンクは要旨ページでご覧いただけます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>You can further annotate your schema with information that two of your classes represent *entities* and one represents a *relationship*:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T013022Z" creationid="miura" creationdate="20261213T013022Z">
+        <seg>さらに、クラスのうち2つが*エンティティ*を表し、1つが*リレーションシップ*を表すという情報でスキーマに注釈を加えることができます:</seg>
       </tuv>
     </tu>
     <tu>
@@ -13047,6 +13127,42 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055417Z" creationid="miura" creationdate="20261211T055417Z">
         <seg>スキーマの検証とリンティング</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv xml:lang="en">
+        <seg>via objects that capture the two objects and the relationship between those concepts</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012942Z" creationid="miura" creationdate="20261213T012942Z">
+        <seg>二つの対象とその概念間の関係を捉えるオブジェクトを通じて。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>via objects that capture the two objects and the relationship between those concepts.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012935Z" creationid="miura" creationdate="20261213T012935Z">
+        <seg>二つの対象とその概念間の関係を捉えるオブジェクトを通じて。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv xml:lang="en">
+        <seg>via slots that dictate the link via domain and range constraints</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012939Z" creationid="miura" creationdate="20261213T012939Z">
+        <seg>ドメインや範囲制約によってリンクを決めるスロットを介して。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>via slots that dictate the link via domain and range constraints.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012932Z" creationid="miura" creationdate="20261213T012932Z">
+        <seg>ドメインや範囲制約によってリンクを決めるスロットを介して。</seg>
       </tuv>
     </tu>
     <tu>
