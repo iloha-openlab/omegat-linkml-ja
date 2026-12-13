@@ -9146,6 +9146,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This is useful when extending an ontology whose terms already have context definitions in their own JSON-LD context file.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T020509Z" creationid="miura" creationdate="20261213T020509Z">
+        <seg>これは、用語がすでに独自の JSON-LD コンテキストファイル内にコンテキスト定義を持つオントロジーを拡張する際に有用です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>This page only covers how LinkML uses it.</seg>
