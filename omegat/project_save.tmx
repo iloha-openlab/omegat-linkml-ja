@@ -3031,6 +3031,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>For multivalued attributes declare a fix container type ('@set' for lists, '@index' for dictionaries).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T013300Z" creationid="miura" creationdate="20261213T013300Z">
+        <seg>多値属性の場合は固定コンテナ型を宣言します(リストの場合は '@set'、辞書の場合は '@index')。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>For now it helps to have some basic familiarity with core data modeling concepts, and the basics of object-oriented design.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132433Z" creationid="miura" creationdate="20261212T132433Z">
@@ -9529,6 +9538,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125010Z" creationid="miura" creationdate="20261212T125010Z">
         <seg>それまでは、この方針は名誉に基づくものであり、コア開発者はそれを控えめかつ透明性を持って適用すべきです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Use --exclude-imports to exclude imported elements from the generated JSON-LD context.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T013303Z" creationid="miura" creationdate="20261213T013303Z">
+        <seg>--exclude-imports を使用して、生成された JSON-LD コンテキストからインポート要素を除外します。</seg>
       </tuv>
     </tu>
     <tu>
