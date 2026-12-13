@@ -2411,12 +2411,11 @@
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Enums also give you hooks into ontologies and vocabularies.</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010908Z" creationid="miura" creationdate="20261213T010908Z">
-        <seg>列挙型はまた、存在論や語彙へのフックを与えてくれます。</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011007Z" creationid="miura" creationdate="20261213T010908Z">
+        <seg>列挙型はまた、オントロジーや語彙へのフックを与えてくれます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2807,6 +2806,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131424Z" creationid="miura" creationdate="20261212T131424Z">
         <seg>それぞれについて、できるだけ多くの情報を回復するために用いた戦略を説明します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>For example, if we wanted to model a DNA sequence variant type as being a fixed set of terms from SO:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011158Z" creationid="miura" creationdate="20261213T011158Z">
+        <seg>例えば、DNA配列の変異型をSOからの固定された項の集合としてモデル化したいとすると、</seg>
       </tuv>
     </tu>
     <tu>
@@ -3741,6 +3749,33 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>How do I constrain a slot to a fixed set of ontology terms?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011147Z" creationid="miura" creationdate="20261213T011147Z">
+        <seg>スロットを固定されたオントロジー用語のセットに制限するにはどうすればいいですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>How do I constrain the value of a slot based on an entry in a different slot?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010923Z" creationid="miura" creationdate="20261213T010923Z">
+        <seg>別のスロットのエントリーに基づいてスロットの価値を制限するにはどうすればいいですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>How do I constrain the value of a slot using an ontology or vocabulary?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011059Z" creationid="miura" creationdate="20261213T011059Z">
+        <seg>オントロジーや語彙を使ってスロットの価値を制約するにはどうすればいいですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>How do I do X?</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T151439Z" creationid="miura" creationdate="20261212T151439Z">
@@ -3754,6 +3789,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T151512Z" creationid="miura" creationdate="20261212T151512Z">
         <seg>データモデルの定義を始めるにはどうすればいいですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>How do I model an enum so that it gets rendered as an IRI in RDF format?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011305Z" creationid="miura" creationdate="20261213T011305Z">
+        <seg>列挙を RDF 形式で IRI としてレンダリングするにはどうすればいいですか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -4198,6 +4241,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>If, for example, you are developing a schema for a toy store that sells wooden horses and frogs.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011029Z" creationid="miura" creationdate="20261213T011029Z">
+        <seg>例えば、木製の馬やカエルを売るおもちゃ店のスキーマを作成している場合。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Implementation note</seg>
       </tuv>
@@ -4591,6 +4643,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T125254Z" creationid="miura" creationdate="20261212T125254Z">
         <seg>これは、[共同研究者](contributor-hierarchy.md)と[コア開発者](contributor-hierarchy.md)の間の主要な経路です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>It provides *interoperation hooks* - others with different data models may have their own enumerations, by making the meaning of each permissible value explicit, data can be merged automatically.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011212Z" creationid="miura" creationdate="20261213T011212Z">
+        <seg>*相互運用フック*を提供し、異なるデータモデルを持つ他のモデルでも独自の列挙が可能で、許容値の意味を明示することで、データは自動的にマージできます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5286,6 +5347,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Mapping to ontology/vocabulary terms is optional, but if you can do it, we strongly recommend it.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011203Z" creationid="miura" creationdate="20261213T011203Z">
+        <seg>オントロジーや語彙へのマッピングは任意ですが、可能であれば強くおすすめします。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>Marco Mesiti &amp; Emanuele Cavalleri</seg>
       </tuv>
@@ -5455,8 +5525,8 @@
       <tuv xml:lang="en">
         <seg>More on enums:</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261213T010916Z" creationid="miura" creationdate="20261213T010916Z">
-        <seg>列挙についてさらに詳しく:</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011018Z" creationid="miura" creationdate="20261213T010916Z">
+        <seg>列挙型についてさらに詳しく:</seg>
       </tuv>
     </tu>
     <tu>
@@ -5675,6 +5745,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010643Z" creationid="miura" creationdate="20261212T010643Z">
         <seg>接頭辞は非表示になっていますが、実際には [schema:telephone](http://schema.org/telephone) のような URI が再利用される点にご注意ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Note that we are mapping each permissible value to an ontology term.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011201Z" creationid="miura" creationdate="20261213T011201Z">
+        <seg>各許容値をオントロジー用語にマッピングしていることに注意してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7056,6 +7135,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>See the two questions below for answers to each</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011137Z" creationid="miura" creationdate="20261213T011137Z">
+        <seg>それぞれの回答については、以下の2つの質問を参照してください</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>See these wikipedia pages for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T151623Z" creationid="miura" creationdate="20261212T151623Z">
@@ -7936,6 +8024,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>The fundamental question is whether you want to either:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011107Z" creationid="miura" creationdate="20261213T011107Z">
+        <seg>根本的な問いは、あなたが以下のいずれかをしたいかどうかです:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>The given directory will be searched for matching templates, and use the default templates as a fallback if an override is not found.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T121754Z" creationid="miura" creationdate="20261212T121754Z">
@@ -7967,6 +8064,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131845Z" creationid="miura" creationdate="20261212T131845Z">
         <seg>ヘリテージ・カストディアン(オランダ語でbronhouder)モデルは、昨年Netwerk Digitaal Erfgoed(NDE)のために私たちが開発し、コレクションを管理する組織やグループの特性を把握するためのものです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The horses are available in red and green, but the frogs are available in blue and pink.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011033Z" creationid="miura" creationdate="20261213T011033Z">
+        <seg>馬は赤と緑で、カエルは青とピンクで選べます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8183,6 +8289,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034628Z" creationid="miura" creationdate="20261210T034628Z">
         <seg>次に、いくつかのコマンドを試してみてください:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>There are a variety of ways of tackling this in LinkML.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011105Z" creationid="miura" creationdate="20261213T011105Z">
+        <seg>LinkMLではこれに取り組む方法がさまざまです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9857,6 +9972,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>You can do this using an [enum](https://w3id.org/linkml/enum).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011150Z" creationid="miura" creationdate="20261213T011150Z">
+        <seg>[enum](https://w3id.org/linkml/enum) を使ってこれを行うことができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>You can find each project link on the abstracts page.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131131Z" creationid="miura" creationdate="20261212T131131Z">
@@ -9924,6 +10048,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010316Z" creationid="miura" creationdate="20261212T010316Z">
         <seg>その後、pythonライブラリに付属している'jsonschema'コマンドを使うことができます(ここではどのjsonschemaバリデータでも使えます)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>You can use a [rules block](https://linkml.io/linkml/schemas/advanced.html#rules) to constrain the permissible values for a particular slot dependent on the entry in another slot.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011038Z" creationid="miura" creationdate="20261213T011038Z">
+        <seg>[ルールブロック](https://linkml.io/linkml/schemas/advanced.html#rules)を使用して、別のスロットのエントリに応じて特定のスロットの許容値を制限できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10022,6 +10155,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132440Z" creationid="miura" creationdate="20261212T132440Z">
         <seg>あなたのワークフローに適したYAML編集環境とは何か、地元の開発者にアドバイスを求めるとよいかもしれません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>You may want to make the entries in one slot contingent on a different slot.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011022Z" creationid="miura" creationdate="20261213T011022Z">
+        <seg>あるスロットのエントリーを別のスロットに依存させるのも良いでしょう。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11583,6 +11725,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>define a fixed set of terms in the schema in advance</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011117Z" creationid="miura" creationdate="20261213T011117Z">
+        <seg>スキーマ内で固定された用語セットをあらかじめ定義する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>documentation and static sites</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T055359Z" creationid="miura" creationdate="20261211T055359Z">
@@ -12053,6 +12204,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010615Z" creationid="miura" creationdate="20261212T010612Z">
         <seg>slot_uri：スロットについても同様です</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>specify the set of terms via a query (e.g. a particular ontology branch)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T011134Z" creationid="miura" creationdate="20261213T011134Z">
+        <seg>クエリ(例:特定のオントロジーブランチ)で用語の集合を指定する</seg>
       </tuv>
     </tu>
     <tu>
