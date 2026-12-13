@@ -912,6 +912,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;b0&gt;LinkML: an open data modeling framework&lt;/b0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T151346Z" creationid="miura" creationdate="20261213T151346Z">
+        <seg>&lt;b0&gt;LinkML: an open data modeling framework&lt;/b0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;Required&lt;/b0&gt; Path to the LinkML schema YAML file</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T142608Z" creationid="miura" creationdate="20261213T142608Z">
@@ -940,6 +948,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T150955Z" creationid="miura" creationdate="20261213T150955Z">
         <seg>&lt;i1&gt;Database (Oxford)&lt;/i1&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;i1&gt;GigaScience&lt;/i1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T151355Z" creationid="miura" creationdate="20261213T151355Z">
+        <seg>&lt;i1&gt;GigaScience&lt;/i1&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -1384,6 +1400,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130055Z" creationid="miura" creationdate="20261212T130055Z">
         <seg>所属</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>After that the section on &lt;a0&gt;schemas&lt;/a0&gt; guides you through some of the core features of the modeling framework.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T151533Z" creationid="miura" creationdate="20261213T151533Z">
+        <seg>その後、&lt;a0&gt;schemas&lt;/a0&gt;セクションで、モデリングフレームワークの主要な機能のいくつかを案内します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8551,6 +8575,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>The &lt;a0&gt;tutorial&lt;/a0&gt; walks you through some basic data models.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T151513Z" creationid="miura" creationdate="20261213T151513Z">
+        <seg>&lt;a0&gt;チュートリアル&lt;/a0&gt;では、基本的なデータモデルをいくつか説明します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>The Alliance of Genome Resources</seg>
@@ -11072,6 +11104,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Yes, see &lt;a0&gt;gen-pydantic&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T151452Z" creationid="miura" creationdate="20261213T151452Z">
+        <seg>はい、&lt;a0&gt;gen-pydantic&lt;/a0&gt; を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Yes, see [gen-pydantic](../generators/pydantic)</seg>
@@ -11105,6 +11145,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132037Z" creationid="miura" creationdate="20261212T132037Z">
         <seg>LinkMLのリポジトリでPRを作成することは自由です。以下は以下の通りです:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>You can also cite the main GitHub repo Zotero archive doi: &lt;a0&gt;10.5281/zenodo.5703670&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T151436Z" creationid="miura" creationdate="20261213T151436Z">
+        <seg>また、主要なGitHubリポジトリであるZotero archive doi: &lt;a0&gt;10.5281/zenodo.5703670&lt;/a0&gt;も引用できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -13081,6 +13129,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>doi: &lt;a2&gt;10.1093/gigascience/giaf152&lt;/a2&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T151359Z" creationid="miura" creationdate="20261213T151359Z">
+        <seg>doi: &lt;a2&gt;10.1093/gigascience/giaf152&lt;/a2&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>doi: [10.1093/database/bax105](https://doi.org/10.1093/database/bax105).</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T062030Z" creationid="miura" creationdate="20261213T062030Z">
@@ -13827,6 +13883,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151549Z" creationid="miura" creationdate="20261212T151549Z">
         <seg>[is_a](https://w3id.org/linkml/is_a)スロットを使用して宣言される、0または1つの*is_a*親</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>zero or one &lt;i0&gt;is_a&lt;/i0&gt; parents, declared using the &lt;a1&gt;is_a&lt;/a1&gt; slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T151611Z" creationid="miura" creationdate="20261213T151611Z">
+        <seg>&lt;i0&gt;is_a]&lt;/i0&gt;スロットを使用して宣言される、0または1つの&lt;a1&gt;is_a&lt;/a1&gt;親</seg>
       </tuv>
     </tu>
     <tu>
