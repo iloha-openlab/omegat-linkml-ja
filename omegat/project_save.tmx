@@ -3205,6 +3205,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>For data assets like the <bpt i="2" x="2">&lt;a2&gt;</bpt>linkml-model<ept i="2">&lt;/a2&gt;</ept> (the LinkML metamodel), we use the <bpt i="3" x="3">&lt;b3&gt;</bpt>CC0<ept i="3">&lt;/b3&gt;</ept> public domain dedication to maximize reusability.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T143133Z" creationid="miura" creationdate="20261213T143133Z">
+        <seg><bpt i="2" x="2">&lt;a2&gt;</bpt>linkml-model<ept i="2">&lt;/a2&gt;</ept>(LinkMLメタモデル)のようなデータ資産では、再利用性を最大化するために<bpt i="3" x="3">&lt;b3&gt;</bpt>CC0<ept i="3">&lt;/b3&gt;</ept>パブリックドメイン専用を使用しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>For data assets like the [linkml-model](https://github.com/linkml/linkml-model) (the LinkML metamodel), we use the **CC0** public domain dedication to maximize reusability.</seg>
@@ -3325,6 +3333,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005246Z" creationid="miura" creationdate="20261212T005246Z">
         <seg>例として、前のセクションで作成したスキーマを取り上げます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>For most software components (including the main <bpt i="0" x="0">&lt;a0&gt;</bpt>linkml framework<ept i="0">&lt;/a0&gt;</ept>), we use the <bpt i="1" x="1">&lt;b1&gt;</bpt>Apache 2.0<ept i="1">&lt;/b1&gt;</ept> license.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T143052Z" creationid="miura" creationdate="20261213T143052Z">
+        <seg>ほとんどのソフトウェアコンポーネント(メインの<bpt i="0" x="0">&lt;a0&gt;</bpt>linkmlフレームワーク<ept i="0">&lt;/a0&gt;</ept>を含む)では、**Apache 2.0**ライセンスを使用しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4723,6 +4739,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>If you are not familiar with the process of making PRs via the GitHub interface, you may find the <bpt i="0" x="0">&lt;a0&gt;</bpt>guide to registering OBO ontologies<ept i="0">&lt;/a0&gt;</ept> useful (of course, LinkML schemas are not OBO ontologies, but the process is analogous).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142946Z" creationid="miura" creationdate="20261213T142946Z">
+        <seg>GitHubインターフェースを通じてPRを作成するプロセスに馴染みがない方は、<bpt i="0" x="0">&lt;a0&gt;</bpt>OBOオントロジー登録ガイド<ept i="0">&lt;/a0&gt;</ept>が役立つかもしれません(もちろん、LinkMLスキーマはOBOオントロジーではありませんが、プロセスは類似しています)。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>If you are not familiar with the process of making PRs via the GitHub interface, you may find the [guide to registering OBO ontologies](https://github.com/linkml/linkml-registry/blob/main/linkml_registry.yaml) useful (of course, LinkML schemas are not OBO ontologies, but the process is analogous).</seg>
@@ -5852,6 +5876,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T054606Z" creationid="miura" creationdate="20261211T054606Z">
         <seg>LinkMLはシンプルなコアを維持しつつ、データモデラーに多くの有用機能を提供します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>LinkML originally grew out of the needs of the <bpt i="0" x="0">&lt;a0&gt;</bpt>Biolink-Model<ept i="0">&lt;/a0&gt;</ept> project, which needed a flexible schema representation for biological knowledge graphs that was independent of particular database systems (relational, triplestore, graph database) and serialization format (TSV, JSON, RDF, RDFStar).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T143007Z" creationid="miura" creationdate="20261213T143007Z">
+        <seg>LinkMLはもともと、<bpt i="0" x="0">&lt;a0&gt;</bpt>Biolink-Model<ept i="0">&lt;/a0&gt;</ept>プロジェクトのニーズから発展しました。このプロジェクトは、特定のデータベースシステム(リレーショナル、トリプルストア、グラフデータベース)やシリアライゼーション形式(TSV、JSON、RDF、RDFStar)に依存しない柔軟なスキーマ表現を必要としていました。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7171,6 +7203,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Please review our <bpt i="0" x="0">&lt;a0&gt;</bpt>AI Covenant<ept i="0">&lt;/a0&gt;</ept> for community norms around AI-assisted contributions.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142835Z" creationid="miura" creationdate="20261213T142835Z">
+        <seg>AI支援による貢献に関するコミュニティの規範については、<bpt i="0" x="0">&lt;a0&gt;</bpt>AI契約<ept i="0">&lt;/a0&gt;</ept>をご確認ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Please review our [AI Covenant](https://github.com/linkml/linkml/blob/main/AI_COVENANT.md) for community norms around AI-assisted contributions.</seg>
@@ -7490,6 +7530,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Recognizing similar needs elsewhere, <bpt i="0" x="0">&lt;a0&gt;</bpt>Harold Solbrig<ept i="0">&lt;/a0&gt;</ept> took the original Biolink metamodel and generalized it to create the original BiolinkML framework.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T143027Z" creationid="miura" creationdate="20261213T143027Z">
+        <seg>他にも同様のニーズがあることを認識し、<bpt i="0" x="0">&lt;a0&gt;</bpt>Harold Solbrig<ept i="0">&lt;/a0&gt;</ept>は元のBiolinkメタモデルを汎用化し、オリジナルのBiolinkMLフレームワークを作り上げました。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Recognizing similar needs elsewhere, [Harold Solbrig](https://github.com/hsolbrig) took the original Biolink metamodel and generalized it to create the original BiolinkML framework.</seg>
@@ -7793,6 +7841,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T003944Z" creationid="miura" creationdate="20261212T003944Z">
         <seg>適用範囲</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>See <bpt i="0" x="0">&lt;a0&gt;</bpt>Get Involved<ept i="0">&lt;/a0&gt;</ept> for more information on how to get involved with the LinkML community.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142858Z" creationid="miura" creationdate="20261213T142858Z">
+        <seg>LinkML コミュニティに参加する方法については、<it pos="begin" x="0">&lt;a0&gt;</it>Get Involved&gt;/a0&gt; を参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11061,6 +11117,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012446Z" creationid="miura" creationdate="20261212T012446Z">
         <seg>SQL Alchemyクラスは以下を使用して生成できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>You can make a GitHub Pull Request (PR) on the main <bpt i="0" x="0">&lt;a0&gt;</bpt>linkml-registry<ept i="0">&lt;/a0&gt;</ept> metadata file.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142917Z" creationid="miura" creationdate="20261213T142917Z">
+        <seg>メインの<bpt i="0" x="0">&lt;a0&gt;</bpt>linkml-registry<ept i="0">&lt;/a0&gt;</ept>メタデータファイルに対してGitHubプルリクエスト(PR)を作成できます。</seg>
       </tuv>
     </tu>
     <tu>
