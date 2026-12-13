@@ -896,6 +896,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;schemasheets&lt;/a0&gt; is a tool that allows schemas to be edited as google sheets or excel files.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T150751Z" creationid="miura" creationdate="20261213T150751Z">
+        <seg>&lt;a0&gt;schemasheets&lt;/a0&gt;は、スキーマをGoogleスプレッドシートやExcelファイルとして編集できるツールです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;FAIR principles and the IEDB: short-term improvements and a long-term vision of OBO-foundry mediated machine-actionable interoperability&lt;/b0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T150925Z" creationid="miura" creationdate="20261213T150925Z">
+        <seg>&lt;b0&gt;FAIR原則とIEDB:OBO鋳造が媒介する機械的実行可能な相互運用性の短期的改善と長期的ビジョン&lt;/b0&gt;。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;Required&lt;/b0&gt; Path to the LinkML schema YAML file</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T142608Z" creationid="miura" creationdate="20261213T142608Z">
@@ -916,6 +932,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261210T034258Z" creationid="miura" creationdate="20261210T034258Z">
         <seg>&lt;g1&gt;linkml&lt;/g1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;i1&gt;Database (Oxford)&lt;/i1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T150955Z" creationid="miura" creationdate="20261213T150955Z">
+        <seg>&lt;i1&gt;Database (Oxford)&lt;/i1&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -1614,6 +1638,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012414Z" creationid="miura" creationdate="20261213T012414Z">
         <seg>CURIEsはスキーマ定義で拡張性や解像度がチェックされますか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Arguably, the IEDB stores only metadata, and the raw data can be found in the original journal article, typically in the form of figures or tables that follow no specific convention.&lt;/i0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T150909Z" creationid="miura" creationdate="20261213T150909Z">
+        <seg>議論の余地はありますが、IEDBはメタデータのみを保存しており、生データは元のジャーナル論文に掲載されており、通常は特定のconvention._に続く図や表の形で見られます。&lt;/i0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -6929,6 +6961,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Our position is nicely summarized by &lt;a0&gt;this paper&lt;/a0&gt; on the Immune Epitope Database (IEDB):</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T150839Z" creationid="miura" creationdate="20261213T150839Z">
+        <seg>私たちの立場は、免疫エピトープデータベース(IEDB)に関する&lt;a0&gt;論文&lt;/a0&gt;によってよくまとめられています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Our position is nicely summarized by [this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819722) on the Immune Epitope Database (IEDB):</seg>
@@ -7025,6 +7065,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121901Z" creationid="miura" creationdate="20261212T121901Z">
         <seg>Go パッケージ名を上書きします(デフォルト:スキーマ名から派生)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>PMID: 29688354; &lt;a3&gt;PMC5819722&lt;/a3&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T151006Z" creationid="miura" creationdate="20261213T151006Z">
+        <seg>29688354&lt;a3&gt;5819722&lt;/a3&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -7954,6 +8002,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003334Z" creationid="miura" creationdate="20261212T003334Z">
         <seg>サンプルデータを使って反復処理を行い、検証に合格する結果が得られるかどうか試してみてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See the &lt;a0&gt;getting help&lt;/a0&gt; section for info on how to get assistance.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T150822Z" creationid="miura" creationdate="20261213T150822Z">
+        <seg>支援を得る方法については、&lt;a0&gt;get help&lt;/a0&gt;のセクションをご覧ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9322,6 +9378,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060319Z" creationid="miura" creationdate="20261211T060319Z">
         <seg>これらを相互に変換する際にはさまざまな複雑な点がありますが、YAMLとJSONは基本的にLinkMLと互換性があります</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>There is a lot of expertise here in the &lt;a0&gt;OBO Foundry&lt;/a0&gt; community, where many non-technical curators autonomously manage their ontologies in GitHub.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T150806Z" creationid="miura" creationdate="20261213T150806Z">
+        <seg>&lt;a0&gt;OBO Foundry&lt;/a0&gt;コミュニティには多くの専門知識があり、多くの非技術系キュレーターがGitHub上で自律的にオントロジーを管理しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11311,6 +11375,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>You may also be interested in using metadata-aware high-volume frameworks such as &lt;a0&gt;HDMF&lt;/a0&gt; or &lt;a1&gt;NetCDF&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T151111Z" creationid="miura" creationdate="20261213T151111Z">
+        <seg>また、&lt;a0&gt;HDMF&lt;/a0&gt;や&lt;a1&gt;NetCDF&lt;/a1&gt;のようなメタデータ対応の高ボリュームフレームワークの使用にも興味があるかもしれません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>You may also be interested in using metadata-aware high-volume frameworks such as [HDMF](https://hdmf.readthedocs.io/) or [NetCDF](https://www.unidata.ucar.edu/software/netcdf/).</seg>
@@ -12997,6 +13069,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130714Z" creationid="miura" creationdate="20261212T130714Z">
         <seg>ドキュメント作成および検証</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>doi: &lt;a2&gt;10.1093/database/bax105&lt;/a2&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261213T150959Z" creationid="miura" creationdate="20261213T150959Z">
+        <seg>&lt;a2&gt;101093105&lt;/a2&gt;</seg>
       </tuv>
     </tu>
     <tu>
