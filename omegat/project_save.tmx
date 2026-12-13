@@ -880,6 +880,38 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;a0&gt;</bpt>linkml-model<ept i="0">&lt;/a0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142701Z" creationid="miura" creationdate="20261213T142701Z">
+        <seg><bpt i="0" x="0">&lt;a0&gt;</bpt>linkml-model<ept i="0">&lt;/a0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;a0&gt;</bpt>linkml<ept i="0">&lt;/a0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142655Z" creationid="miura" creationdate="20261213T142655Z">
+        <seg><bpt i="0" x="0">&lt;a0&gt;</bpt>linkml<ept i="0">&lt;/a0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;b0&gt;</bpt>Required<ept i="0">&lt;/b0&gt;</ept> Path to the LinkML schema YAML file</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142608Z" creationid="miura" creationdate="20261213T142608Z">
+        <seg><bpt i="0" x="0">&lt;b0&gt;</bpt>必須<ept i="0">&lt;/b0&gt;</ept> LinkMLスキーマのYAMLファイルのパス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;b0&gt;</bpt>Required<ept i="0">&lt;/b0&gt;</ept> Path to the directory where you want the Markdown files to be written to</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142621Z" creationid="miura" creationdate="20261213T142621Z">
+        <seg><bpt i="0" x="0">&lt;b0&gt;</bpt>必須<ept i="0">&lt;/b0&gt;</ept> Markdown ファイルを書き込むディレクトリへのパス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg><bpt i="1" x="1">&lt;g1&gt;</bpt>linkml<ept i="1">&lt;/g1&gt;</ept></seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034258Z" creationid="miura" creationdate="20261210T034258Z">
@@ -892,6 +924,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T142443Z" creationid="miura" creationdate="20261213T142443Z">
         <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-erdiagram<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-excel<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142506Z" creationid="miura" creationdate="20261213T142506Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-excel<ept i="0">&lt;/r0&gt;</ept></seg>
       </tuv>
     </tu>
     <tu>
@@ -936,6 +976,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-linkml<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142500Z" creationid="miura" creationdate="20261213T142500Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-linkml<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-owl<ept i="0">&lt;/r0&gt;</ept></seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T142424Z" creationid="miura" creationdate="20261213T142424Z">
@@ -948,6 +996,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T140512Z" creationid="miura" creationdate="20261213T140512Z">
         <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-prefix-map<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-project<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142509Z" creationid="miura" creationdate="20261213T142509Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-project<ept i="0">&lt;/r0&gt;</ept></seg>
       </tuv>
     </tu>
     <tu>
@@ -1029,6 +1085,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T142448Z" creationid="miura" creationdate="20261213T142448Z">
         <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-yarrrml<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-sssom<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142504Z" creationid="miura" creationdate="20261213T142504Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-sssom<ept i="0">&lt;/r0&gt;</ept></seg>
       </tuv>
     </tu>
     <tu>
@@ -3235,6 +3299,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T030752Z" creationid="miura" creationdate="20261212T030752Z">
         <seg>たとえば、Personのページに例を含めるには、例を含めてください</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>For filing new issues, please use the <bpt i="0" x="0">&lt;a0&gt;</bpt>main linkml repo<ept i="0">&lt;/a0&gt;</ept>.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142728Z" creationid="miura" creationdate="20261213T142728Z">
+        <seg>新規発行の際には、<bpt i="0" x="0">&lt;a0&gt;</bpt>main linkml リポジトリ<ept i="0">&lt;/a0&gt;</ept>をご利用ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7877,6 +7949,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>See the individual <bpt i="0" x="0">&lt;a0&gt;</bpt>generator<ept i="0">&lt;/a0&gt;</ept> pages, or run `linkml generate {format} --help` for additional usage information</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142544Z" creationid="miura" creationdate="20261213T142544Z">
+        <seg>個々の<bpt i="0" x="0">&lt;a0&gt;</bpt>generator<ept i="0">&lt;/a0&gt;</ept>)ページを参照するか、追加の情報については `linkml generate {format} --help`を実行してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>See the individual [generator](../generators/index.rst) pages, or run `linkml generate {format} --help` for additional usage information</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T020224Z" creationid="miura" creationdate="20261212T020224Z">
@@ -11160,6 +11240,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T011022Z" creationid="miura" creationdate="20261213T011022Z">
         <seg>あるスロットのエントリーを別のスロットに依存させるのも良いでしょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>You may wish to browse the list of <bpt i="0" x="0">&lt;a0&gt;</bpt>good first issues<ept i="0">&lt;/a0&gt;</ept>, and you can <bpt i="1" x="1">&lt;a1&gt;</bpt>vote for your favorite issue here<ept i="1">&lt;/a1&gt;</ept>.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142808Z" creationid="miura" creationdate="20261213T142808Z">
+        <seg><bpt i="0" x="0">&lt;a0&gt;</bpt>最初の貢献候補のリスト<ept i="0">&lt;/a0&gt;</ept>を閲覧し、<bpt i="1" x="1">&lt;a1&gt;</bpt>お気に入りの課題に投票<ept i="1">&lt;/a1&gt;</ept>)もできます。</seg>
       </tuv>
     </tu>
     <tu>
