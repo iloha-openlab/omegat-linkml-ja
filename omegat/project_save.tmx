@@ -848,6 +848,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>2018 Jan 1;2018:bax105.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062028Z" creationid="miura" creationdate="20261213T062028Z">
+        <seg>2018 Jan 1;2018:bax105.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>2025</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130644Z" creationid="miura" creationdate="20261212T130644Z">
@@ -2129,6 +2137,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012336Z" creationid="miura" creationdate="20261212T012336Z">
         <seg>現在、'sqldb' コマンドは複雑なクエリを許可していません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Currently the assumption of existing LinkML tools is that all element names are unique, both within an individual schema *and across imports*.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062052Z" creationid="miura" creationdate="20261213T062052Z">
+        <seg>現行のLinkMLツールでは、すべての要素名が個別のスキーマ内およびインポート間で一意であることが前提とされています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3878,6 +3895,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Historically this has not been a major issue, as imports are typically used sparingly, and the assumption is that the imported schema is orthogonal to the importing one.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062226Z" creationid="miura" creationdate="20261213T062126Z">
+        <seg>歴史的には、インポートは通常は例外的に使用されてきており、インポートされたスキーマはインポートするスキーマと直交するものであると想定されているため、これは大きな問題ではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>How [sniff.world](https://sniff.world/) uses LinkML: from consuming Biolink to publishing its own schemas</seg>
@@ -3893,6 +3918,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132020Z" creationid="miura" creationdate="20261212T132020Z">
         <seg>どのように貢献できますか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>How do I avoid name clashes when importing a schema?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062048Z" creationid="miura" creationdate="20261213T062048Z">
+        <seg>スキーマをインポートする際に名前の衝突を避けるにはどうすればいいですか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -4187,6 +4221,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132332Z" creationid="miura" creationdate="20261212T132332Z">
         <seg>しかし、すべての利用状況を追跡するリソースはなく、登録制度は現在の利用状況のほんの一部に過ぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>However, we recognize the unique element restriction can be limiting, and we are currently exploring mechanisms that provide more flexibility in reuse, including:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062248Z" creationid="miura" creationdate="20261213T062248Z">
+        <seg>しかし、元素の制限が制約を招くことも認識しており、現在、再利用の柔軟性を高めるメカニズムを模索しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4581,6 +4624,14 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010321Z" creationid="miura" creationdate="20261212T010321Z">
         <seg>一般的に、これによって同様の結果が得られるはずですが、いくつかの注意点があります：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>In many cases the apparent issue is resolved simply by not using an import and instead reusing `class_uri`s.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062244Z" creationid="miura" creationdate="20261213T062130Z">
+        <seg>多くの場合、この問題はインポートを使わず、代わりに `class_uri` を再利用することで解決します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6664,6 +6715,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>PMID: 29688354; [PMC5819722](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819722)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062031Z" creationid="miura" creationdate="20261213T062031Z">
+        <seg>PMID: 29688354; [PMC5819722](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819722)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>Package name where relevant for generated class files</seg>
@@ -7648,6 +7707,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010935Z" creationid="miura" creationdate="20261212T010935Z">
         <seg>{ref}`FAQ：属性とスロットの違い &lt;faq/modeling:when should i use attributes vs slots?&gt;` をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>See:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062042Z" creationid="miura" creationdate="20261213T062042Z">
+        <seg>関連項目:</seg>
       </tuv>
     </tu>
     <tu>
@@ -9170,6 +9237,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T020509Z" creationid="miura" creationdate="20261213T020509Z">
         <seg>これは、用語がすでに独自の JSON-LD コンテキストファイル内にコンテキスト定義を持つオントロジーを拡張する際に有用です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>This means if you want to import a schema `personinfo`, and `personinfo` includes a class `Person`, or another imported schema or your own schema has a class `Person`, there will be an element clash, and you will need to either remove the import, change the imported schema, or change your own schema.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062122Z" creationid="miura" creationdate="20261213T062122Z">
+        <seg>これは、スキーマ `personinfo` をインポートしたい場合、`personinfo` にクラス `Person` が含まれている場合、別のインポートされたスキーマ、または自社のスキーマにクラス `Person` がある場合、要素の衝突が発生し、インポートを削除するか、インポートしたスキーマを変更するか、自分のスキーマを変更する必要があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11940,6 +12015,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>_Database (Oxford)_.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062027Z" creationid="miura" creationdate="20261213T062027Z">
+        <seg>_Database (Oxford)_.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>_GigaScience_.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T151419Z" creationid="miura" creationdate="20261212T151419Z">
@@ -12519,6 +12602,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T130714Z" creationid="miura" creationdate="20261212T130714Z">
         <seg>ドキュメント作成および検証</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>doi: [10.1093/database/bax105](https://doi.org/10.1093/database/bax105).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T062030Z" creationid="miura" creationdate="20261213T062030Z">
+        <seg>doi: [10.1093/database/bax105](https://doi.org/10.1093/database/bax105).</seg>
       </tuv>
     </tu>
     <tu>
