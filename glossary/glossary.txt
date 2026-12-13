@@ -24,3 +24,5 @@ ontologies	オントロジー
 vocabulary	語彙
 query	クエリ
 enum	列挙
+RDF Resource	RDFリソース
+serialisation	シリアライズ
