@@ -970,6 +970,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>A slot named after a Python keyword, such as `in` or `from`, gets a trailing underscore in the generated code, so `from` becomes the attribute `from_`.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012823Z" creationid="miura" creationdate="20261213T012823Z">
+        <seg>Pythonのキーワード(例えば`in`や`from`)に由来するスロットは、生成されたコードの末尾にアンダースコアが付くため、 `from`が属性 `from_`となります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>A structural check on these expectations is built into the workflow: **all PRs require review from at least one other person who is not the author**, including PRs authored by CODEOWNERS or core developers.</seg>
@@ -1290,6 +1298,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T131046Z" creationid="miura" creationdate="20261212T131046Z">
         <seg>4月2日</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Are CURIEs used in data that validates against a given LinkML schema checked for expandability and resolution?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012457Z" creationid="miura" creationdate="20261213T012457Z">
+        <seg>特定のLinkMLスキーマに対して検証されるデータにCURIEsは拡張性や解像度がチェックされますか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -1658,6 +1675,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Can I combine dynamic enums using boolean expressions</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012509Z" creationid="miura" creationdate="20261213T012509Z">
+        <seg>ブール式を使って動的列挙型を組み合わせることはできますか</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Can I generate classes for my favorite language from a LinkML schema?</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T151454Z" creationid="miura" creationdate="20261212T151454Z">
@@ -1667,10 +1693,28 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Can I reuse regular expression patterns?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012526Z" creationid="miura" creationdate="20261213T012526Z">
+        <seg>正規表現パターンを再利用できますか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Can I use LinkML to develop ontologies?</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T011957Z" creationid="miura" creationdate="20261213T011957Z">
         <seg>LinkMLを使ってオントロジーを開発できますか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Can I use regular expressions to constrain values?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012516Z" creationid="miura" creationdate="20261213T012516Z">
+        <seg>正則表現を使って値を制約できますか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -2767,6 +2811,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>First you declare the patterns to be reused in the top level of your schema:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012531Z" creationid="miura" creationdate="20261213T012531Z">
+        <seg>まず、スキーマの最上層で再利用するパターンを宣言します:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>First, please check if your question is answered on the FAQ.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T151446Z" creationid="miura" creationdate="20261212T151446Z">
@@ -2850,6 +2903,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T011158Z" creationid="miura" creationdate="20261213T011158Z">
         <seg>例えば、DNA配列の変異型をSOからの固定された項の集合としてモデル化したいとすると、</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>For example, if you define a class:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012648Z" creationid="miura" creationdate="20261213T012648Z">
+        <seg>例えば、クラスを定義すると:</seg>
       </tuv>
     </tu>
     <tu>
@@ -3837,6 +3899,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>How do I do the equivalent of JSON-Schema composition?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012533Z" creationid="miura" creationdate="20261213T012533Z">
+        <seg>JSON-Schema コンポジションに相当するものはどうやって行えばいいですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>How do I get started defining a data model?</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T151512Z" creationid="miura" creationdate="20261212T151512Z">
@@ -3987,6 +4058,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>However, the automatic translation can be confusing, so some schemas opt to follow standard naming conventions in the schema:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012721Z" creationid="miura" creationdate="20261213T012721Z">
+        <seg>しかし、自動翻訳は混乱を招くため、一部のスキーマはスキーマ内で標準的な命名規則に従うことを選ぶ。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>However, the distinction here is frequently blurred, and there are many examples of schemas that have been modeled using OWL - e.g. BioPAX, FOAF.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T012022Z" creationid="miura" creationdate="20261213T012022Z">
@@ -4041,10 +4121,28 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>However, validating a CURIE that matches the regular expression, but is invalid in some other way (e.g. is an obsolete ontology term) is not currently supported.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012503Z" creationid="miura" creationdate="20261213T012503Z">
+        <seg>しかし、正規表現に一致するが、他の方法で無効なCURIE(例:廃止されたオントロジー用語)を検証することは、現在サポートされていません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>However, we do not have the resources to track all uses, and the registry only scratches the surface of current usage.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132332Z" creationid="miura" creationdate="20261212T132332Z">
         <seg>しかし、すべての利用状況を追跡するリソースはなく、登録制度は現在の利用状況のほんの一部に過ぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>However, when translating to other formalisms such as JSON-Schema, RDF, Python then those naming conventions are applied.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012646Z" creationid="miura" creationdate="20261213T012608Z">
+        <seg>しかし、JSON-Schema、RDF、Pythonなど他の形式に翻訳する場合は、それらの命名規則が適用されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4468,6 +4566,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>In some cases, the use of schema composition can be avoided by using simple inheritance patterns.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012551Z" creationid="miura" creationdate="20261213T012545Z">
+        <seg>場合によっては、単純な継承パターンを使うことでスキーマ構成の使用を回避できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>In some generators such as the markdown generator, you will see "induced" slots such as `Organization_name`.</seg>
       </tuv>
@@ -4711,6 +4818,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T151309Z" creationid="miura" creationdate="20261212T151309Z">
         <seg>LinkMLは大量データセットに適していますか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Is it possible for us to import only a subset of an existing LinkML model?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012505Z" creationid="miura" creationdate="20261213T012505Z">
+        <seg>既存のLinkMLモデルの一部だけをインポートすることは可能でしょうか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -5149,6 +5265,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>LinkML allows you to use any convention you like when authoring schemas.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012637Z" creationid="miura" creationdate="20261213T012603Z">
+        <seg>LinkMLでは、スキーマを作成する際に好きな命名規則を使えます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
         <seg>LinkML allows you to work with SQL/Relational databases in a number of different ways.</seg>
@@ -5369,6 +5493,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T011001Z" creationid="miura" creationdate="20261212T011001Z">
         <seg>LinkMLには*継承／多態性*のための仕組みが用意されており、`NamedThing`という「スーパークラス」を定義し、そこに共通のスロットを配置して、そこから*継承*することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>LinkML provides the following analogous concepts:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012537Z" creationid="miura" creationdate="20261213T012537Z">
+        <seg>LinkMLは以下の類似概念を提供します:</seg>
       </tuv>
     </tu>
     <tu>
@@ -5704,6 +5837,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>MyClass</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012655Z" creationid="miura" creationdate="20261213T012655Z">
+        <seg>MyClass</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>NOTE: currently you need to declare your own type object and map this to `rdf:type` for typing information to be shown</seg>
@@ -5871,6 +6012,23 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Not yet, but we are working on a tool to this, please check out [linkml-transformer](https://github.com/linkml/linkml-transformer) for more details.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012507Z" creationid="miura" creationdate="20261213T012507Z">
+        <seg>まだですが、そのためのツールを開発中なので、詳細は[linkml-transformer](https://github.com/linkml/linkml-transformer)をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Note in the RDF/OWL representation, separate `rdfs:label` triples will be generated retaining the original human-friendly name.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012716Z" creationid="miura" creationdate="20261213T012716Z">
+        <seg>RDF/OWL表現では、元の人間に優しい名前を保持した別個の`rdfs:label`トリプルが生成されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Note that ORMs can be divisive among developers, with some believe ORMs to be add unnecessary complexity, and others finding them indispensable.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T012422Z" creationid="miura" creationdate="20261212T012422Z">
@@ -5896,6 +6054,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Note that not every generator protects you from names that are reserved in its target language.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012727Z" creationid="miura" creationdate="20261213T012727Z">
+        <seg>すべてのジェネレーターがターゲット言語で予約されている名前からあなたを守るわけではないことに注意してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Note that our container object now contains two kinds of lists: people and organization</seg>
@@ -5911,6 +6078,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010643Z" creationid="miura" creationdate="20261212T010643Z">
         <seg>接頭辞は非表示になっていますが、実際には [schema:telephone](http://schema.org/telephone) のような URI が再利用される点にご注意ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Note that these constructs may not be supported by all generators.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012554Z" creationid="miura" creationdate="20261213T012554Z">
+        <seg>これらの構成がすべての生成子でサポートされているとは限らないことに注意してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6114,6 +6290,15 @@
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261211T060244Z" creationid="miura" creationdate="20261211T060244Z">
         <seg>LinkMLの利点の一つは、同じデータモデルを、同じデータの複数の表現に利用できることです。例えば：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>One open source python package to do this is: [LinkChecker](https://pypi.org/project/LinkChecker/).</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012452Z" creationid="miura" creationdate="20261213T012452Z">
+        <seg>これを行うオープンソースの Python パッケージの一つが [LinkChecker](https://pypi.org/project/LinkChecker/) です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6779,6 +6964,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv xml:lang="en">
+        <seg>Python, JSON-Schema</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012653Z" creationid="miura" creationdate="20261213T012653Z">
+        <seg>Python, JSON-Schema</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv xml:lang="en">
         <seg>Query APIs</seg>
@@ -6847,6 +7040,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T005220Z" creationid="miura" creationdate="20261212T005220Z">
         <seg>RDFのライブラリとツール</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>RDF/OWL URIs</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012659Z" creationid="miura" creationdate="20261213T012659Z">
+        <seg>RDF/OWL URIs</seg>
       </tuv>
     </tu>
     <tu>
@@ -7230,10 +7431,28 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>See [advanced features](https://linkml.io/linkml/schemas/advanced) for current documentation.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012558Z" creationid="miura" creationdate="20261213T012558Z">
+        <seg>最新のドキュメントについては[高度な機能](https://linkml.io/linkml/schemas/advanced)を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>See [dynamic enums](https://linkml.io/linkml/schemas/enums.html#dynamic-enums) for more details.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T011954Z" creationid="miura" creationdate="20261213T011954Z">
         <seg>詳細については、[動的列挙型](https://linkml.io/linkml/schemas/enums.html#dynamic-enums)を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>See [enum](../schemas/enums) documentation</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012513Z" creationid="miura" creationdate="20261213T012513Z">
+        <seg>[enum](../schemas/enums) ドキュメントを参照してください</seg>
       </tuv>
     </tu>
     <tu>
@@ -7317,6 +7536,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>See the [regular expression](https://w3id.org/linkml/regular_expression) metaslot.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012501Z" creationid="miura" creationdate="20261213T012501Z">
+        <seg>[正規表現](https://w3id.org/linkml/regular_expression)メタスロットを参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>See the individual [generator](../generators/index.rst) pages, or run `linkml generate {format} --help` for additional usage information</seg>
       </tuv>
@@ -7349,6 +7577,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010935Z" creationid="miura" creationdate="20261212T010935Z">
         <seg>{ref}`FAQ：属性とスロットの違い &lt;faq/modeling:when should i use attributes vs slots?&gt;` をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>See: [Schema Composition](https://json-schema.org/understanding-json-schema/reference/combining.html) in JSON-Schema docs</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012535Z" creationid="miura" creationdate="20261213T012535Z">
+        <seg>JSON-Schemaドキュメント内の[スキーマ構成](https://json-schema.org/understanding-json-schema/reference/combining.html)を参照</seg>
       </tuv>
     </tu>
     <tu>
@@ -7632,6 +7869,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Specifying a regular expression to constrain the CURIEs in your data to a particular pattern is also possible.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012500Z" creationid="miura" creationdate="20261213T012500Z">
+        <seg>データ内のCURIEを特定のパターンに制約するための正規表現を指定することも可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Split model into separate Excel workbooks/files, one for each class</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T031114Z" creationid="miura" creationdate="20261212T031114Z">
@@ -7909,6 +8155,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132406Z" creationid="miura" creationdate="20261212T132406Z">
         <seg>ナショナルマイクロバイオームデータ協働</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>The Pydantic, SQLAlchemy and Pandera generators do.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012736Z" creationid="miura" creationdate="20261213T012736Z">
+        <seg>Pydantic、SQLAlchemy、Panderaのジェネレーターはそうです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8485,6 +8740,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Then this will translate as follows:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012650Z" creationid="miura" creationdate="20261213T012650Z">
+        <seg>すると、これは次のように訳されます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Then try some commands:</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261210T034628Z" creationid="miura" creationdate="20261210T034628Z">
@@ -8506,6 +8770,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T011105Z" creationid="miura" creationdate="20261213T011105Z">
         <seg>LinkMLではこれに取り組む方法がさまざまです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>There are many ways to check if a URI is resolvable.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012444Z" creationid="miura" creationdate="20261213T012444Z">
+        <seg>URIが解決可能かどうかを確認する方法は数多くあります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8741,6 +9014,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This has the advantage of keeping human-friendly nomenclature in the appropriate places without specifying redundant computer names and human names</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012719Z" creationid="miura" creationdate="20261213T012719Z">
+        <seg>これにより、重複したコンピュータ名や人間の名前を指定することなく、人間に優しい命名法を適切な場所に保つという利点があります</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>This indicates there are two issues with our data.</seg>
       </tuv>
@@ -8763,6 +9045,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010554Z" creationid="miura" creationdate="20261212T010554Z">
         <seg>これは第一歩ですが、まだ独自の名前空間内のクラスやプロパティを使用している点にご注意ください。ここでは、[schema.org](http://schema.org) などの既存の語彙を再利用することも可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>This is done using the [pattern](https://w3id.org/linkml/) metaslot</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012520Z" creationid="miura" creationdate="20261213T012520Z">
+        <seg>これは[パターン](https://w3id.org/linkml/)メタスロットを使って行われます</seg>
       </tuv>
     </tu>
     <tu>
@@ -10027,6 +10318,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Why are my class names translated to CamelCase?</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012600Z" creationid="miura" creationdate="20261213T012600Z">
+        <seg>なぜ私のクラス名がCamelCaseに翻訳されているのですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Why does this project exist?</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T132205Z" creationid="miura" creationdate="20261212T132205Z">
@@ -10124,10 +10424,37 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv xml:lang="en">
+        <seg>Yes, regular expressions can be used either on slots, or on types.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012518Z" creationid="miura" creationdate="20261213T012518Z">
+        <seg>はい、正規表現はスロットにも型にも使用できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
         <seg>Yes, see [gen-pydantic](../generators/pydantic)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T151501Z" creationid="miura" creationdate="20261212T151501Z">
         <seg>はい、[gen-pydantic](../generators/pydantic) を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Yes, this is possible.</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012510Z" creationid="miura" creationdate="20261213T012510Z">
+        <seg>はい、それは可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>Yes, you can do this via the [structured_pattern](https://w3id.org/linkml/structured_pattern) metaslot</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012529Z" creationid="miura" creationdate="20261213T012529Z">
+        <seg>はい、これは[structured_pattern](https://w3id.org/linkml/structured_pattern)メタスロットを使って行うことができます</seg>
       </tuv>
     </tu>
     <tu>
@@ -10298,6 +10625,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T010316Z" creationid="miura" creationdate="20261212T010316Z">
         <seg>その後、pythonライブラリに付属している'jsonschema'コマンドを使うことができます(ここではどのjsonschemaバリデータでも使えます)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>You can then use this inside a structured pattern:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012532Z" creationid="miura" creationdate="20261213T012532Z">
+        <seg>その後、これを構造化されたパターンの中で使うことができます:</seg>
       </tuv>
     </tu>
     <tu>
@@ -10997,10 +11333,36 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>[all_of](https://w3id.org/linkml/all_of)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012544Z" creationid="miura" creationdate="20261213T012544Z">
+        <seg>[all_of](https://w3id.org/linkml/all_of)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[any_of](https://w3id.org/linkml/any_of)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012538Z" creationid="miura" creationdate="20261213T012538Z">
+        <seg>[any_of](https://w3id.org/linkml/any_of)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>[derived models](../schemas/derived-models)</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T010620Z" creationid="miura" creationdate="20261213T010620Z">
         <seg>[derived models](../schemas/derived-models)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>[exactly_one_of](https://w3id.org/linkml/exactly_one_of)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012540Z" creationid="miura" creationdate="20261213T012540Z">
+        <seg>[exactly_one_of](https://w3id.org/linkml/exactly_one_of)</seg>
       </tuv>
     </tu>
     <tu>
@@ -11288,6 +11650,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T002330Z" creationid="miura" creationdate="20261212T002330Z">
         <seg>[multivalued](https://w3id.org/linkml/multivalued) スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[none_of](https://w3id.org/linkml/none_of)</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012544Z" creationid="miura" creationdate="20261213T012544Z">
+        <seg>[none_of](https://w3id.org/linkml/none_of)</seg>
       </tuv>
     </tu>
     <tu>
@@ -12367,6 +12737,30 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>my_schema:MyClass</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012701Z" creationid="miura" creationdate="20261213T012701Z">
+        <seg>my_schema:MyClass</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>my_schema:my_slot</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012702Z" creationid="miura" creationdate="20261213T012702Z">
+        <seg>my_schema:my_slot</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>my_slot</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012657Z" creationid="miura" creationdate="20261213T012657Z">
+        <seg>my_slot</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>name | title</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T123847Z" creationid="miura" creationdate="20261212T123847Z">
@@ -12679,6 +13073,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261212T031146Z" creationid="miura" creationdate="20261212T031146Z">
         <seg>xlsx</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv xml:lang="en">
+        <seg>you have the option of specifying human-friendly *titles* for each element:</seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T012725Z" creationid="miura" creationdate="20261213T012725Z">
+        <seg>各要素ごとに、人間に優しい*タイトル*を指定することができます:</seg>
       </tuv>
     </tu>
     <tu>
