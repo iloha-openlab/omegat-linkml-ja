@@ -888,6 +888,38 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-erdiagram<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142443Z" creationid="miura" creationdate="20261213T142443Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-erdiagram<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-graphql<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142411Z" creationid="miura" creationdate="20261213T142411Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-graphql<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-java<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142413Z" creationid="miura" creationdate="20261213T142413Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-java<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-json-schema<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142420Z" creationid="miura" creationdate="20261213T142420Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-json-schema<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-jsonld-context<ept i="0">&lt;/r0&gt;</ept></seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T140508Z" creationid="miura" creationdate="20261213T140508Z">
@@ -896,10 +928,131 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-jsonld<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142417Z" creationid="miura" creationdate="20261213T142417Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-jsonld<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-owl<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142424Z" creationid="miura" creationdate="20261213T142424Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-owl<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-prefix-map<ept i="0">&lt;/r0&gt;</ept></seg>
       </tuv>
       <tuv xml:lang="ja" changeid="miura" changedate="20261213T140512Z" creationid="miura" creationdate="20261213T140512Z">
         <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-prefix-map<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-proto<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142426Z" creationid="miura" creationdate="20261213T142426Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-proto<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-pydantic<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142431Z" creationid="miura" creationdate="20261213T142431Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-pydantic<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-python<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142428Z" creationid="miura" creationdate="20261213T142428Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-python<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-rdf<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142433Z" creationid="miura" creationdate="20261213T142433Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-rdf<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-shacl<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142436Z" creationid="miura" creationdate="20261213T142436Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-shacl<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-shex<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142435Z" creationid="miura" creationdate="20261213T142435Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-shex<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-sparql<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142438Z" creationid="miura" creationdate="20261213T142438Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-sparql<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-sqla<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142445Z" creationid="miura" creationdate="20261213T142445Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-sqla<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-sqlddl<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142446Z" creationid="miura" creationdate="20261213T142446Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-sqlddl<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-sqltables<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142448Z" creationid="miura" creationdate="20261213T142448Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-yarrrml<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-terminusdb<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142441Z" creationid="miura" creationdate="20261213T142441Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-terminusdb<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-typescript<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142439Z" creationid="miura" creationdate="20261213T142439Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-typescript<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-yarrrml<ept i="0">&lt;/r0&gt;</ept></seg>
+      </tuv>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142434Z" creationid="miura" creationdate="20261213T142434Z">
+        <seg><bpt i="0" x="0">&lt;r0&gt;</bpt>gen-yarrrml<ept i="0">&lt;/r0&gt;</ept></seg>
       </tuv>
     </tu>
     <tu>
@@ -12321,11 +12474,12 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">TM:[generic]</prop>
       <tuv xml:lang="en">
         <seg>`gen-summary`</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020144Z" creationid="miura" creationdate="20261212T020144Z">
-        <seg>`gen-summary`</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142451Z" creationid="miura" creationdate="20261212T020144Z">
+        <seg>`gen-yaml`</seg>
       </tuv>
     </tu>
     <tu>
@@ -12361,11 +12515,12 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">TM:[generic]</prop>
       <tuv xml:lang="en">
         <seg>`linkml generate`</seg>
       </tuv>
-      <tuv xml:lang="ja" changeid="miura" changedate="20261212T020157Z" creationid="miura" creationdate="20261212T020157Z">
-        <seg>`linkml generate`</seg>
+      <tuv xml:lang="ja" changeid="miura" changedate="20261213T142452Z" creationid="miura" creationdate="20261212T020157Z">
+        <seg>linkml generate</seg>
       </tuv>
     </tu>
     <tu>
