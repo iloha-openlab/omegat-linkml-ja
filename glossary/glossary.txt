@@ -20,3 +20,7 @@ entities	エンティティ
 first-class	ファーストクラス
 generators	ジェネレータ
 LinkML organization	LinkMLオーガニゼーション
+ontologies	オントロジー
+vocabulary	語彙
+query	クエリ
+enum	列挙
