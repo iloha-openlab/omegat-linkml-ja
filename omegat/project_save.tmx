@@ -1645,6 +1645,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Ambiguity</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222932Z" creationid="miura" creationdate="20261214T222932Z">
+        <seg>曖昧さ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>An alternative pattern is to use a regular expression:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011940Z" creationid="miura" creationdate="20261213T011940Z">
@@ -1727,6 +1736,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222739Z" creationid="miura" creationdate="20261214T222739Z">
         <seg>アプローチ1: クラス参照に `uriorcurie` を使う</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Approach 2: Using Direct Class Reference</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222836Z" creationid="miura" creationdate="20261214T222836Z">
+        <seg>アプローチ2: 直接クラス参照の活用</seg>
       </tuv>
     </tu>
     <tu>
@@ -2004,6 +2021,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222540Z" creationid="miura" creationdate="20261214T222450Z">
         <seg>以下は、クラス名とスロットの名前を「Pun」する例であり、エンティティがクラスであると同時にプロパティとしても機能する一般的なOWLのPunningのシナリオを再現しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Best Practices Warning</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T223003Z" creationid="miura" creationdate="20261214T223003Z">
+        <seg>ベストプラクティス警告</seg>
       </tuv>
     </tu>
     <tu>
@@ -3618,6 +3644,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>For instance:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T223014Z" creationid="miura" creationdate="20261214T223014Z">
+        <seg>例えば:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>For more, see &lt;a0&gt;URIs and Mappings&lt;/a0&gt;</seg>
       </tuv>
@@ -5014,6 +5049,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If a class and a slot share the same name, it can lead to confusion.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222935Z" creationid="miura" creationdate="20261214T222935Z">
+        <seg>クラスとスロットが同じ名前の場合、混乱を招くことがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>If more than one class is marked as `tree_root`, a validation error will occur.</seg>
@@ -5425,6 +5469,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>In the above example, the term "author" could be interpreted either as a class or as a property, depending on context.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T223000Z" creationid="miura" creationdate="20261214T222940Z">
+        <seg>上記の例では、 `Author` という用語は文脈によってクラスとして解釈される場合も、プロパティとしても解釈される可能性があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>In the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to making participation in our project and our community a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socioeconomic status, nationality, personal appearance, race, religion, or sexual identity and orientation.</seg>
@@ -5465,6 +5517,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222812Z" creationid="miura" creationdate="20261214T222812Z">
         <seg>この例では、`Book` クラスの `author` スロットは  `Author` クラスの識別子を指します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In this example, we reference the `Author` class directly in the range of the `author` slot for the `Book` class.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222858Z" creationid="miura" creationdate="20261214T222858Z">
+        <seg>この例では、 `Author` クラスを `Book` クラスの `author` スロットの範囲内で直接参照します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6523,6 +6583,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131626Z" creationid="miura" creationdate="20261212T131626Z">
         <seg>LinkMLとマイクロスキーマを用いてCDEにおける「共通」をより一般的にする</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Many LinkML generators will issue warnings when you have overlapping class and slot names, as it’s generally considered a bad practice.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T223143Z" creationid="miura" creationdate="20261214T223009Z">
+        <seg>LinkMLジェネレーターは、クラス名やスロット名が重複していることを悪い慣行と見なすので、多くの場合は警告を出します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7818,6 +7886,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151453Z" creationid="miura" creationdate="20261212T151453Z">
         <seg>バグや機能リクエストがあればトラッカーにご連絡ください!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Potential Pitfalls</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222922Z" creationid="miura" creationdate="20261214T222922Z">
+        <seg>潜在的な落とし穴</seg>
       </tuv>
     </tu>
     <tu>
@@ -9511,6 +9588,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003341Z" creationid="miura" creationdate="20261212T003341Z">
         <seg>`linkml-validate` コマンドは、無数のバリデータ実装に対応できるラッパーです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The `range: uriorcurie` indicates that this slot is expected to hold an identifier (CURIE) for an author.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222830Z" creationid="miura" creationdate="20261214T222830Z">
+        <seg>`range: uriorcurie` は、このスロットが著者の識別子(CURIE)を保持することが期待されていることを示します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11728,6 +11813,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132420Z" creationid="miura" creationdate="20261212T132420Z">
         <seg>コアフレームワークはPythonで書かれており、モデルからの[生成されたPythonデータクラス](/generators/python)という形でPython開発者への強力なサポートがありますが、用途はPython開発者だけに限定されていません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>While this introduces potential ambiguity (because `author` is both a slot and a class name), it works if we're careful with the context in which it's used.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222920Z" creationid="miura" creationdate="20261214T222920Z">
+        <seg>これは曖昧さを生む可能性もあります( `author` はスロット名であると同時にクラス名でもあるため)が、使われる文脈に注意すれば機能します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>While this mimics punning, there are some caveats to keep in mind:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222930Z" creationid="miura" creationdate="20261214T222930Z">
+        <seg>これはpunningを模倣していますが、いくつか注意点があります。</seg>
       </tuv>
     </tu>
     <tu>
