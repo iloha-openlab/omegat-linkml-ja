@@ -872,6 +872,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;derived models&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220135Z" creationid="miura" creationdate="20261214T220135Z">
+        <seg>&lt;a0&gt;derived models&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;gen-csv&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T140646Z" creationid="miura" creationdate="20261213T140646Z">
@@ -11292,6 +11300,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>You can do this using an &lt;a0&gt;enum&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220329Z" creationid="miura" creationdate="20261214T220329Z">
+        <seg>&lt;a0&gt;enum&lt;/a0&gt; を使うと実現できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>You can do this using an [enum](https://w3id.org/linkml/enum).</seg>
@@ -11396,6 +11412,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012532Z" creationid="miura" creationdate="20261213T012532Z">
         <seg>その後、これを構造化されたパターンの中で使うことができます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>You can use a &lt;a0&gt;rules block&lt;/a0&gt; to constrain the permissible values for a particular slot dependent on the entry in another slot.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220206Z" creationid="miura" creationdate="20261214T220206Z">
+        <seg>&lt;a0&gt;ルールブロック&lt;/a0&gt;を使用して、別のスロットのエントリに応じて特定のスロットの許容値を制限できます。</seg>
       </tuv>
     </tu>
     <tu>
