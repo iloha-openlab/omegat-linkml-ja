@@ -872,10 +872,34 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;all_of&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221027Z" creationid="miura" creationdate="20261214T221027Z">
+        <seg>&lt;a0&gt;all_of&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;any_of&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221022Z" creationid="miura" creationdate="20261214T221022Z">
+        <seg>&lt;a0&gt;any_of&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;derived models&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T220135Z" creationid="miura" creationdate="20261214T220135Z">
         <seg>&lt;a0&gt;derived models&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;exactly_one_of&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221024Z" creationid="miura" creationdate="20261214T221024Z">
+        <seg>&lt;a0&gt;exactly_one_of&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -908,6 +932,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T140638Z" creationid="miura" creationdate="20261214T140638Z">
         <seg>&lt;a0&gt;mixins&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;none_of&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221030Z" creationid="miura" creationdate="20261214T221030Z">
+        <seg>&lt;a0&gt;none_of&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -2515,6 +2547,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T062052Z" creationid="miura" creationdate="20261213T062052Z">
         <seg>現行のLinkMLツールでは、すべての要素名が個別のスキーマ内およびインポート間で一意であることが前提とされています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Currently the assumption of existing LinkML tools is that all element names are unique, both within an individual schema &lt;i0&gt;and across imports&lt;/i0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221204Z" creationid="miura" creationdate="20261214T221204Z">
+        <seg>現行のLinkMLツールでは、すべての要素名が個別のスキーマ内および&lt;i0&gt;インポート間で一意&lt;/i0&gt;であることが前提とされています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8077,6 +8117,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>See &lt;a0&gt;advanced features&lt;/a0&gt; for current documentation.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221047Z" creationid="miura" creationdate="20261214T221047Z">
+        <seg>最新のドキュメントについては&lt;a0&gt;高度な機能&lt;/a0&gt;を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>See &lt;a0&gt;dynamic enums&lt;/a0&gt; for more details.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T220601Z" creationid="miura" creationdate="20261214T220601Z">
@@ -8308,6 +8356,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T062042Z" creationid="miura" creationdate="20261213T062042Z">
         <seg>関連項目:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See: &lt;a0&gt;Schema Composition&lt;/a0&gt; in JSON-Schema docs</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221017Z" creationid="miura" creationdate="20261214T221017Z">
+        <seg>JSON-Schemaドキュメント内の&lt;a0&gt;スキーマ構成&lt;/a0&gt;を参照</seg>
       </tuv>
     </tu>
     <tu>
@@ -11463,6 +11519,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>You can further annotate your schema with information that two of your classes represent &lt;i0&gt;entities&lt;/i0&gt; and one represents a &lt;i1&gt;relationship&lt;/i1&gt;:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221138Z" creationid="miura" creationdate="20261214T221138Z">
+        <seg>さらに、クラスのうち2つが&lt;i0&gt;エンティティ&lt;/i0&gt;を表し、1つが&lt;i1&gt;リレーションシップ&lt;/i1&gt;を表すという情報でスキーマに注釈を加えることができます:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>You can generate SQL Alchemy classes using:</seg>
@@ -13962,6 +14026,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>the use of &lt;a0&gt;structured_imports&lt;/a0&gt; to &lt;i1&gt;selectively&lt;/i1&gt; import elements from a schema</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221304Z" creationid="miura" creationdate="20261214T221304Z">
+        <seg>スキーマから&lt;i1&gt;要素を選択的に&lt;/i1&gt;インポートするための&lt;a0&gt;structured_imports&lt;/a0&gt;の使用</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>the vocabulary is known in advance</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011838Z" creationid="miura" creationdate="20261213T011838Z">
@@ -14098,6 +14171,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012725Z" creationid="miura" creationdate="20261213T012725Z">
         <seg>各要素ごとに、人間に優しい*タイトル*を指定することができます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>you have the option of specifying human-friendly &lt;i0&gt;titles&lt;/i0&gt; for each element:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221110Z" creationid="miura" creationdate="20261214T221110Z">
+        <seg>各要素ごとに、人間に優しい&lt;i0&gt;タイトル&lt;/i0&gt;を指定することができます:</seg>
       </tuv>
     </tu>
     <tu>
