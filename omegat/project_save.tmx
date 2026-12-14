@@ -1955,6 +1955,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Bioregistry is used commonly in the life sciences, but it is not restricted to this domain.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221532Z" creationid="miura" creationdate="20261214T221532Z">
+        <seg>バイオレジストリは生命科学分野で一般的に使われますが、この分野に限定されるわけではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>But it could hold other kinds of data, too.</seg>
@@ -3380,6 +3389,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131424Z" creationid="miura" creationdate="20261212T131424Z">
         <seg>それぞれについて、できるだけ多くの情報を回復するために用いた戦略を説明します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For example `linkml:SchemaDefinition` is a CURIE that expands to `https://w3id.org/linkml/SchemaDefinition`.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221506Z" creationid="miura" creationdate="20261214T221506Z">
+        <seg>例えば、`llinkml:SchemaDefinition` は `https://w3id.org/linkml/SchemaDefinition` に展開するCURIEです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5425,6 +5442,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Is there a standard registry of prefixes?</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221514Z" creationid="miura" creationdate="20261214T221514Z">
+        <seg>プレフィックスの標準的なレジストリはありますか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>It also expresses the ever-changing shape of heritage organisations, their teams and their infrastructure.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131855Z" creationid="miura" creationdate="20261212T131855Z">
@@ -5987,6 +6013,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T070038Z" creationid="miura" creationdate="20261211T070038Z">
         <seg>LinkMLは、他のクラスでは「Container」がレンジとして参照されていないため、クラス「Container」がルートクラスであると推論できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>LinkML is closely aligned with the &lt;a0&gt;bioregistry&lt;/a0&gt;, a community-driven, curated, hierarchical collection of prefix namespaces for use in data resources.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221529Z" creationid="miura" creationdate="20261214T221529Z">
+        <seg>LinkMLは、データリソースで使用するためのコミュニティ主導で厳選された階層的なプレフィックス名前空間のコレクションである&lt;a0&gt;バイオレジストリ&lt;/a0&gt;と密接に関連しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8213,6 +8247,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>See also &lt;b0&gt;Unifying the identification of biomedical entities with the Bioregistry&lt;/b0&gt; (2022), &lt;a1&gt;doi:10.1038/s41597-022-01807-3&lt;/a1&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221641Z" creationid="miura" creationdate="20261214T221641Z">
+        <seg>また、「&lt;b0&gt;Biomedical Entitiesの同定をBioregistryと統合する&lt;/b0&gt;」(2022年)、&lt;a1&gt;doi:10.1038/s41597-022-01807-3&lt;/a1&gt;も参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>See https://github.com/linkml/linkml-runtime.js</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030349Z" creationid="miura" creationdate="20261212T030349Z">
@@ -9451,6 +9493,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The prefixes section allows you to define a set of prefixes that can be used throughout the schema, for example:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221511Z" creationid="miura" creationdate="20261214T221511Z">
+        <seg>プレフィックスセクションでは、スキーマ全体で使用できるプレフィックスのセットを定義できます。例えば:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The prefixes section can be used to provide CURIE abbreviations for entities.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221408Z" creationid="miura" creationdate="20261214T221408Z">
+        <seg>プレフィックスセクションは、エンティティのCURIE略語を提供するために使用できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The presentation covers the schema, standards alignment, validation tools, and integration with emerging xCard registries and discovery services.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131621Z" creationid="miura" creationdate="20261212T131621Z">
@@ -10323,6 +10383,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Under the hood, all elements in a LinkML schema are identified by a URI, but we typically expose these as CURIEs.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221413Z" creationid="miura" creationdate="20261214T221413Z">
+        <seg>裏では、LinkMLスキーマ内のすべての要素がURIで識別されますが、通常はCURIEとして公開しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>University of North Carolina at Chapel Hill</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130112Z" creationid="miura" creationdate="20261212T130112Z">
@@ -10969,6 +11038,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>We recommend using prefixes that align with bioregistry.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221536Z" creationid="miura" creationdate="20261214T221536Z">
+        <seg>バイオレジストリに合ったプレフィックスの使用を推奨します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>We started work on a shared data model provisionally called CMDR, and are working on a transformation tool to map to individual data models.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015159Z" creationid="miura" creationdate="20261212T015159Z">
@@ -11080,6 +11158,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151544Z" creationid="miura" creationdate="20261212T151519Z">
         <seg>is_aとmixinの違いは何ですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>What is the prefixes section at the start of a schema?</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221404Z" creationid="miura" creationdate="20261214T221404Z">
+        <seg>スキーマの先頭にあるプレフィックスセクションとは何ですか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -13183,6 +13270,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>alternatives to imports and inheritance, such as using &lt;a0&gt;implements&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221340Z" creationid="miura" creationdate="20261214T221340Z">
+        <seg>インポートや継承の代替手段(例えば、&lt;a0&gt;実装の使用など&lt;/a0&gt;)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>any number of *mixin* parents, declared using the [mixins](https://w3id.org/linkml/mixins) slot</seg>
@@ -14091,6 +14186,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T002432Z" creationid="miura" creationdate="20261212T002432Z">
         <seg>*pattern* を使用して、フィールドが正規表現に一致するように強制する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>using &lt;a0&gt;linkml-transformer&lt;/a0&gt; to &lt;i1&gt;transform&lt;/i1&gt; upstream schemas rather than import them</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221400Z" creationid="miura" creationdate="20261214T221400Z">
+        <seg>&lt;a0&gt;LinkML-transformer&lt;/a0&gt;を使用して上流スキーマを&lt;i1&gt;変換&lt;/i1&gt;する(インポートするのではなく)</seg>
       </tuv>
     </tu>
     <tu>
