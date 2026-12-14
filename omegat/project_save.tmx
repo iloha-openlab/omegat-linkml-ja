@@ -3554,6 +3554,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>From the schema developers perspective, the `meaning` slot does not &lt;i0&gt;have&lt;/i0&gt; to refer to an existing term from an ontology or similar, it can refer to anything at all.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220423Z" creationid="miura" creationdate="20261214T220423Z">
+        <seg>スキーマ開発者の視点から見ると、 `meaning`スロットは、存在するオントロジーや類似の用語を必ずしも指す&lt;i0&gt;必要はなく&lt;/i0&gt;、何でも指すことができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>From the schema developers perspective, the `meaning` slot does not _have_ to refer to an existing term from an ontology or similar, it can refer to anything at all.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011335Z" creationid="miura" creationdate="20261213T011335Z">
@@ -4475,6 +4483,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>However, adding the `meaning` property, you can use &lt;i0&gt;any&lt;/i0&gt; prefix (e.g. `mynamespace:`), including the schema-internal one.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220449Z" creationid="miura" creationdate="20261214T220449Z">
+        <seg>ただし、 `meaning` プロパティを追加すれば、&lt;i0&gt;任意のプレフィックス&lt;/i0&gt;(例: `mynamespace:`)を使用でき、これはスキーマ内部のプレフィックスにも使用できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>However, adding the `meaning` property, you can use _any_ prefix (e.g. `mynamespace:`), including the schema-internal one.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011626Z" creationid="miura" creationdate="20261213T011626Z">
@@ -5123,6 +5139,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>In this case, you can use &lt;i0&gt;dynamic enums&lt;/i0&gt;:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220502Z" creationid="miura" creationdate="20261214T220502Z">
+        <seg>この場合、&lt;i0&gt;動的列挙型&lt;/i0&gt;を使用できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>In this simple schema setting `tree_root` is not strictly necessary.</seg>
@@ -5411,6 +5435,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011212Z" creationid="miura" creationdate="20261213T011212Z">
         <seg>*相互運用フック*を提供し、異なるデータモデルを持つ他のモデルでも独自の列挙が可能で、許容値の意味を明示することで、データは自動的にマージできます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>It provides &lt;i0&gt;interoperation hooks&lt;/i0&gt; - others with different data models may have their own enumerations, by making the meaning of each permissible value explicit, data can be merged automatically.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220353Z" creationid="miura" creationdate="20261214T220353Z">
+        <seg>&lt;i0&gt;相互運用フック&lt;/i0&gt;を提供し、異なるデータモデルを持つ他のモデルでも独自の列挙が可能で、許容値の意味を明示することで、データは自動的にマージできます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5943,6 +5975,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012015Z" creationid="miura" creationdate="20261213T012015Z">
         <seg>LinkMLは、OWLやその他の管理された語彙と*組み合わせ*されることを想定しており、これらのリソースの用語を列挙のマッピングとして用いることを目的としています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>LinkML is intended to be &lt;i0&gt;combined&lt;/i0&gt; with OWLs and other controlled vocabularies, using terms from these resources as mappings in enumerations.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220643Z" creationid="miura" creationdate="20261214T220643Z">
+        <seg>LinkMLは、OWLやその他の管理された語彙と&lt;i0&gt;組み合わせ&lt;/i0&gt;されることを想定しており、これらのリソースの用語を列挙のマッピングとして用いることを目的としています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7964,6 +8004,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Schemas are intended for modeling and constraining the structure of &lt;i0&gt;data&lt;/i0&gt;, whereas ontologies and ontology modeling frameworks like OWL are for modeling and constraining models of the &lt;i1&gt;world&lt;/i1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220629Z" creationid="miura" creationdate="20261214T220629Z">
+        <seg>スキーマは&lt;i0&gt;データ&lt;/i0&gt;の構造をモデリングし制約するために設計されているのに対し、オントロジーやOWLのようなオントロジーモデリングフレームワークは&lt;i1&gt;世界&lt;/i1&gt;のモデルをモデリングし制約するためのものです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Schemasheets</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T124348Z" creationid="miura" creationdate="20261212T124348Z">
@@ -7993,6 +8041,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T142858Z" creationid="miura" creationdate="20261213T142858Z">
         <seg>LinkML コミュニティに参加する方法については、&lt;a0&gt;Get Involved&gt;/a0&gt; を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See &lt;a0&gt;dynamic enums&lt;/a0&gt; for more details.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220601Z" creationid="miura" creationdate="20261214T220601Z">
+        <seg>詳細については &lt;a0&gt;dynamic enums&lt;/a0&gt;のドキュメントを参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9792,6 +9848,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131417Z" creationid="miura" creationdate="20261212T131417Z">
         <seg>この問題は、ohi.dev というオントロジー用パッケージマネージャーによって実用的なものとなりました。このパッケージは、さまざまな形式で数百のオントロジーを必要とします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This restricts to any subclass (transitive, non-self) of the term &lt;a0&gt;cell&lt;/a0&gt; in the cell ontology.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220535Z" creationid="miura" creationdate="20261214T220535Z">
+        <seg>これはセルオントロジー内の用語&lt;a0&gt;cell&lt;/a0&gt;の任意のサブクラス(推移的で非自己)に限定されます。</seg>
       </tuv>
     </tu>
     <tu>
