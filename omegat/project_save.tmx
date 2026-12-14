@@ -1723,6 +1723,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Approach 1: Using `uriorcurie` for Class Reference</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222739Z" creationid="miura" creationdate="20261214T222739Z">
+        <seg>アプローチ1: クラス参照に `uriorcurie` を使う</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>April 2</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131046Z" creationid="miura" creationdate="20261212T131046Z">
@@ -1979,6 +1987,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003828Z" creationid="miura" creationdate="20261212T003732Z">
         <seg>異なる意見や経験を尊重する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Below are two approaches to achieving this:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222722Z" creationid="miura" creationdate="20261214T222722Z">
+        <seg>以下に、これを達成するための2つのアプローチを示します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3053,6 +3070,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011439Z" creationid="miura" creationdate="20261212T011439Z">
         <seg>例</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Example Scenario: "Author" as a Class and Property</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222544Z" creationid="miura" creationdate="20261214T222544Z">
+        <seg>例シナリオ:「Author」をクラスおよびプロパティとして使用</seg>
       </tuv>
     </tu>
     <tu>
@@ -4457,6 +4483,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Here, `:Author` is a class representing authors, and `:author` is an object property linking books to authors.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222634Z" creationid="miura" creationdate="20261214T222634Z">
+        <seg>ここで、`:Author` は著者を表すクラスであり、`:author` は書籍と著者を結びつけるオブジェクトプロパティです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Heritage/Data Custodian</seg>
@@ -4834,6 +4868,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012503Z" creationid="miura" creationdate="20261213T012503Z">
         <seg>しかし、正規表現に一致するが、他の方法で無効なCURIE(例:廃止されたオントロジー用語)を検証することは、現在サポートされていません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>However, we can simulate it by reusing the name "author" for both the class and the slot.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222719Z" creationid="miura" creationdate="20261214T222719Z">
+        <seg>ただし、クラス名とスロット名の両方に `author` を使い換えることで模擬できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5220,6 +5262,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>In LinkML</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222641Z" creationid="miura" creationdate="20261214T222641Z">
+        <seg>LinkMLにおいて</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>In LinkML, "slots" (aka fields) are first-class entities that can be declared outside of classes.</seg>
       </tuv>
@@ -5242,6 +5293,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222426Z" creationid="miura" creationdate="20261214T222426Z">
         <seg>LinkMLには、Punningに対する明示的なサポートはありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>In OWL</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222555Z" creationid="miura" creationdate="20261214T222555Z">
+        <seg>OWLにおいて</seg>
       </tuv>
     </tu>
     <tu>
@@ -5397,6 +5457,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T220502Z" creationid="miura" creationdate="20261214T220502Z">
         <seg>この場合、&lt;i0&gt;動的列挙型&lt;/i0&gt;を使用できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In this example, the `author` slot in the `Book` class refers to an identifier of the `Author` class.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222812Z" creationid="miura" creationdate="20261214T222812Z">
+        <seg>この例では、`Book` クラスの `author` スロットは  `Author` クラスの識別子を指します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6008,6 +6076,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011156Z" creationid="miura" creationdate="20261212T011156Z">
         <seg>JSONスキーマを見てみましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Let’s imagine a scenario where we define an "Author" both as a class (representing a person or entity who writes books) and as a property (representing the relationship between a book and its author).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222552Z" creationid="miura" creationdate="20261214T222552Z">
+        <seg>「著者」をクラス(本を書く人や存在を表す)と属性(本と作者との関係を表す)の両方として定義するシナリオを想像してみましょう。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10159,6 +10236,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This could look like:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222557Z" creationid="miura" creationdate="20261214T222557Z">
+        <seg>これは次のような形になり得ます:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>This creates a python datamodel:</seg>
@@ -11219,6 +11305,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T005438Z" creationid="miura" creationdate="20261212T005438Z">
         <seg>これは、'status'の範囲を文字列にし、データプロバイダが任意の値で埋めることで実現できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>We don't directly support this kind of punning.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222702Z" creationid="miura" creationdate="20261214T222702Z">
+        <seg>私たちはこの種のpunningを直接支持しているわけではありません。</seg>
       </tuv>
     </tu>
     <tu>
