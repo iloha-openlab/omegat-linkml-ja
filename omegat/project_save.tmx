@@ -5018,6 +5018,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>In addition, the `curies` &lt;a0&gt;python package&lt;/a0&gt; which provides a standalone CURIE expansion service.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220801Z" creationid="miura" creationdate="20261214T220801Z">
+        <seg>さらに、単独のCURIE拡張サービスを提供する `curies` &lt;a0&gt;pythonパッケージ&lt;/a0&gt; もあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>In addition, the `curies` [python package](https://github.com/cthoyt/curies/) which provides a standalone CURIE expansion service.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012441Z" creationid="miura" creationdate="20261213T012441Z">
@@ -6579,6 +6587,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Not yet, but we are working on a tool to this, please check out &lt;a0&gt;linkml-transformer&lt;/a0&gt; for more details.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220907Z" creationid="miura" creationdate="20261214T220907Z">
+        <seg>まだですが、そのためのツールを開発中なので、詳細は&lt;a0&gt;linkml-transformer&lt;/a0&gt;をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Not yet, but we are working on a tool to this, please check out [linkml-transformer](https://github.com/linkml/linkml-transformer) for more details.</seg>
@@ -6862,6 +6878,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>One open source python package to do this is: &lt;a1&gt;LinkChecker&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220825Z" creationid="miura" creationdate="20261214T220825Z">
+        <seg>これを行うオープンソースの Python パッケージの一つが &lt;a1&gt;LinkChecker&lt;/a1&gt;です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>One open source python package to do this is: [LinkChecker](https://pypi.org/project/LinkChecker/).</seg>
@@ -6876,6 +6900,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012411Z" creationid="miura" creationdate="20261213T012411Z">
         <seg>一つの選択肢として、 `linkml-owl &lt;https://linkml.io/linkml-owl&gt;`_  フレームワークを用いて、LinkML *data* から OWL クラスを生成する方法があります</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>One option is to use the `linkml-owl &lt;https://linkml.io/linkml-owl&gt;`_ framework to generate OWL classes from LinkML &lt;i0&gt;data&lt;/i0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220726Z" creationid="miura" creationdate="20261214T220726Z">
+        <seg>一つの選択肢として、 `linkml-owl &lt;https://linkml.io/linkml-owl&gt;`_  フレームワークを用いて、LinkML &lt;i0&gt;data&lt;/i0&gt; から OWL クラスを生成する方法があります</seg>
       </tuv>
     </tu>
     <tu>
@@ -8052,6 +8084,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>See &lt;a0&gt;enum&lt;/a0&gt; documentation</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220920Z" creationid="miura" creationdate="20261214T220920Z">
+        <seg>&lt;a0&gt;enum&lt;/a0&gt;ドキュメントを参照してください</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>See Also</seg>
@@ -8146,6 +8186,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T150822Z" creationid="miura" creationdate="20261213T150822Z">
         <seg>支援を得る方法については、&lt;a0&gt;get help&lt;/a0&gt;のセクションをご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See the &lt;a0&gt;regular expression&lt;/a0&gt; metaslot.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220842Z" creationid="miura" creationdate="20261214T220842Z">
+        <seg>&lt;a0&gt;正規表現&lt;/a0&gt;メタスロットを参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9789,6 +9837,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>This is done using the &lt;a0&gt;pattern&lt;/a0&gt; metaslot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220934Z" creationid="miura" creationdate="20261214T220934Z">
+        <seg>これは&lt;a0&gt;パターン&lt;/a0&gt;メタスロットを使って行われます</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>This is done using the [pattern](https://w3id.org/linkml/) metaslot</seg>
@@ -11255,6 +11311,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012510Z" creationid="miura" creationdate="20261213T012510Z">
         <seg>はい、それは可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Yes, you can do this via the &lt;a0&gt;structured_pattern&lt;/a0&gt; metaslot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220952Z" creationid="miura" creationdate="20261214T220952Z">
+        <seg>はい、これは&lt;a0&gt;structured_pattern&lt;/a0&gt;メタスロットを使って行うことができます</seg>
       </tuv>
     </tu>
     <tu>
@@ -13937,6 +14001,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012223Z" creationid="miura" creationdate="20261213T012223Z">
         <seg>スキーマやデータではなくOWLの推論を用いる(ただし、OWLは*オープンワールド*推論を用いるという注意点付き)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>use OWL reasoning over schemas and data (with the caveat that OWL uses &lt;i0&gt;Open World&lt;/i0&gt; reasoning)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220700Z" creationid="miura" creationdate="20261214T220700Z">
+        <seg>スキーマやデータではなくOWLの推論を用いる(ただし、OWLは&lt;i0&gt;オープンワールド&lt;/i0&gt;推論を用いるという注意点付き)</seg>
       </tuv>
     </tu>
     <tu>
