@@ -1845,6 +1845,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Because the same slot can be reused in different classes (with each class potentially refining semantics using &lt;a0&gt;slot_usage&lt;/a0&gt;), it can be useful to give a new "name" for the implicit class-specific version of that slot.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T140752Z" creationid="miura" creationdate="20261214T140752Z">
+        <seg>同じスロットは異なるクラスで再利用可能であり(各クラスは&lt;a0&gt;slot_usage&lt;/a0&gt;を使って意味を洗練する可能性があるため)、そのスロットの暗黙のクラス固有のバージョンに新しい「名前」を与えることが有用です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Because the same slot can be reused in different classes (with each class potentially refining semantics using [slot_usage](https://w3id.org/linkml/slot_usage)), it can be useful to give a new "name" for the implicit class-specific version of that slot.</seg>
@@ -5200,6 +5208,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T152005Z" creationid="miura" creationdate="20261212T152005Z">
         <seg>誘導スロットは、[linkml 生成器](../generators/linkml) を用いて属性として*物質化*できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Induced slots can be &lt;i0&gt;materialized&lt;/i0&gt; as attributes using the &lt;a1&gt;linkml generator&lt;/a1&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T220132Z" creationid="miura" creationdate="20261214T220132Z">
+        <seg>誘導スロットは、&lt;a1&gt;linkml 生成器&lt;/a1&gt; を用いて属性として&lt;i0&gt;マテリアライズ&lt;/i0&gt;できます。</seg>
       </tuv>
     </tu>
     <tu>
