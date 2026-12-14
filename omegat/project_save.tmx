@@ -2856,6 +2856,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Downstream software components can use this field to constrain data entry to a particular kind of identifier.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221759Z" creationid="miura" creationdate="20261214T221759Z">
+        <seg>下流のソフトウェアコンポーネントは、このフィールドを利用してデータ入力を特定の種類の識別子に制限することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>E.g. you may want to define all narrative text fields as being amenable to spellchecking, or machine learning natural language processing, or special kinds of indexing in ElasticSearch/Solr</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T010804Z" creationid="miura" creationdate="20261213T010804Z">
@@ -3454,6 +3463,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>For example, the &lt;a0&gt;MolecularEntity&lt;/a0&gt; class shows that identifiers for this class can be drawn from PubChem, CHEBI, DrugBank, etc.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221811Z" creationid="miura" creationdate="20261214T221811Z">
+        <seg>例えば、&lt;a0&gt;MolecularEntity&lt;/a0&gt; クラスは、このクラスの識別子を PubChem、CHEBI、DrugBank などから取得できることを示しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>For example, the QUAREP-LiMi Consortium is migrating its model for image acquisition metadata from XML Schema to LinkML; the Imaging-PHD project will use LinkML to define its Persistent Hardware Descriptors; and LinkML is under consideration to define at least parts of the Next Generation File Format (OME-NGFF, aka “OME-Zarr”).</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131542Z" creationid="miura" creationdate="20261212T131542Z">
@@ -3502,6 +3520,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T005246Z" creationid="miura" creationdate="20261212T005246Z">
         <seg>例として、前のセクションで作成したスキーマを取り上げます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For more, see &lt;a0&gt;URIs and Mappings&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221826Z" creationid="miura" creationdate="20261214T221826Z">
+        <seg>詳細については、&lt;a0&gt;URIとマッピング&lt;/a0&gt;を参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4527,6 +4553,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125245Z" creationid="miura" creationdate="20261212T125245Z">
         <seg>CODEOWNERステータスへの昇格方法</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>How to use the `alias` metamodel construct?</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221847Z" creationid="miura" creationdate="20261214T221847Z">
+        <seg>`alias`  メタモデル構造の使い方は?</seg>
       </tuv>
     </tu>
     <tu>
@@ -8818,6 +8852,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The &lt;a0&gt;alias&lt;/a0&gt; construct from the metamodel is an element that can be asserted on slot definitions in the schema.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221957Z" creationid="miura" creationdate="20261214T221957Z">
+        <seg>メタモデルからの&lt;a0&gt;aliaas&lt;/a0&gt;構成は、スキーマ内のスロット定義に対してアサートできる要素です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The &lt;a0&gt;attributes&lt;/a0&gt; metamodel slot is really just a convenient shorthand for being able to declare slots "inline".</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T140719Z" creationid="miura" creationdate="20261214T140719Z">
@@ -8927,6 +8969,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151355Z" creationid="miura" creationdate="20261212T151355Z">
         <seg>LinkML N-Dimensional Array(NDArr)ワーキンググループは、LinkML と HDMF チームの開発者で構成されており、現在 LinkML を HDF5 や Zarr のようなシリアライズと組み合わせて使用できるソリューションの開発に積極的に取り組んでいます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The LinkML meta modeling element, &lt;a0&gt;id_prefixes&lt;/a0&gt; can be applied to any Class.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221649Z" creationid="miura" creationdate="20261214T221649Z">
+        <seg>LinkML メタモデリング要素は、&lt;a0&gt;id_prefixes&lt;/a0&gt; 任意のクラスに適用できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9407,6 +9458,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132411Z" creationid="miura" creationdate="20261212T132411Z">
         <seg>iSamples プロジェクト</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The id_prefixes are listed in decreasing priority order, with the "preferred" prefix listed first.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221753Z" creationid="miura" creationdate="20261214T221753Z">
+        <seg>id_prefixesは優先順位が低い順に並び、「優先」プレフィックスが先頭に表示されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9990,6 +10050,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>This is used to specify which prefixes should be used on the identifiers for that class.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221652Z" creationid="miura" creationdate="20261214T221652Z">
+        <seg>これは、そのクラスの識別子にどのプレフィックスを使用するべきかを指定するために使用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>This is useful when extending an ontology whose terms already have context definitions in their own JSON-LD context file.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T020509Z" creationid="miura" creationdate="20261213T020509Z">
@@ -10252,6 +10321,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060220Z" creationid="miura" creationdate="20261211T060220Z">
         <seg>データが検証されない例を見るには:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>To see examples, Biolink uses id_prefixes extensively.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221801Z" creationid="miura" creationdate="20261214T221801Z">
+        <seg>例を挙げると、Biolinkはid_prefixesを広範に活用しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11141,6 +11219,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010532Z" creationid="miura" creationdate="20261212T010532Z">
         <seg>このスキーマを、データレコードのコレクションとともに使用します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>What are id_prefixes used for?</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T221645Z" creationid="miura" creationdate="20261214T221645Z">
+        <seg>id_prefixes何に使われるのですか?</seg>
       </tuv>
     </tu>
     <tu>
