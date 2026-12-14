@@ -1688,6 +1688,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Any element in a LinkML schema can have any number of &lt;i0&gt;mappings&lt;/i0&gt; associated with it</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222057Z" creationid="miura" creationdate="20261214T222057Z">
+        <seg>LinkML スキーマ内の任意の要素には、任意の数の&lt;i0&gt;マッピング&lt;/i0&gt;が関連付けられます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Applications can make use of this metadata - e.g for compact property graph representations, ER-style visualizations of the schema, auto-inferring convenient shortcut slots.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T013149Z" creationid="miura" creationdate="20261213T013149Z">
@@ -3498,6 +3507,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>For example:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222042Z" creationid="miura" creationdate="20261214T222042Z">
+        <seg>例;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>For filing new issues, please use the &lt;a0&gt;main linkml repo&lt;/a0&gt;.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T142728Z" creationid="miura" creationdate="20261213T142728Z">
@@ -4732,6 +4749,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>However, we encourage their use, and we encourage adding them &lt;i0&gt;prospectively&lt;/i0&gt; as you build your data model, rather than doing this &lt;i1&gt;retrospectively&lt;/i1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222213Z" creationid="miura" creationdate="20261214T222213Z">
+        <seg>ただし、私たちはそれらの利用を推奨しており、データモデルを構築する際に、&lt;i1&gt;後から追加する&lt;/i1&gt;のではなく、&lt;i0&gt;将来的に追加&lt;/i0&gt;することを推奨しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>However, we recognize the unique element restriction can be limiting, and we are currently exploring mechanisms that provide more flexibility in reuse, including:</seg>
@@ -4765,6 +4790,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030404Z" creationid="miura" creationdate="20261212T030404Z">
         <seg>--expand-subproperty-of(デフォルト)の場合、subproperty_of を持つスロットはすべてのスロット子孫を含むユニオン型を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If &lt;i1&gt;alias&lt;/i1&gt; is asserted on a slot and the slot is asserted on a class then, we would need to use the alias name to refer to the slot in the instance file (CSV/TSV, YAML, JSON, etc.).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222028Z" creationid="miura" creationdate="20261214T222028Z">
+        <seg>もし&lt;i1&gt;alias&lt;/i1&gt;がスロットにアサートされ、そのスロットがクラスにアサートされている場合、インスタンスファイル内のスロットを参照するためにエイリアス名を使う必要があります(CSV/TSV、YAML、JSON など)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5408,6 +5441,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055725Z" creationid="miura" creationdate="20261211T055725Z">
         <seg>JSON、TSV/スプレッドシート、RDF のインスタンスデータ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Instance file (as YAML):</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222048Z" creationid="miura" creationdate="20261214T222048Z">
+        <seg>インスタンスファイル(YAMLとして):</seg>
       </tuv>
     </tu>
     <tu>
@@ -6328,6 +6370,33 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011203Z" creationid="miura" creationdate="20261213T011203Z">
         <seg>オントロジーや語彙へのマッピングは任意ですが、可能であれば強くおすすめします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Mappings are an entire optional feature, you can create a schema without any mappings.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222129Z" creationid="miura" creationdate="20261214T222129Z">
+        <seg>マッピングは完全にオプション機能であり、マッピングなしでスキーマを作成できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Mappings are useful in a variety of ways including:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222059Z" creationid="miura" creationdate="20261214T222059Z">
+        <seg>マッピングは以下のようなさまざまな点で有用です:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Mappings can be established for exact equivalences, close, related, narrow and broad equivalences For more detail on the kinds of mappings (and their mappings to SKOS), see &lt;a0&gt;linkml:mappings&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222127Z" creationid="miura" creationdate="20261214T222127Z">
+        <seg>正確な同値、近接、関連、狭義、広義の等価性についてマッピングを確立できます。マッピングの種類(およびそれらがSKOSにどのように対応するか)の詳細については、&lt;a0&gt;linkml:mappings&lt;/a0&gt; を参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8666,6 +8735,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010747Z" creationid="miura" creationdate="20261212T010747Z">
         <seg>スロットと属性</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Snippet of schema file:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222046Z" creationid="miura" creationdate="20261214T222046Z">
+        <seg>スキーマファイルのスニペット:</seg>
       </tuv>
     </tu>
     <tu>
@@ -11270,6 +11348,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T123819Z" creationid="miura" creationdate="20261212T123754Z">
         <seg>レンジ制約を扱う際は、レンジクラスだけでなく、レンジクラスのすべての子孫を含みます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>When is it important to have mappings?</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222052Z" creationid="miura" creationdate="20261214T222052Z">
+        <seg>マッピングを持つことが重要なのはいつですか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -13922,6 +14009,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>mappings allow advanced users to reason over your model.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222118Z" creationid="miura" creationdate="20261214T222118Z">
+        <seg>マッピングは、高度なユーザーがモデルを推論できるようにします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>mappings can provide links to other documentation sources for your model, allowing expertise to be shared between projects and not duplicated</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222117Z" creationid="miura" creationdate="20261214T222117Z">
+        <seg>マッピングはモデルの他のドキュメントソースへのリンクを提供し、プロジェクト間で専門知識を共有し、重複しないようにします</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>markdown | mermaid</seg>
       </tuv>
@@ -14251,6 +14356,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>they make your data and your schema more FAIR (Findable, Accessible, Reusable, and Interoperable)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222112Z" creationid="miura" creationdate="20261214T222112Z">
+        <seg>それらはあなたのデータとスキーマをより公平(見つけやすく、アクセス可能で、再利用可能で、相互運用可能)にします。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>use OWL reasoning over schemas and data (with the caveat that OWL uses *Open World* reasoning)</seg>
       </tuv>
@@ -14345,6 +14459,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010529Z" creationid="miura" creationdate="20261212T010529Z">
         <seg>`semweb_context` からの標準的なセマンティックウェブプレフィックスのインポートを追加しました</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>when people use data that conforms to your model, and integrated with data that conforms to another model, they can use mappings between models to help automate data harmonization.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222115Z" creationid="miura" creationdate="20261214T222115Z">
+        <seg>人々があなたのモデルに準拠したデータを使用し、別のモデルに準拠したデータと統合することで、モデル間のマッピングを利用してデータの調和を自動化できます。</seg>
       </tuv>
     </tu>
     <tu>
