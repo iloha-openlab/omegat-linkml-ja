@@ -896,10 +896,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;mixins&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T140638Z" creationid="miura" creationdate="20261214T140638Z">
+        <seg>&lt;a0&gt;mixins&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;schemasheets&lt;/a0&gt; is a tool that allows schemas to be edited as google sheets or excel files.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T150751Z" creationid="miura" creationdate="20261213T150751Z">
         <seg>&lt;a0&gt;schemasheets&lt;/a0&gt;は、スキーマをGoogleスプレッドシートやExcelファイルとして編集できるツールです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;traits&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T140641Z" creationid="miura" creationdate="20261214T140641Z">
+        <seg>&lt;a0&gt;traits&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -2140,6 +2156,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Classes &lt;i0&gt;should&lt;/i0&gt; have a single inheritance backbone, with `is_a` representing the "main" parent.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T140633Z" creationid="miura" creationdate="20261214T140633Z">
+        <seg>クラスは単一の継承バックボーンを持つ&lt;i0&gt;べき&lt;/i0&gt;で、その `is_a`は「メイン」親を表します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Classes can be arranged in [inheritance hierarchies](../schemas/inheritance.md)</seg>
@@ -3258,6 +3282,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004331Z" creationid="miura" creationdate="20261212T004331Z">
         <seg>この行動規範に関するよくある質問への回答については、https://www.contributor-covenant.org/faq をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For background, see the Wikipedia article on &lt;a0&gt;composition over inheritance&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T140700Z" creationid="miura" creationdate="20261214T140700Z">
+        <seg>背景については、&lt;a0&gt;継承よりもコンポジション&lt;/a0&gt;に関するウィキペディアの記事を参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8560,6 +8592,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The &lt;a0&gt;attributes&lt;/a0&gt; metamodel slot is really just a convenient shorthand for being able to declare slots "inline".</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T140719Z" creationid="miura" creationdate="20261214T140719Z">
+        <seg>&lt;a0&gt;attributes&lt;/a0&gt;メタモデルスロットは、スロットを「インライン」で宣言するための便利な略称に過ぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The &lt;a0&gt;linkml-model&lt;/a0&gt; repository (metamodel/schema) uses CC0</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T143206Z" creationid="miura" creationdate="20261213T143206Z">
@@ -12917,6 +12957,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151552Z" creationid="miura" creationdate="20261212T151552Z">
         <seg>任意の数の*mixin*親を、[mixins](https://w3id.org/linkml/mixins)スロットを使って宣言します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>any number of &lt;i0&gt;mixin&lt;/i0&gt; parents, declared using the &lt;a1&gt;mixins&lt;/a1&gt; slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T140606Z" creationid="miura" creationdate="20261214T140606Z">
+        <seg>任意の数の*mixin*親を、&lt;i0&gt;mixins&lt;/i0&gt;スロットを使って宣言します</seg>
       </tuv>
     </tu>
     <tu>
