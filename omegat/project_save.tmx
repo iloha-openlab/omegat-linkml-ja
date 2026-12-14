@@ -911,6 +911,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;inlining&lt;/a0&gt;, which determines how relationships are serialized in formats like JSON</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222316Z" creationid="miura" creationdate="20261214T222316Z">
+        <seg>&lt;a0&gt;インライン化&lt;/a0&gt;は、JSON のような形式でリレーションシップをどのようにシリアライズするかを決定します</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;a0&gt;linkml-model&lt;/a0&gt;</seg>
       </tuv>
@@ -940,6 +949,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221030Z" creationid="miura" creationdate="20261214T221030Z">
         <seg>&lt;a0&gt;none_of&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;range&lt;/a0&gt; constraints, which can refer to classes</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222303Z" creationid="miura" creationdate="20261214T222303Z">
+        <seg>クラスを参照できる&lt;a0&gt;範囲&lt;/a0&gt;制約</seg>
       </tuv>
     </tu>
     <tu>
@@ -1964,6 +1982,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Below is an example where we "pun" the name of a class and a slot, replicating a common OWL punning scenario where the entity serves both as a class and a property.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222540Z" creationid="miura" creationdate="20261214T222450Z">
+        <seg>以下は、クラス名とスロットの名前を「Pun」する例であり、エンティティがクラスであると同時にプロパティとしても機能する一般的なOWLのPunningのシナリオを再現しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Bioregistry is used commonly in the life sciences, but it is not restricted to this domain.</seg>
@@ -2151,6 +2177,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012516Z" creationid="miura" creationdate="20261213T012516Z">
         <seg>正則表現を使って値を制約できますか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Can LinkML handle punning?</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222334Z" creationid="miura" creationdate="20261214T222334Z">
+        <seg>LinkMLはpunning処理は可能ですか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -2754,6 +2788,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015156Z" creationid="miura" creationdate="20261212T015156Z">
         <seg>セマンティックな相互運用性の実証</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Depending on the answer, LinkML has different modeling constructs to help you, including:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222258Z" creationid="miura" creationdate="20261214T222258Z">
+        <seg>回答に応じて、LinkMLにはさまざまなモデリング構成要素があります。例えば:</seg>
       </tuv>
     </tu>
     <tu>
@@ -3420,6 +3463,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>For example, for a simple database of material samples (biosamples, geosamples, etc), each sample may be considered a standalone entity described with an identifier and various properties.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222240Z" creationid="miura" creationdate="20261214T222240Z">
+        <seg>例えば、単純な材料サンプル(バイオサンプル、ジオサンプルなど)のデータベースでは、各サンプルは識別子やさまざまな特性で記述された独立した存在とみなすことができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>For example, if we wanted to model a DNA sequence variant type as being a fixed set of terms from SO:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011158Z" creationid="miura" creationdate="20261213T011158Z">
@@ -3589,6 +3641,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151459Z" creationid="miura" creationdate="20261212T151459Z">
         <seg>Python生成では、データクラスの代わりにpydanticを使ってもいいですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>For some use cases, objects described using LinkML can stand in isolation, and do not need to be related.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222234Z" creationid="miura" creationdate="20261214T222234Z">
+        <seg>一部のユースケースでは、LinkMLで記述されたオブジェクトは単独で扱うことができ、関連している必要はありません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4369,6 +4430,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Here there are a number of modeling questions that you will need to answer:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222244Z" creationid="miura" creationdate="20261214T222244Z">
+        <seg>ここに、答えなければならないモデリングに関するいくつかの質問があります:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Here we have a fairly generic class `Relationship` that holds a relationship a person can hold to another entity such as another person or an organization.</seg>
@@ -4530,6 +4600,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>How do I represent relationships in LinkML?</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222229Z" creationid="miura" creationdate="20261214T222229Z">
+        <seg>LinkMLで関係を表現するにはどうすればいいですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>How do I request a feature or report a bug?</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151451Z" creationid="miura" creationdate="20261212T151451Z">
@@ -4661,6 +4740,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>However, more often then not, your objects need to be inter-related.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222242Z" creationid="miura" creationdate="20261214T222242Z">
+        <seg>しかし、多くの場合、オブジェクト同士が相互に関連している必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>However, note that this uses an older version of the templates.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012222Z" creationid="miura" creationdate="20261212T012222Z">
@@ -4706,6 +4794,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>However, this can lead to ambiguities if not handled carefully.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222414Z" creationid="miura" creationdate="20261214T222414Z">
+        <seg>しかし、慎重に扱わないと曖昧さが生じることがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>However, this does not work so well if you want to constrain something to a very large vocabulary - for example, any job code from an occupation ontology, any body part from an anatomical ontology.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011853Z" creationid="miura" creationdate="20261213T011853Z">
@@ -4737,6 +4834,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012503Z" creationid="miura" creationdate="20261213T012503Z">
         <seg>しかし、正規表現に一致するが、他の方法で無効なCURIE(例:廃止されたオントロジー用語)を検証することは、現在サポートされていません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>However, we can simulate this behavior by using the same name for both classes and slots, with the understanding that this might introduce ambiguity.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222454Z" creationid="miura" creationdate="20261214T222447Z">
+        <seg>しかし、クラスとスロットの両方に同じ名前を使うことでこの挙動をシミュレートできますが、その場合は曖昧さが生じる可能性があることを理解しなければなりません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5129,6 +5234,22 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065657Z" creationid="miura" creationdate="20261211T065657Z">
         <seg>LinkMLでは、`tree_root`スロットを使用して、あるクラスをツリー構造のルートとして指定します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In LinkML, there is no explicit support for punning.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222426Z" creationid="miura" creationdate="20261214T222426Z">
+        <seg>LinkMLには、Punningに対する明示的なサポートはありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In OWL, punning refers to the practice of using the same entity name in different roles—sometimes as a class and sometimes as an individual.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222404Z" creationid="miura" creationdate="20261214T222404Z">
+        <seg>OWLにおけるpunningとは、同じ組織名を異なる役割で使う行為を指します—時にはクラスとして、時には個人として使われることもあります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7227,6 +7348,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Other more advanced constructs are also possible to allow you to treat relationships as first-class entities.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222318Z" creationid="miura" creationdate="20261214T222318Z">
+        <seg>関係をファーストクラスのエンティティとして扱うことを可能にする、より高度な構成要素も可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Other strategies include</seg>
@@ -7752,6 +7882,22 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003918Z" creationid="miura" creationdate="20261212T003918Z">
         <seg>明示的な許可なしに、住所やメールアドレスなどの他人の個人情報を公開すること</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Punning in LinkML</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222418Z" creationid="miura" creationdate="20261214T222418Z">
+        <seg>LinkMLでのPunning</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Punning in OWL</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222341Z" creationid="miura" creationdate="20261214T222341Z">
+        <seg>OWLにおけるpunning</seg>
       </tuv>
     </tu>
     <tu>
@@ -9941,6 +10087,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Thinking about mappings will help you think about how your modeling relates to the modeling done by others as part of other databases or standards.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222224Z" creationid="miura" creationdate="20261214T222224Z">
+        <seg>マッピングについて考えることで、自分のモデリングが他のデータベースや標準の一部として他の人によって行っているモデリングとどう関連しているかを考える助けになります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>This Code of Conduct applies both within project spaces and in public spaces when an individual is representing the project or its community.</seg>
@@ -10046,6 +10201,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065936Z" creationid="miura" creationdate="20261211T065936Z">
         <seg>これは、必ずしも私たちのドメインにおける「現実世界」のエンティティを反映しているわけではなく、単にデータを格納するための便利な容器に過ぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This flexibility allows an entity to be treated as both a class (concept) and an individual (instance), depending on the context in which it is used.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222411Z" creationid="miura" creationdate="20261214T222411Z">
+        <seg>この柔軟性により、使用される文脈に応じて、エンティティをクラス(概念)と個人(インスタンス)の両方として扱うことが可能です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -13469,6 +13633,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>are the related objects somehow "external", or are they within my dataset -- and if so, should this be enforced</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222253Z" creationid="miura" creationdate="20261214T222253Z">
+        <seg>関連するオブジェクトは何らかの形で「外部」なのか、それとも私のデータセット内に含まれているのか――もしそうなら、これを強制すべきでしょうか</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>bad-data.yaml:</seg>
       </tuv>
@@ -13491,6 +13664,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132030Z" creationid="miura" creationdate="20261212T132030Z">
         <seg>バグ修正とコード寄稿</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>can my objects be related in different ways, or is there a uniform relationship type</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222248Z" creationid="miura" creationdate="20261214T222248Z">
+        <seg>オブジェクト同士は異なる関係を持つことができますか、それとも一様な関係タイプがあるのでしょうか</seg>
       </tuv>
     </tu>
     <tu>
@@ -13639,6 +13821,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011117Z" creationid="miura" creationdate="20261213T011117Z">
         <seg>スキーマ内で固定された用語セットをあらかじめ定義する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>do I need to store information/metadata about the relationship itself?</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222251Z" creationid="miura" creationdate="20261214T222251Z">
+        <seg>関係自体についての情報やメタデータを保存する必要がありますか?</seg>
       </tuv>
     </tu>
     <tu>
@@ -14274,6 +14465,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010343Z" creationid="miura" creationdate="20261212T010343Z">
         <seg>`linkml-validator` は、JSON Schema バリデータを使用する前にまず内部変換を行い、その段階で一部のエラーが検出される場合があります</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>the ability to assign a slot as an &lt;a0&gt;identifier&lt;/a0&gt;, allowing other objects to link to it</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261214T222307Z" creationid="miura" creationdate="20261214T222307Z">
+        <seg>スロットを&lt;a0&gt;識別子&lt;/a0&gt;として割り当て、他のオブジェクトがそれにリンクできるようにする機能</seg>
       </tuv>
     </tu>
     <tu>
