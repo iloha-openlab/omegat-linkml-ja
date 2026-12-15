@@ -1306,6 +1306,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;At least three substantive reviews&lt;/b0&gt; of other contributors' PRs anywhere in the LinkML repo — they do not have to be in the area you are requesting codeownership of.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135522Z" creationid="miura" creationdate="20261215T135522Z">
+        <seg>LinkMLリポジトリ内のどこかで、他の貢献者のPRについて&lt;b0&gt;少なくとも3つの実質的なレビューが必要です&lt;/b0&gt;—コードオーナーシップを申請している領域である必要はありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;b0&gt;Clock start.&lt;/b0&gt; The month starts when review is formally requested — typically when the PR is opened in a non-draft state, or when it is moved out of draft and a CODEOWNER is auto-requested as reviewer.</seg>
       </tuv>
@@ -2382,6 +2391,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>At least one non-trivial feature, bugfix, or refactor that required understanding the area's internals</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135508Z" creationid="miura" creationdate="20261215T135508Z">
+        <seg>少なくとも1つの非自明な機能、バグ修正、またはリファクタリングが必要で、その領域の内部構造を理解する必要がありました</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>At these meetings we host tutorials on new features and have presentations from our community members about their LinkML usage.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015133Z" creationid="miura" creationdate="20261212T015133Z">
@@ -2602,6 +2620,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221532Z" creationid="miura" creationdate="20261214T221532Z">
         <seg>バイオレジストリは生命科学分野で一般的に使われますが、この分野に限定されるわけではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Both numbers matter: six PRs in two weeks is not enough, and two PRs over six months is not enough.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135453Z" creationid="miura" creationdate="20261215T135453Z">
+        <seg>両方の数字が重要です。2週間で6回の自己ベストでは不十分で、6か月で2回の自己ベストでは不十分です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4490,6 +4517,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004023Z" creationid="miura" creationdate="20261212T004023Z">
         <seg>具体的な執行方針の詳細については、別途掲載される場合があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Further indicators:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135456Z" creationid="miura" creationdate="20261215T135456Z">
+        <seg>さらなる指標:</seg>
       </tuv>
     </tu>
     <tu>
@@ -8527,6 +8563,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>PRs spread across the period rather than concentrated in a short window</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135503Z" creationid="miura" creationdate="20261215T135503Z">
+        <seg>PRは短期間の一時的な集中ではなく、期間全体に分散しました</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Package name where relevant for generated class files</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031456Z" creationid="miura" creationdate="20261212T031456Z">
@@ -9974,6 +10019,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Some generators have effectively a single active developer, so requiring reviews specifically in that area would be a catch-22.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135606Z" creationid="miura" creationdate="20261215T135606Z">
+        <seg>一部のジェネレータは実質的に単一のアクティブなデベロッパーしか持っていないため、その分野のレビューを義務付けるのはジレンマになります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Some language features may be unsupported in some toolchains.</seg>
@@ -10595,8 +10648,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv lang="en">
         <seg>The baseline expectation is &lt;b1&gt;at least six merged PRs in the area, spanning at least six months&lt;/b1&gt; — a burst of ten PRs in a single week, however high in quality, does not by itself demonstrate the long-term familiarity that codeownership requires.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261215T135345Z" creationid="miura" creationdate="20261215T135345Z">
-        <seg>管理する領域のPRは、レビュー依頼からおよそ&lt;b0&gt;2週間**以内に実質的なレビューを受け取れることが、慣習的に期待されています。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135414Z" creationid="miura" creationdate="20261215T135345Z">
+        <seg>管理する領域のPRは、レビュー依頼からおよそ&lt;b1&gt;2週間&lt;/b1&gt;以内に実質的なレビューを受け取れることが、慣習的に期待されています。</seg>
       </tuv>
     </tu>
     <tu>
