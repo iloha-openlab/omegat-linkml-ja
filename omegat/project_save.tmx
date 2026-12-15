@@ -32,6 +32,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>(note that all files are available in the &lt;a0&gt;examples/tutorial&lt;/a0&gt; folder of this repository)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115701Z" creationid="miura" creationdate="20261215T115701Z">
+        <seg>(すべてのファイルはこのリポジトリの&lt;a0&gt;examples/tutorial&lt;/a0&gt;フォルダーにあります)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>(note that all files are available in the [examples/tutorial](https://github.com/linkml/linkml/tree/main/examples/tutorial) folder of this repository)</seg>
@@ -920,10 +928,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Mermaid&lt;/a0&gt; diagrams via `gen-erdiagram`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115905Z" creationid="miura" creationdate="20261215T115905Z">
+        <seg>`gen-erdiagram` による &lt;a0&gt;Mermaid&lt;/a0&gt; 図</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;NMDC docs&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T113008Z" creationid="miura" creationdate="20261215T113008Z">
         <seg>&lt;a0&gt;NMDC docs&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;PlantUML&lt;/a0&gt; diagrams via `gen-plantuml`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115920Z" creationid="miura" creationdate="20261215T115920Z">
+        <seg>`gen-plantuml`による&lt;a0&gt;PlantUML&lt;/a0&gt; 図</seg>
       </tuv>
     </tu>
     <tu>
@@ -5482,6 +5506,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>In &lt;a0&gt;Working with Data&lt;/a0&gt; we will learn how to express such data in TSV format.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115822Z" creationid="miura" creationdate="20261215T115822Z">
+        <seg>&lt;a0&gt;データの取り扱い&lt;/a0&gt; では、このようなデータをTSV形式で表現する方法について学びます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>In LinkML</seg>
@@ -5617,6 +5649,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065518Z" creationid="miura" creationdate="20261211T065518Z">
         <seg>実際には、データには通常、複数のインスタンスが含まれます。例えば、人物の「リスト」を記述したい場合などがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In practice our data will typically contain multiple instances, for example we might want to describe a &lt;i0&gt;list&lt;/i0&gt; of persons (people).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115742Z" creationid="miura" creationdate="20261215T115742Z">
+        <seg>実際には、データには通常、複数のインスタンスが含まれます。例えば、人物の&lt;i0&gt;リスト&lt;/i0&gt;を記述したい場合などがあります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7778,6 +7818,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055956Z" creationid="miura" creationdate="20261211T055956Z">
         <seg>最初のスキーマは、単一の*クラス*「Person」と複数の*スロット*で構成されています:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Our first schema consists of a single &lt;i0&gt;class&lt;/i0&gt; `Person`, with a number of &lt;i1&gt;slots&lt;/i1&gt;:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115642Z" creationid="miura" creationdate="20261215T115642Z">
+        <seg>最初のスキーマは、単一の&lt;i0&gt;クラス&lt;/i0&gt;`Person`と複数の&lt;i1&gt;スロット&lt;/i1&gt;で構成されています:</seg>
       </tuv>
     </tu>
     <tu>
@@ -10030,6 +10078,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>The file will contain an &lt;i0&gt;instance&lt;/i0&gt; of the class we defined in our `personinfo.yaml` schema:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115726Z" creationid="miura" creationdate="20261215T115726Z">
+        <seg>ファイルには、`personinfo.yaml` スキーマで定義したクラスの &lt;i0&gt;インスタンス&lt;/i0&gt; が含まれます:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>The first says that the phone number of the first entry in the persons list (`/persons/0/phone`) doesn’t conform to the regular expression syntax we stated.</seg>
@@ -11661,6 +11717,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065826Z" creationid="miura" creationdate="20261211T065826Z">
         <seg>ここでは、`persons` という**インデックススロット**を持つ YAML/JSON 辞書として構成することにしました：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>We choose to structure this as a YAML/JSON dictionary, with an &lt;b0&gt;index slot&lt;/b0&gt; called `persons`:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115759Z" creationid="miura" creationdate="20261215T115759Z">
+        <seg>ここでは、`persons` という&lt;b0&gt;インデックススロット&lt;/b0&gt;を持つ YAML/JSON 辞書として構成することにしました：</seg>
       </tuv>
     </tu>
     <tu>
@@ -14611,6 +14675,23 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>it is &lt;i0&gt;inlined&lt;/i0&gt; - i.e. the values are nested underneath the container</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115835Z" creationid="miura" creationdate="20261215T115835Z">
+        <seg>これは&lt;i0&gt;インライン&lt;/i0&gt;で、つまり値がコンテナの下に入れ子になっている状態です</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM: auto</prop>
+      <tuv lang="en">
+        <seg>it is &lt;i0&gt;multivalued&lt;/i0&gt; - i.e. it holds a list</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115807Z" creationid="miura" creationdate="20261215T115807Z">
+        <seg>[参考] これは*マルチバリュー*、つまりリストを保持しています</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>it is a relatively small number of terms</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011844Z" creationid="miura" creationdate="20261213T011844Z">
@@ -14963,6 +15044,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T070026Z" creationid="miura" creationdate="20261211T070026Z">
         <seg>*range* は Person であり、つまりデータ内の期待値は persons (people) です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>the &lt;i0&gt;range&lt;/i0&gt; is Person - i.e. the expected values in the data are persons (people)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115849Z" creationid="miura" creationdate="20261215T115849Z">
+        <seg>&lt;i0&gt;range&lt;/i0&gt; は Person であり、つまりデータ内の期待値は persons (people) です。</seg>
       </tuv>
     </tu>
     <tu>
