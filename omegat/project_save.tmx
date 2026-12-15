@@ -2315,6 +2315,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Classes can be arranged in &lt;a0&gt;inheritance hierarchies&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112412Z" creationid="miura" creationdate="20261215T112412Z">
+        <seg>クラスは&lt;a0&gt;継承階層&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Classes can be arranged in [inheritance hierarchies](../schemas/inheritance.md)</seg>
@@ -2560,6 +2568,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130523Z" creationid="miura" creationdate="20261212T130523Z">
         <seg>Cory Levinson</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Create &lt;a0&gt;data models&lt;/a0&gt; that are independent of a database technology</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112547Z" creationid="miura" creationdate="20261215T112547Z">
+        <seg>データベース技術に依存しない&lt;a0&gt;データモデル&lt;/a0&gt;を作成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -7930,6 +7946,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Powerful yet easy to use &lt;a0&gt;Semantic enumerations&lt;/a0&gt; that can optionally be backed by ontologies</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112531Z" creationid="miura" creationdate="20261215T112531Z">
+        <seg>強力でありながら使いやすい&lt;a0&gt;セマンティック列挙&lt;/a0&gt;で、必要に応じてオントロジーによって裏付けられることも可能です</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Powerful yet easy to use [Semantic enumerations](../schemas/enums.md) that can optionally be backed by ontologies</seg>
@@ -8590,6 +8614,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T142858Z" creationid="miura" creationdate="20261213T142858Z">
         <seg>LinkML コミュニティに参加する方法については、&lt;a0&gt;Get Involved&gt;/a0&gt; を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See &lt;a0&gt;PersonSchema&lt;/a0&gt; for the complete example</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112358Z" creationid="miura" creationdate="20261215T112358Z">
+        <seg>完全な例については &lt;a0&gt;PersonSchema&lt;/a0&gt; を参照してください</seg>
       </tuv>
     </tu>
     <tu>
