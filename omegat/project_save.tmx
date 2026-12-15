@@ -879,6 +879,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;AI Covenant&lt;/a0&gt; - Community norms for responsible AI use in contributions</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121313Z" creationid="miura" creationdate="20261215T121313Z">
+        <seg>AI支援による貢献に関するコミュニティの規範については、&lt;a0&gt;AI契約&lt;/a0&gt;をご確認ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;a0&gt;Apache Jena&lt;/a0&gt;</seg>
       </tuv>
@@ -1084,6 +1093,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T140646Z" creationid="miura" creationdate="20261213T140646Z">
         <seg>&lt;a0&gt;gen-csv&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;https://github.com/linkml/linkml-registry/blob/main/linkml_registry.yaml&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121221Z" creationid="miura" creationdate="20261215T121221Z">
+        <seg>&lt;a0&gt;https://github.com/linkml/linkml-registry/blob/main/linkml_registry.yaml&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -9871,6 +9888,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The &lt;a0&gt;`.github/CODEOWNERS`&lt;/a0&gt; file is how we route PRs to the people who actually maintain each area.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121332Z" creationid="miura" creationdate="20261215T121332Z">
+        <seg>&lt;a0&gt;`.github/CODEOWNERS`&lt;/a0&gt; ファイルは、プルリクエストを各領域を実際にメンテナンスしている担当者に振り分けるための仕組みです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The &lt;a0&gt;alias&lt;/a0&gt; construct from the metamodel is an element that can be asserted on slot definitions in the schema.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221957Z" creationid="miura" creationdate="20261214T221957Z">
@@ -9899,6 +9924,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T143206Z" creationid="miura" creationdate="20261213T143206Z">
         <seg>&lt;a0&gt;linkml-model&lt;/a0&gt; リポジトリ(メタモデル/スキーマ)は CC0 を使用しています</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The &lt;a0&gt;linkml/linkml-model-template&lt;/a0&gt; utility will allow you to set up a whole GitHub repository, with a Makefile that can be used to regenerate all downstream products.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121153Z" creationid="miura" creationdate="20261215T121153Z">
+        <seg>&lt;a0&gt;linkml/linkml-model-template&lt;/a0&gt; ユーティリティを使うと、すべての下流製品を再生成できる Makefile を含む GitHub リポジトリ全体を構築できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10932,6 +10965,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>This Code of Conduct is adapted from the &lt;a0&gt;Contributor Covenant&lt;/a0&gt;, version 1.4, available at https://www.contributor-covenant.org/version/1/4/code-of-conduct.html</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121304Z" creationid="miura" creationdate="20261215T121304Z">
+        <seg>本行動規範は、https://www.contributor-covenant.org/version/1/4/code-of-conduct.html で公開されている&lt;a0&gt;Contributor Covenant&lt;/a0&gt; バージョン1.4を基に作成されたものです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>This Code of Conduct is adapted from the [Contributor Covenant][homepage], version 1.4, available at https://www.contributor-covenant.org/version/1/4/code-of-conduct.html</seg>
@@ -11389,6 +11430,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>To do this, make a GitHub Pull Request (PR) on the main &lt;a0&gt;linkml-registry&lt;/a0&gt; metadata file, which is here:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121213Z" creationid="miura" creationdate="20261215T121213Z">
+        <seg>これを行うには、メインの&lt;a0&gt;linkml-registry&lt;/a0&gt;メタデータファイル(こちら)にGitHubプルリクエスト(PR)を作成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>To do this, make a GitHub Pull Request (PR) on the main [linkml-registry](https://linkml.io/linkml-registry/) metadata file, which is here:</seg>
@@ -11701,6 +11750,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121817Z" creationid="miura" creationdate="20261212T121817Z">
         <seg>オプションのプリミティブにはポインタータイプを使い、Omitemptyはゼロでしかトリガーしません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Use the &lt;a0&gt;gen-sqltables&lt;/a0&gt; command to make a SQL schema:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121238Z" creationid="miura" creationdate="20261215T121238Z">
+        <seg>&lt;a0&gt;gen-sqltables&lt;/a0&gt; コマンドを使用して SQL スキーマを作成します:</seg>
       </tuv>
     </tu>
     <tu>
