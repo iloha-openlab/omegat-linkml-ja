@@ -930,6 +930,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Contributor Hierarchy&lt;/a0&gt; — the four-tier structure and ascent process</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222731Z" creationid="miura" creationdate="20261215T222703Z">
+        <seg>&lt;a0&gt;貢献者の階層&lt;/a0&gt; — 4層構造と昇進プロセス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;DataHarmonizer&lt;/a0&gt; is an ontology-based curation tool that is being adapted to LinkML</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T115509Z" creationid="miura" creationdate="20261215T115509Z">
@@ -942,6 +950,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120857Z" creationid="miura" creationdate="20261215T120857Z">
         <seg>&lt;a0&gt;Enum Definition&lt;/a0&gt; クラス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Generator and Validator Governance&lt;/a0&gt; — contributor history used to seed per-generator ownership groups</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222808Z" creationid="miura" creationdate="20261215T222710Z">
+        <seg>&lt;a0&gt;ジェネレーターおよびバリデーターのガバナンス&lt;/a0&gt; —ジェネレータごとのオーナーシップグループをシードするための貢献者履歴</seg>
       </tuv>
     </tu>
     <tu>
@@ -2157,6 +2173,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>All edits to `CODEOWNERS` go through a PR.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222634Z" creationid="miura" creationdate="20261215T222634Z">
+        <seg>`CODEOWNERS`へのすべての編集はPRを経ます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>All presenters share our open science philosophy, and every talk links to an openly accessible project.</seg>
@@ -3172,6 +3196,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Contribution Guidelines</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222817Z" creationid="miura" creationdate="20261215T222817Z">
+        <seg>貢献ガイドライン</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Controlled vocabularies, persistent identifiers, and typed relationships connect artifacts into a navigable scientific resource network.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131616Z" creationid="miura" creationdate="20261212T131616Z">
@@ -3623,6 +3656,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Development Environment Setup</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222835Z" creationid="miura" creationdate="20261215T222835Z">
+        <seg>開発環境のセットアップ</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Dialect or 'flavor' of Markdown used.</seg>
       </tuv>
@@ -3726,6 +3768,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131613Z" creationid="miura" creationdate="20261212T131613Z">
         <seg>各カードは、検証済みの構造化データと人間が読みやすい文脈を組み合わせ、自動処理と理解を可能にします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Editing the CODEOWNERS file</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222618Z" creationid="miura" creationdate="20261215T222618Z">
+        <seg>CODEOWNERS ファイルの編集</seg>
       </tuv>
     </tu>
     <tu>
@@ -4424,6 +4475,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132045Z" creationid="miura" creationdate="20261212T132045Z">
         <seg>新規発行の際には、[main linkml リポジトリ](https://github.com/linkml/linkml/issues)をご利用ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For general info about how to contribute to LinkML, please see &lt;a0&gt;FAQ: Contributing&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222834Z" creationid="miura" creationdate="20261215T222834Z">
+        <seg>LinkMLへの貢献方法に関する一般的な情報については、&lt;a0&gt;FAQ:貢献&lt;/a0&gt;をご覧ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5189,6 +5248,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011454Z" creationid="miura" creationdate="20261212T011454Z">
         <seg>GitHubガイド</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>GitHub docs on &lt;a0&gt;CODEOWNERS syntax&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222814Z" creationid="miura" creationdate="20261215T222814Z">
+        <seg>&lt;a0&gt;CODEOWNERS 構文&lt;/a0&gt;に関する GitHub ドキュメント</seg>
       </tuv>
     </tu>
     <tu>
@@ -6094,6 +6162,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>If you have not used uv before refer to the &lt;a2&gt;uv documentation&lt;/a2&gt; for installation instructions.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222851Z" creationid="miura" creationdate="20261215T222851Z">
+        <seg>UVを使ったことがない場合は、&lt;a2&gt;UVのドキュメント&lt;/a2&gt;でインストール手順を確認してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>If you need support from the core developer team, please reach out to us via Slack (find the sign up link [here](https://linkml.io/linkml/get-involved/index.html)) or make a ticket in the [LinkML repo](https://github.com/linkml/linkml/).&lt;br&gt; &lt;br&gt; Monthly LinkML Office hours are a time every month where Core LinkML developers will be available for LinkML community users to pop in to ask questions, get feedback, or support for their LinkML projects.</seg>
@@ -6873,6 +6949,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Keep the file sorted and grouped by area, with comments explaining each block.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222651Z" creationid="miura" creationdate="20261215T222651Z">
+        <seg>ファイルをエリアごとに整理・グループ化し、各ブロックについて説明するコメントをつけて管理してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Keys</seg>
       </tuv>
@@ -7340,6 +7425,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T054514Z" creationid="miura" creationdate="20261211T054514Z">
         <seg>LinkMLは、セマンティックなRDFベースのフレームワークだけでなく、JSONのように開発者にとってより馴染みのあるフレームワークなど、他のフレームワークと調和して動作するよう設計されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>LinkML is developed with &lt;a0&gt;Python&lt;/a0&gt; and uses &lt;a1&gt;uv&lt;/a1&gt; for dependency management and packaging.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222838Z" creationid="miura" creationdate="20261215T222838Z">
+        <seg>LinkMLは&lt;a0&gt;Python&lt;/a0&gt;で開発され、依存関係管理とパッケージングに&lt;a1&gt;UV&lt;/a1&gt;を使用しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8771,6 +8865,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>PRs to `CODEOWNERS` themselves are owned by the core team and admins (this is itself encoded in the file).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222648Z" creationid="miura" creationdate="20261215T222648Z">
+        <seg>`CODEOWNER`本人へのPRはコアチームと管理者が所有しています(これ自体がファイル内に符号化されています)。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Package name where relevant for generated class files</seg>
@@ -9306,6 +9408,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Readability matters — this file is documentation as much as it is configuration.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222654Z" creationid="miura" creationdate="20261215T222654Z">
+        <seg>可読性は重要です — このファイルは設定であると同時にドキュメントでもあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Recent developments in DataHarmonizer</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130811Z" creationid="miura" creationdate="20261212T130811Z">
@@ -9389,6 +9500,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004334Z" creationid="miura" creationdate="20261212T004334Z">
         <seg>関連する方針</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Related documents</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222656Z" creationid="miura" creationdate="20261215T222656Z">
+        <seg>関連文書</seg>
       </tuv>
     </tu>
     <tu>
@@ -13076,6 +13196,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010532Z" creationid="miura" creationdate="20261212T010532Z">
         <seg>このスキーマを、データレコードのコレクションとともに使用します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>We will write this down properly when we have to.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222614Z" creationid="miura" creationdate="20261215T222614Z">
+        <seg>必要なときにはちゃんと書き留めておきます。</seg>
       </tuv>
     </tu>
     <tu>
