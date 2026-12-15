@@ -3153,6 +3153,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Example schemas: [ &lt;a0&gt;PersonInfo&lt;/a0&gt; | &lt;a1&gt;Biolink&lt;/a1&gt; | &lt;a2&gt;LinkML&lt;/a2&gt; | &lt;a3&gt;SSSOM&lt;/a3&gt; ]</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112232Z" creationid="miura" creationdate="20261215T112232Z">
+        <seg>スイーマの例: [ &lt;a0&gt;PersonInfo&lt;/a0&gt; | &lt;a1&gt;Biolink&lt;/a1&gt; | &lt;a2&gt;LinkML&lt;/a2&gt; | &lt;a3&gt;SSSOM&lt;/a3&gt; ]</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Example schemas: [ [PersonInfo](https://github.com/linkml/linkml/blob/main/examples/PersonSchema/personinfo.yaml) | [Biolink](https://github.com/biolink/biolink-model/blob/master/biolink-model.yaml) | [LinkML](https://github.com/linkml/linkml-model/blob/main/linkml_model/model/schema/meta.yaml) | [SSSOM](https://github.com/mapping-commons/sssom/blob/master/src/sssom_schema/schema/sssom_schema.yaml) ]</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065105Z" creationid="miura" creationdate="20261211T065105Z">
@@ -6459,6 +6467,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T054543Z" creationid="miura" creationdate="20261211T054543Z">
         <seg>LinkMLモデルは**クラス**と**スロット**というコアコンセプトを中心に構成されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>LinkML models are organized around the core concepts of &lt;b0&gt;Classes&lt;/b0&gt; and &lt;b1&gt;Slots&lt;/b1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112319Z" creationid="miura" creationdate="20261215T112319Z">
+        <seg>LinkMLモデルは&lt;b0&gt;クラス&lt;/b0&gt;と&lt;b1&gt;スロット&lt;/b1&gt;というコアコンセプトを中心に構成されています。</seg>
       </tuv>
     </tu>
     <tu>
