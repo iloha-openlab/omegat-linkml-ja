@@ -4399,6 +4399,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>For example, if your test is related to one of the LinkML generators, then you would create it under the `tests/test_generators/` subfolder.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222942Z" creationid="miura" creationdate="20261215T222942Z">
+        <seg>例えば、テストがLinkMLジェネレーターのいずれかに関連している場合は、`tests/test_generators/` サブフォルダ内で作成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>For example, in the case of an SRA deposition, information on what sample was being sequenced would be considered ‘metadata’, and specific sequence reads would be considered ‘data’.</seg>
@@ -4432,6 +4440,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131542Z" creationid="miura" creationdate="20261212T131542Z">
         <seg>例えば、QUAREP-LiMiコンソーシアムは画像取得メタデータのモデルをXMLスキーマからLinkMLへ移行しています。Imaging-PHDプロジェクトではLinkMLを用いて永続ハードウェアディスクリプタを定義する予定です。LinkMLは次世代ファイルフォーマット(OME-NGFF、別名「OME-Zarr」)の少なくとも一部を定義する計画が進められています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For example, the `input` directory under the `tests/test_generators/` subfolder.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223016Z" creationid="miura" creationdate="20261215T223016Z">
+        <seg>例えば、`tests/test_generators/` サブフォルダ内の `input` ディレクトリです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4571,6 +4587,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012338Z" creationid="miura" creationdate="20261212T012338Z">
         <seg>そのためには、上記のようにSQLを書くか、ORMレイヤーのようにコードを使う必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For that, you need to turn your attention to the `tests/test_issues/` folder.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223047Z" creationid="miura" creationdate="20261215T223047Z">
+        <seg>そのためには `tests/test_issues/` フォルダに目を向ける必要があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6208,6 +6232,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>If you want to formalize your test case into a unit test, you should decide the scope of your test and find the subfolder that the test might best fit under.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222927Z" creationid="miura" creationdate="20261215T222927Z">
+        <seg>テストケースをユニットテストに形式化したい場合は、テストの範囲を決め、テストを最も適切に収めるサブフォルダを見つけるべきです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>If your availability is limited, say so — we can still add you, but it helps to know, and you may want a co-owner to share the load.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222012Z" creationid="miura" creationdate="20261215T222012Z">
@@ -7217,6 +7250,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130421Z" creationid="miura" creationdate="20261212T130421Z">
         <seg>LinkML マイクロスキーマ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>LinkML Testing Framework</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222855Z" creationid="miura" creationdate="20261215T222855Z">
+        <seg>LinkML テストフレームワーク</seg>
       </tuv>
     </tu>
     <tu>
@@ -8457,6 +8499,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>One of the main test schemas that most LinkML generator related unit tests use is the `kitchen_sink.yaml`.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223031Z" creationid="miura" creationdate="20261215T223031Z">
+        <seg>ほとんどのLinkMLジェネレーター関連ユニットテストで使用されている主要なテストスキーマの一つが `kitchen_sink.yaml` です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>One open source python package to do this is: &lt;a1&gt;LinkChecker&lt;/a1&gt;.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T220825Z" creationid="miura" creationdate="20261214T220825Z">
@@ -8810,6 +8860,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060103Z" creationid="miura" creationdate="20261211T060103Z">
         <seg>アウトプット:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Outside of generators, users will want to create issue specific unit tests.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223141Z" creationid="miura" creationdate="20261215T223033Z">
+        <seg>ジェネレーター以外では、ユーザーは課題ごとに回帰ユニットテストを作成したいはずです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10755,6 +10813,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>The LinkML test suite can be found in the `tests` folder.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222912Z" creationid="miura" creationdate="20261215T222912Z">
+        <seg>LinkML テストスイートは `tests` フォルダーにあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>The NIH INCLUDE project</seg>
@@ -11075,6 +11141,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003420Z" creationid="miura" creationdate="20261212T003345Z">
         <seg>現在のデフォルト設定では、JSONスキーマバリデータが使用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The current direction is to first make an issue with specific instructions to reproduce the bug under the &lt;a0&gt;issues&lt;/a0&gt; tab on the main &lt;a1&gt;linkml&lt;/a1&gt; GitHub repo.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223159Z" creationid="miura" creationdate="20261215T223159Z">
+        <seg>現在の方向性としては、まずメイン&lt;a1&gt;のlinkml&lt;/a1&gt; GitHubリポジトリの&lt;a0&gt;issues&lt;/a0&gt;タブでバグを再現するための具体的な手順付きの課題を作成することです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11462,6 +11536,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>The tests are written under specific subfolders within the main aggregated `tests/` suite.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222923Z" creationid="miura" creationdate="20261215T222923Z">
+        <seg>テストは、メインの集約された`tests/`スイート内の特定のサブフォルダに書かれています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>The top level takes its value from the document's root class.</seg>
@@ -11500,6 +11582,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Then clone the repository and install the development dependencies:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222853Z" creationid="miura" creationdate="20261215T222853Z">
+        <seg>次にリポジトリをクローンし、開発依存関係をインストールします:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Then this will translate as follows:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012650Z" creationid="miura" creationdate="20261213T012650Z">
@@ -11513,6 +11604,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261210T034628Z" creationid="miura" creationdate="20261210T034628Z">
         <seg>次に、いくつかのコマンドを試してみてください:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>There are a few model LinkML schemas within the test suite that you can use while creating your unit tests.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222945Z" creationid="miura" creationdate="20261215T222945Z">
+        <seg>テストスイート内には、ユニットテストを作成する際に使用できるいくつかのモデル LinkML スキーマがあります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -13997,6 +14097,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060211Z" creationid="miura" creationdate="20261211T060211Z">
         <seg>「検証上の問題は見つかりませんでした」というメッセージが表示されるはずです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>You will ideally find them in an `input` directory within the scoped tests folder you are looking at.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222957Z" creationid="miura" creationdate="20261215T222957Z">
+        <seg>理想的には、検討しているスコープ付きテストフォルダ内の `input` ディレクトリにあるはずです。</seg>
       </tuv>
     </tu>
     <tu>
