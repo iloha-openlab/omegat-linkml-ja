@@ -912,6 +912,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;JSON Schema Generator&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120314Z" creationid="miura" creationdate="20261215T120314Z">
+        <seg>&lt;a0&gt;JSON Schema Generator&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;LinkML Metamodel docs&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T113011Z" creationid="miura" creationdate="20261215T113011Z">
@@ -1057,6 +1065,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;maximum_value&lt;/a0&gt; slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120239Z" creationid="miura" creationdate="20261215T120239Z">
+        <seg>&lt;a0&gt;maximum_value&lt;/a0&gt; スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;minimum_value&lt;/a0&gt; slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120234Z" creationid="miura" creationdate="20261215T120234Z">
+        <seg>&lt;a0&gt;minimum_value&lt;/a0&gt; スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;mixins&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T140638Z" creationid="miura" creationdate="20261214T140638Z">
@@ -1094,6 +1118,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T115951Z" creationid="miura" creationdate="20261215T115951Z">
         <seg>&lt;a0&gt;range&lt;/a0&gt; スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;required&lt;/a0&gt; slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120228Z" creationid="miura" creationdate="20261215T120228Z">
+        <seg>&lt;a0&gt;required&lt;/a0&gt; スロット</seg>
       </tuv>
     </tu>
     <tu>
@@ -1182,6 +1214,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T151355Z" creationid="miura" creationdate="20261213T151355Z">
         <seg>&lt;i1&gt;GigaScience&lt;/i1&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;r0&gt;LinkML vs shape languages&lt;/r0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120303Z" creationid="miura" creationdate="20261215T120303Z">
+        <seg>&lt;r0&gt;LinkML vs shape languages&lt;/r0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -3545,6 +3585,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>FAQ:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120247Z" creationid="miura" creationdate="20261215T120247Z">
+        <seg>FAQ:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>FAQ: Contributing</seg>
@@ -5644,6 +5692,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010618Z" creationid="miura" creationdate="20261212T010618Z">
         <seg>どちらの場合も、値をCURIEとして提供し、CURIEをURIにマッピングする*プレフィックス*マップを含めます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In both cases, we provide the value as a CURIE, and include a &lt;i0&gt;prefixes&lt;/i0&gt; map that maps CURIEs to URIs.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120447Z" creationid="miura" creationdate="20261215T120447Z">
+        <seg>どちらの場合も、値をCURIEとして提供し、CURIEをURIにマッピングする&lt;i0&gt;プレフィックス&lt;/i0&gt;マップを含めます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10818,6 +10874,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>This is a start, but note we are still using classes and properties in our own namespace - there are existing vocabularies such as &lt;a0&gt;schema.org&lt;/a0&gt; we could be reusing here.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120432Z" creationid="miura" creationdate="20261215T120432Z">
+        <seg>これは第一歩ですが、まだ独自の名前空間内のクラスやプロパティを使用している点にご注意ください。ここでは、&lt;a0&gt;schema.org&lt;/a0&gt; などの既存の語彙を再利用することも可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>This is a start, but note we are still using classes and properties in our own namespace - there are existing vocabularies such as [schema.org](http://schema.org) we could be reusing here.</seg>
@@ -10920,6 +10984,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011937Z" creationid="miura" creationdate="20261213T011937Z">
         <seg>これはセルオントロジー内の用語[cell](http://purl.obolibrary.org/obo/CL_0000000)の任意のサブクラス(推移的で非自己)に限定されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This section demonstrates how to work with LinkML in conjunction with &lt;a0&gt;Linked Data/ RDF&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120349Z" creationid="miura" creationdate="20261215T120349Z">
+        <seg>このセクションでは、&lt;a0&gt;リンクデータ/RDF&lt;/a0&gt;と組み合わせてLinkMLを活用する方法について解説します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -15343,6 +15415,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010525Z" creationid="miura" creationdate="20261212T010525Z">
         <seg>データレコードには、ORCID ID用の*プレフィックス宣言*を含めました</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>we included a &lt;i0&gt;prefix declaration&lt;/i0&gt; for the ORCID IDs in our data records</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120405Z" creationid="miura" creationdate="20261215T120405Z">
+        <seg>データレコードには、ORCID ID用の&lt;i0&gt;プレフィックス宣言&lt;/i0&gt;を含めました</seg>
       </tuv>
     </tu>
     <tu>
