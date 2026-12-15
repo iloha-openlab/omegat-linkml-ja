@@ -872,6 +872,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Compatibility with RDF tooling&lt;/a0&gt;, without committing to an RDF stack</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112622Z" creationid="miura" creationdate="20261215T112622Z">
+        <seg>&lt;a0&gt;RDFツールとの互換性&lt;/a0&gt;、特定のRDFスタックに縛られることなく</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;all_of&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221027Z" creationid="miura" creationdate="20261214T221027Z">
@@ -2412,6 +2420,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Compilation to &lt;a0&gt;SHACL&lt;/a0&gt; and &lt;a1&gt;ShEx&lt;/a1&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112649Z" creationid="miura" creationdate="20261215T112649Z">
+        <seg>&lt;a0&gt;SHACL&lt;/a0&gt;および&lt;a1&gt;ShEx&lt;/a1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Compilation to [SHACL](../generators/shacl) and [ShEx](../generators/shex)</seg>
@@ -2492,12 +2508,36 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Convert to &lt;a0&gt;JSON-Schema&lt;/a0&gt; and using JSON-Schema validators</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112753Z" creationid="miura" creationdate="20261215T112753Z">
+        <seg>&lt;a0&gt;JSON-Schema&lt;/a0&gt; に変換し、JSON-Schema バリデータを使用する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Convert to &lt;a0&gt;SHACL&lt;/a0&gt; or &lt;a1&gt;ShEx&lt;/a1&gt; and validate your RDF data</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112830Z" creationid="miura" creationdate="20261215T112830Z">
+        <seg>&lt;a0&gt;SHACL&lt;/a0&gt; または &lt;a1&gt;ShEx&lt;/a1&gt; に変換し、RDF データを検証します</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Convert to JSON-LD contexts, and instantly port your data to RDF</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T054751Z" creationid="miura" creationdate="20261211T054751Z">
         <seg>JSON-LD コンテキストに変換し、データを即時に RDF にポートする</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Convert to Python &lt;a0&gt;dataclasses&lt;/a0&gt; or  &lt;a1&gt;pydantic&lt;/a1&gt; for easy use within applications</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112901Z" creationid="miura" creationdate="20261215T112901Z">
+        <seg>アプリケーション内で簡単に利用できるよう、Pythonの&lt;a0&gt;dataclasses&lt;/a0&gt;または&lt;a1&gt;pydantic&lt;/a1&gt;に変換してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3289,6 +3329,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004935Z" creationid="miura" creationdate="20261212T004935Z">
         <seg>実験：独立した領域の委譲</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Export of data models to &lt;a0&gt;OWL Schemas&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112704Z" creationid="miura" creationdate="20261215T112704Z">
+        <seg>データモデルの &lt;a0&gt;OWLスキーマ&lt;/a0&gt; へのエクスポート</seg>
       </tuv>
     </tu>
     <tu>
@@ -5621,6 +5669,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Include rich annotations and &lt;a0&gt;mappings&lt;/a0&gt; as part of a model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112603Z" creationid="miura" creationdate="20261215T112603Z">
+        <seg>豊富な注釈と&lt;a0&gt;mappings&lt;/a0&gt;をモデルの一部として含める</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Include rich annotations and [mappings](../schemas/uris-and-mappings.md) as part of a model</seg>
@@ -6343,6 +6399,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011215Z" creationid="miura" creationdate="20261212T011215Z">
         <seg>LinkML では、`slot_usage` を使用することで、特定のクラスで使用するためにスロットをカスタマイズしつつ、それらを再利用したり継承したりすることができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>LinkML has &lt;a0&gt;many different generators for existing frameworks&lt;/a0&gt; that allow the translation of a LinkML schema to other frameworks:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112736Z" creationid="miura" creationdate="20261215T112736Z">
+        <seg>LinkMLには&lt;a0&gt;既存のフレームワーク用の多数の異なるジェネレーター&lt;/a0&gt;があり、LinkMLスキーマを他のフレームワークに変換することを可能にします:</seg>
       </tuv>
     </tu>
     <tu>
@@ -10390,6 +10454,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T054742Z" creationid="miura" creationdate="20261211T054742Z">
         <seg>これにより、「サイロ化」が生じたり、同じデータを異なる形式で表現する際に、それらの間でのマッピングや変換が必要になったりすることがあります。例えば、JSONドキュメントをリレーショナルデータベースやグラフストアと連携させて運用する必要がある場合などが挙げられます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This can lead to &lt;i0&gt;silos&lt;/i0&gt;, and the need to create mappings and transformations between different representations of the same data; for example, if your JSON documents need to work in concert with your relational database or graph store.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112721Z" creationid="miura" creationdate="20261215T112721Z">
+        <seg>これにより、&lt;i0&gt;サイロ化&lt;/i0&gt;が生じたり、同じデータを異なる形式で表現する際に、それらの間でのマッピングや変換が必要になったりすることがあります。例えば、JSONドキュメントをリレーショナルデータベースやグラフストアと連携させて運用する必要がある場合などが挙げられます。</seg>
       </tuv>
     </tu>
     <tu>
