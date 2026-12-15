@@ -1018,6 +1018,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;i0&gt;note for core developers and contributors&lt;/i0&gt;: consult the &lt;a1&gt;maintainers guide&lt;/a1&gt; for using this codebase from GitHub</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T111908Z" creationid="miura" creationdate="20261215T111908Z">
+        <seg>&lt;i0&gt;コア開発者および貢献者向け注意&lt;/i0&gt;:GitHubのこのコードベースを使用するには、&lt;a1&gt;メンテナーズガイド&lt;/a1&gt;を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;i1&gt;Database (Oxford)&lt;/i1&gt;.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T150955Z" creationid="miura" creationdate="20261213T150955Z">
@@ -6332,6 +6340,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>LinkML is a flexible modeling language that allows you to author &lt;a0&gt;schemas&lt;/a0&gt; ("models") in YAML that describe the structure of your data.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T111931Z" creationid="miura" creationdate="20261215T111931Z">
+        <seg>LinkMLは、データの構造を記述する&lt;a0&gt;スキーマ&lt;/a0&gt;（「モデル」）をYAMLで作成できる、柔軟性の高いモデリング言語です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>LinkML is a flexible modeling language that allows you to author [schemas](https://w3id.org/linkml/SchemaDefinition) ("models") in YAML that describe the structure of your data.</seg>
@@ -8127,6 +8143,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Quick links: [   &lt;a0&gt;Schemas&lt;/a0&gt; |   &lt;a1&gt;Spec&lt;/a1&gt; |   &lt;a2&gt;Slides&lt;/a2&gt; |   &lt;a3&gt;Notebooks&lt;/a3&gt; |   &lt;a4&gt;SchemaSheets&lt;/a4&gt; |   &lt;a5&gt;Schema Automator&lt;/a5&gt; |   &lt;a6&gt;FAQ: Why LinkML?&lt;/a6&gt; |   &lt;a7&gt;GitHub&lt;/a7&gt; ]</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112204Z" creationid="miura" creationdate="20261215T112204Z">
+        <seg>クイックリンク：[  &lt;a0&gt;スキーマ&lt;/a0&gt; |   &lt;a1&gt;仕様書&lt;/a1&gt; |   &lt;a2&gt;スライド&lt;/a2&gt; |  &lt;a3&gt;ノートブック&lt;/a3&gt; |  &lt;a4&gt;スキーマシート&lt;/a4&gt; |   &lt;a5&gt;スキーマ・オートメーター&lt;/a5&gt; |   &lt;a6&gt;FAQ：なぜLinkMLなのか？&lt;/a6&gt; |   &lt;a7&gt;GitHub&lt;/a7&gt; ]</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Quick links: [   [Schemas](../schemas/index) |   [Spec](../specifications/linkml-spec.md) |   [Slides](https://zenodo.org/records/7778641) |   [Notebooks](https://github.com/linkml/linkml/blob/main/notebooks) |   [SchemaSheets](https://linkml.io/schemasheets/) |   [Schema Automator](https://linkml.io/schema-automator/) |   [FAQ: Why LinkML?](../faq/why-linkml.md) |   [GitHub](https://github.com/linkml/linkml/) ]</seg>
@@ -8671,6 +8695,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003334Z" creationid="miura" creationdate="20261212T003334Z">
         <seg>サンプルデータを使って反復処理を行い、検証に合格する結果が得られるかどうか試してみてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See the &lt;a0&gt;generators&lt;/a0&gt; section for more cli entrypoints, or &lt;a1&gt;continue to the tutorial&lt;/a1&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T111838Z" creationid="miura" creationdate="20261215T111838Z">
+        <seg>さらに多くのCLIエントリポイントについては&lt;a0&gt;ジェネレーター&lt;/a0&gt;のセクションを参照してください。
+&lt;a1&gt;チュートリアルに進む&lt;/a1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -12056,6 +12089,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012248Z" creationid="miura" creationdate="20261213T012248Z">
         <seg>逆翻訳を行うには `Schema Automator &lt;https://linkml.io/schema-automator&gt;`_ を使うこともできます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>You can also use the &lt;a0&gt;official Docker/OCI image for LinkML&lt;/a0&gt;:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T111751Z" creationid="miura" creationdate="20261215T111730Z">
+        <seg>&lt;a0&gt;LinkML用の公式Docker/OCIイメージ&lt;/a0&gt;も使用できます:</seg>
       </tuv>
     </tu>
     <tu>
