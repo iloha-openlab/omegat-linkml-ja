@@ -920,6 +920,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Enum Definition&lt;/a0&gt; class</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120857Z" creationid="miura" creationdate="20261215T120857Z">
+        <seg>&lt;a0&gt;Enum Definition&lt;/a0&gt; クラス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;JSON Schema Generator&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120314Z" creationid="miura" creationdate="20261215T120314Z">
@@ -1226,6 +1234,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;software carpentry guide&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121101Z" creationid="miura" creationdate="20261215T121101Z">
+        <seg>&lt;a0&gt;ソフトウェアカーペントリーのガイド&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;traits&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T140641Z" creationid="miura" creationdate="20261214T140641Z">
@@ -1326,6 +1342,22 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120532Z" creationid="miura" creationdate="20261215T120532Z">
         <seg>&lt;m0&gt;rdf-visualization&lt;/m0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;r0&gt;Enums vs strings&lt;/r0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120901Z" creationid="miura" creationdate="20261215T120901Z">
+        <seg>&lt;r0&gt;Enums vs strings&lt;/r0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;r0&gt;LinkML Schemas: Enums&lt;/r0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120849Z" creationid="miura" creationdate="20261215T120842Z">
+        <seg>&lt;r0&gt;LinkML Schemas: Enums&lt;/r0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -6675,6 +6707,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>LinkML allows you to provide &lt;i0&gt;enumerations&lt;/i0&gt;, collections of controlled string values.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120840Z" creationid="miura" creationdate="20261215T120840Z">
+        <seg>LinkML では、&lt;i0&gt;列挙型&lt;/i0&gt;、つまり管理された文字列値の集合を指定することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>LinkML allows you to use any convention you like when authoring schemas.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012637Z" creationid="miura" creationdate="20261213T012603Z">
@@ -6966,6 +7006,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011001Z" creationid="miura" creationdate="20261212T011001Z">
         <seg>LinkMLには*継承／多態性*のための仕組みが用意されており、`NamedThing`という「スーパークラス」を定義し、そこに共通のスロットを配置して、そこから*継承*することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>LinkML provides mechanisms for &lt;i0&gt;inheritance/polymorphism&lt;/i0&gt;, we can define a "superclass" called `NamedThing`, put shared slots in there, and &lt;i1&gt;inherit&lt;/i1&gt; from it.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121044Z" creationid="miura" creationdate="20261215T121044Z">
+        <seg>LinkMLには&lt;i0&gt;継承／多態性&lt;/i0&gt;のための仕組みが用意されており、`NamedThing`という「スーパークラス」を定義し、そこに共通のスロットを配置して、そこから&lt;i1&gt;継承&lt;/i1&gt;することができます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7455,6 +7503,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T005413Z" creationid="miura" creationdate="20261212T005413Z">
         <seg>次に、LinkMLの「*列挙*」機能について見ていきます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Next we will look at the &lt;i0&gt;enumerations&lt;/i0&gt; feature of LinkML</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120830Z" creationid="miura" creationdate="20261215T120830Z">
+        <seg>次に、LinkMLの&lt;i0&gt;列挙&lt;/i0&gt;機能について見ていきます</seg>
       </tuv>
     </tu>
     <tu>
@@ -8596,6 +8652,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Python &lt;a0&gt;dataclasses&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120802Z" creationid="miura" creationdate="20261215T120802Z">
+        <seg>Python &lt;a0&gt;dataclasses&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Python [dataclasses](https://docs.python.org/3/library/dataclasses.html)</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T005407Z" creationid="miura" creationdate="20261212T005407Z">
@@ -9110,6 +9174,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T220920Z" creationid="miura" creationdate="20261214T220920Z">
         <seg>&lt;a0&gt;enum&lt;/a0&gt;ドキュメントを参照してください</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See &lt;r0&gt;FAQ: attributes vs slots&lt;/r0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120934Z" creationid="miura" creationdate="20261215T120934Z">
+        <seg>&lt;r0&gt;FAQ: attributes vs slots&lt;/r0&gt;参照</seg>
       </tuv>
     </tu>
     <tu>
@@ -12093,6 +12165,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151859Z" creationid="miura" creationdate="20261212T151859Z">
         <seg>特に挙動クラスに関して、プログラミング言語において継承が乱用される事例を確かに見てきました。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>We have created a &lt;a0&gt;slide deck on GitHub&lt;/a0&gt; for LinkML users</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121121Z" creationid="miura" creationdate="20261215T121121Z">
+        <seg>LinkMLユーザー向けにGitHubの&lt;a0&gt;スライドデッキ&lt;/a0&gt;を作成しました</seg>
       </tuv>
     </tu>
     <tu>
