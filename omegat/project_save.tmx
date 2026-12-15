@@ -1307,6 +1307,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;b0&gt;Governance rules&lt;/b0&gt; — `CODEOWNERS` itself and the governance documents in `docs/maintainers/` are owned by `@linkml/core-team` to prevent accidental self-appointments.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T133939Z" creationid="miura" creationdate="20261215T133939Z">
+        <seg>&lt;b0&gt;ガバナンスに関する規則&lt;/b0&gt; — `CODEOWNERS` 自体および `docs/maintainers/` にあるガバナンス文書は、意図しない自己任命を防ぐため、`@linkml/core-team` が所有しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;LinkML: an open data modeling framework&lt;/b0&gt;.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T151346Z" creationid="miura" creationdate="20261213T151346Z">
@@ -2410,6 +2418,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Being listed in `CODEOWNERS` does &lt;b0&gt;not&lt;/b0&gt; grant repository write access.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134041Z" creationid="miura" creationdate="20261215T134030Z">
+        <seg>`CODEOWNERS` にリストされているからといって、リポジトリ書き込みアクセス権が付与される&lt;b0&gt;わけではありません&lt;/b0&gt;。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Being respectful of differing viewpoints and experiences</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003828Z" creationid="miura" creationdate="20261212T003732Z">
@@ -3484,6 +3500,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T124101Z" creationid="miura" creationdate="20261212T124101Z">
         <seg>非JSON-LD準拠のプレフィックスをオブジェクトとして出します(非推奨の場合、代わりにgen-prefix-mapを使用)。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Enabling that setting requires &lt;a1&gt;admin&lt;/a1&gt; access.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134020Z" creationid="miura" creationdate="20261215T134020Z">
+        <seg>その設定を有効にするには、&lt;a1&gt;admin&lt;/a1&gt;アクセスが必要です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10365,6 +10389,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>The baseline for identifying candidate stewards per generator is &lt;a1&gt;Generator and Validator Governance&lt;/a1&gt;, which records contributor history from `git blame`.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T133921Z" creationid="miura" creationdate="20261215T133921Z">
+        <seg>ジェネレーターごとの候補スチュワードを特定する基準線は&lt;a1&gt;Generator and Validator Governance&lt;/a1&gt;であり、これは `git blame` からの貢献者履歴を記録します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>The baseline for identifying candidate stewards per generator is [Generator and Validator Governance](generator-governance.md), which records contributor history from `git blame`.</seg>
@@ -10449,6 +10481,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004532Z" creationid="miura" creationdate="20261212T004532Z">
         <seg>デフォルトルールは、ブランチ保護ルール **「コードオーナーからのレビューを要求」** が「メイン」で有効になっている場合にのみ有効です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The default rule only has teeth if the branch protection rule &lt;b0&gt;"Require review from Code Owners"&lt;/b0&gt; is enabled on `main`.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134003Z" creationid="miura" creationdate="20261215T134003Z">
+        <seg>デフォルトルールは、ブランチ保護ルール &lt;b0&gt;「コードオーナーからのレビューを要求」&lt;/b0&gt; が `メイン` で有効になっている場合にのみ有効です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12762,6 +12802,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060235Z" creationid="miura" creationdate="20261211T060235Z">
         <seg>JSONの取り扱い</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Write access comes from &lt;a1&gt;team membership&lt;/a1&gt; (`developers-collaborators`, `core-team`, or `admin`).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134101Z" creationid="miura" creationdate="20261215T134101Z">
+        <seg>書き込み権限は、&lt;a1&gt;チームメンバーシップ&lt;/a1&gt;（`developers-collaborators`、`core-team`、または`admin`）によって付与されます。</seg>
       </tuv>
     </tu>
     <tu>
