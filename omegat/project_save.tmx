@@ -2823,6 +2823,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>By default, tests marked `slow` are not run, and require the `--with-slow` flag to run.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223952Z" creationid="miura" creationdate="20261215T223952Z">
+        <seg>デフォルトでは、`slow` とマークされたテストは実行されず、実行には `--with-slow` フラグが必要です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>CDEs are standardized pairs of questions and allowed responses that are intended to be reused in multiple studies.</seg>
@@ -7921,6 +7929,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Marks</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223859Z" creationid="miura" creationdate="20261215T223859Z">
+        <seg>マーク</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Matt Diller</seg>
       </tuv>
@@ -8440,6 +8457,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132309Z" creationid="miura" creationdate="20261212T132309Z">
         <seg>注:歴史的な理由から、古いリポジトリの一部では今でもBSD-3-ClauseやMITライセンスを使用している場合がありますが、これらはすべて制限のない使用を許可する寛容なオープンソースライセンスです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Note: You will see a number of issues which are named `test_issue_NNN.py`.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223854Z" creationid="miura" creationdate="20261215T223854Z">
+        <seg>注:`test_issue_NNN.py` と名付けられた複数の号が表示されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10504,6 +10529,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Slow tests are included in the CI testing action.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223955Z" creationid="miura" creationdate="20261215T223955Z">
+        <seg>遅いテストはCIテストアクションに含まれています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Snippet of schema file:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222046Z" creationid="miura" creationdate="20261214T222046Z">
@@ -11528,6 +11562,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010409Z" creationid="miura" creationdate="20261212T010409Z">
         <seg>次のセクションでは、RDFデータの取り扱いについて解説します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The numbers and convention for those issues are with reference to the old &lt;a0&gt;biolinkml&lt;/a0&gt; issue numbering convention.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223856Z" creationid="miura" creationdate="20261215T223856Z">
+        <seg>これらの発行番号と慣行は、旧来の&lt;a0&gt;biolinkml&lt;/a0&gt;発行番号付けの慣習に基づいています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12644,6 +12687,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Typical use is to do most development work without running `slow` tests, and then running the full test suite `--with-slow` before submitting or merging a pull request.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224137Z" creationid="miura" creationdate="20261215T224137Z">
+        <seg>一般的な用途は、ほとんどの開発作業を `slow` テストを実行せずに済ませ、プルリクエストを送信またはマージする前にテストスイート全体を `--with-slow`  実行することです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Under the hood, all elements in a LinkML schema are identified by a URI, but we typically expose these as CURIEs.</seg>
@@ -12758,6 +12809,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010027Z" creationid="miura" creationdate="20261212T010027Z">
         <seg>Python での使用</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Use marks to run or exclude groups of tests:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223901Z" creationid="miura" creationdate="20261215T223901Z">
+        <seg>マークを使用してテストグループを実行または除外します:</seg>
       </tuv>
     </tu>
     <tu>
@@ -15691,10 +15751,26 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>`network` - (currently unused in CI) - tests marked as requiring network access/making network requests in order to succeed.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223918Z" creationid="miura" creationdate="20261215T223918Z">
+        <seg>`network` -(現在CIでは使用されていません) - 成功するためにネットワークアクセス/ネットワークリクエストが必要とマークされたテスト。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>`run-tutorial`</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015841Z" creationid="miura" creationdate="20261212T015841Z">
         <seg>`run-tutorial`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>`slow` - tests that are necessary to test technical correctness but are sufficiently long that it's worth excluding them during routine development/when running tests locally.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223930Z" creationid="miura" creationdate="20261215T223930Z">
+        <seg>`slow` ― 技術的正確性を検証するために必要でありながら、通常の開発やローカルでのテスト実行時に除外する価値があるほど長いテスト。</seg>
       </tuv>
     </tu>
     <tu>
