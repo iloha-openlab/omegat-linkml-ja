@@ -1291,6 +1291,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;b0&gt;A default (`*`) rule&lt;/b0&gt; requiring `@linkml/core-team` approval on any path not covered by a more specific rule.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T133650Z" creationid="miura" creationdate="20261215T133650Z">
+        <seg>&lt;b0&gt;デフォルト（`*`）ルール&lt;/b0&gt;：より具体的なルールが適用されないパスについては、すべて `@linkml/core-team` の承認を必要とするものです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;FAIR principles and the IEDB: short-term improvements and a long-term vision of OBO-foundry mediated machine-actionable interoperability&lt;/b0&gt;.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T150925Z" creationid="miura" creationdate="20261213T150925Z">
@@ -1303,6 +1311,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T151346Z" creationid="miura" creationdate="20261213T151346Z">
         <seg>&lt;b0&gt;LinkML: an open data modeling framework&lt;/b0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Per-generator / per-subsystem rules&lt;/b0&gt; for specific directories (e.g. `packages/linkml/src/linkml/generators/pydanticgen/`, `packages/linkml/src/linkml/generators/yarrrmlgen.py`) where a contributor has explicitly volunteered to steward the code.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T133825Z" creationid="miura" creationdate="20261215T133825Z">
+        <seg>特定のディレクトリ(例:'packages/linkml/src/linkml/generators/pydanticgen/'、'packages/linkml/src/linkml/generators/yarrrmlgen.py')に対して、コードの管理を自ら志願したディレクトリに対する&lt;b0&gt;ジェネレーターごと/サブシステムごとのルール&lt;/b0&gt;。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2319,6 +2336,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004500Z" creationid="miura" creationdate="20261212T004500Z">
         <seg>GitHubでは「*最後*に一致したルール」が適用されるため、以下のサブシステムごとのルールは、それぞれのパスに関してはデフォルトのルールよりも優先されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Because GitHub applies the &lt;i1&gt;last&lt;/i1&gt; matching rule, the per-subsystem rules below still take precedence over the default for their own paths.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T133706Z" creationid="miura" creationdate="20261215T133706Z">
+        <seg>GitHubでは「&lt;i1&gt;最後&lt;/i1&gt;に一致したルール」が適用されるため、以下のサブシステムごとのルールは、それぞれのパスに関してはデフォルトのルールよりも優先されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4194,6 +4219,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055925Z" creationid="miura" creationdate="20261211T055925Z">
         <seg>このチュートリアルの目的上、最も簡単な設定方法は、仮想環境を使用し、そこにlinkmlをインストールすることです：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For the underlying GitHub mechanics, see the upstream &lt;a0&gt;CODEOWNERS documentation&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T133619Z" creationid="miura" creationdate="20261215T133619Z">
+        <seg>GitHubの仕組みの詳細については、アップストリームの&lt;a0&gt;CODEOWNERSドキュメント&lt;/a0&gt;をご覧ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7093,6 +7126,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004438Z" creationid="miura" creationdate="20261212T004438Z">
         <seg>LinkMLでは、**デフォルトルール**モデルが採用されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>LinkML uses a &lt;b0&gt;default-rule&lt;/b0&gt; model.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T133632Z" creationid="miura" creationdate="20261215T133632Z">
+        <seg>LinkMLでは、&lt;b0&gt;デフォルトルール&lt;/b0&gt;モデルが採用されています。</seg>
       </tuv>
     </tu>
     <tu>
