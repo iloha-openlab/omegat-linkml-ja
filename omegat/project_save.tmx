@@ -880,6 +880,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Apache Jena&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120554Z" creationid="miura" creationdate="20261215T120554Z">
+        <seg>&lt;a0&gt;Apache Jena&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Biolink Model docs&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T113005Z" creationid="miura" creationdate="20261215T113005Z">
@@ -916,6 +924,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120314Z" creationid="miura" creationdate="20261215T120314Z">
         <seg>&lt;a0&gt;JSON Schema Generator&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;JSON-LD Context&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120547Z" creationid="miura" creationdate="20261215T120547Z">
+        <seg>&lt;a0&gt;JSON-LD Context&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -960,6 +976,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Python Generator&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120748Z" creationid="miura" creationdate="20261215T120748Z">
+        <seg>&lt;a0&gt;Python Generator&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;SHACL&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120551Z" creationid="miura" creationdate="20261215T120551Z">
+        <seg>&lt;a0&gt;SHACL&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;SSSOM docs&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T113014Z" creationid="miura" creationdate="20261215T113014Z">
@@ -976,10 +1008,34 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;ShEx&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120549Z" creationid="miura" creationdate="20261215T120549Z">
+        <seg>&lt;a0&gt;ShEx&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;We are actively adding support for other languages&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120630Z" creationid="miura" creationdate="20261215T120630Z">
+        <seg>&lt;a0&gt;他言語へのサポートも徐々に追加しています&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Working with Data&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120200Z" creationid="miura" creationdate="20261215T120200Z">
         <seg>&lt;a0&gt;Working with Data&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Working with RDF Data&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120545Z" creationid="miura" creationdate="20261215T120545Z">
+        <seg>&lt;a0&gt;Working with RDF Data&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -1049,6 +1105,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;java&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120711Z" creationid="miura" creationdate="20261215T120711Z">
+        <seg>&lt;a0&gt;java&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;linkml-model&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T142701Z" creationid="miura" creationdate="20261213T142701Z">
@@ -1104,6 +1168,22 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;pyshacl&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120601Z" creationid="miura" creationdate="20261215T120601Z">
+        <seg>&lt;a0&gt;pyshacl&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;pyshex&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120559Z" creationid="miura" creationdate="20261215T120559Z">
+        <seg>&lt;a0&gt;pyshex&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>&lt;a0&gt;range&lt;/a0&gt; constraints, which can refer to classes</seg>
@@ -1118,6 +1198,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T115951Z" creationid="miura" creationdate="20261215T115951Z">
         <seg>&lt;a0&gt;range&lt;/a0&gt; スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;rdflib&lt;/a0&gt; (Python)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120553Z" creationid="miura" creationdate="20261215T120553Z">
+        <seg>&lt;a0&gt;rdflib&lt;/a0&gt; (Python)</seg>
       </tuv>
     </tu>
     <tu>
@@ -1150,6 +1238,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T115933Z" creationid="miura" creationdate="20261215T115933Z">
         <seg>&lt;a0&gt;tree_root&lt;/a0&gt; スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;typescript generators&lt;/a0&gt; for javascript developers</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120728Z" creationid="miura" creationdate="20261215T120728Z">
+        <seg>JavaScript開発者向けの&lt;a0&gt;TypeScriptジェネレーター&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -1194,6 +1290,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;i0&gt;If you are not a developer, you can skip this section&lt;/i0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120618Z" creationid="miura" creationdate="20261215T120618Z">
+        <seg>&lt;i0&gt;開発者でない場合は、このセクションをスキップしても構いません&lt;/i0&gt;。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;i0&gt;note for core developers and contributors&lt;/i0&gt;: consult the &lt;a1&gt;maintainers guide&lt;/a1&gt; for using this codebase from GitHub</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T111908Z" creationid="miura" creationdate="20261215T111908Z">
@@ -1214,6 +1318,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T151355Z" creationid="miura" creationdate="20261213T151355Z">
         <seg>&lt;i1&gt;GigaScience&lt;/i1&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;m0&gt;rdf-visualization&lt;/m0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120532Z" creationid="miura" creationdate="20261215T120532Z">
+        <seg>&lt;m0&gt;rdf-visualization&lt;/m0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -3730,6 +3842,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131327Z" creationid="miura" creationdate="20261212T131327Z">
         <seg>HTAN フェーズ2では、LinkMLでデータモデルを再構築し、臨床、バイオサンプル、シーケンシング、単細胞、画像診断、空間オミクス、質量分析イメージングデータをカバーする12のモジュールを作成しました。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For a full list of generators see &lt;a0&gt;generators&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120744Z" creationid="miura" creationdate="20261215T120744Z">
+        <seg>ジェネレータの完全な一覧については、&lt;a0&gt;ジェネレータ&lt;/a0&gt; をご覧ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6580,6 +6700,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>LinkML also includes a more lightweight Python object model maker for &lt;a0&gt;generating Pydantic datamodels&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120649Z" creationid="miura" creationdate="20261215T120649Z">
+        <seg>LinkMLには、&lt;a0&gt;Pydanticデータモデルの生成&lt;/a0&gt;を行うための、より軽量なPythonオブジェクトモデル生成ツールも含まれています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>LinkML also includes a more lightweight Python object model maker for [generating Pydantic datamodels](https://linkml.io/linkml/generators/pydantic.html)</seg>
@@ -7457,6 +7585,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011022Z" creationid="miura" creationdate="20261212T011022Z">
         <seg>なお、このコンテナオブジェクトには現在、「people」と「organization」という2種類のリストが含まれていることにご留意ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Note that the prefixes are hidden but the effect is to reuse URIs such as &lt;a0&gt;schema:telephone&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120510Z" creationid="miura" creationdate="20261215T120510Z">
+        <seg>接頭辞は非表示になっていますが、実際には &lt;a0&gt;schema:telephone&lt;/a0&gt; のような URI が再利用される点にご注意ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10743,6 +10879,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>This can be visualized using &lt;a0&gt;rdf-grapher&lt;/a0&gt; as:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120528Z" creationid="miura" creationdate="20261215T120528Z">
+        <seg>これは、&lt;a0&gt;rdf-grapher&lt;/a0&gt;を使用して、次のように可視化できます：</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>This can be visualized using [rdf-grapher](https://www.ldf.fi/service/rdf-grapher) as:</seg>
@@ -11738,6 +11882,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065648Z" creationid="miura" creationdate="20261211T065648Z">
         <seg>また、どのクラスが階層構造のルートであるかを指定する方法も必要です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>We also provide a generator for &lt;a0&gt;creating SQL Alchemy models&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120708Z" creationid="miura" creationdate="20261215T120708Z">
+        <seg>また、&lt;a0&gt;SQL Alchemy モデルの作成&lt;/a0&gt;用のジェネレーターも提供しています。</seg>
       </tuv>
     </tu>
     <tu>
