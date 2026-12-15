@@ -2495,6 +2495,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>As for new functionality, as directed above, create a test case under any of the existing Python test files if there are tests already scoped with respect to your enhancement.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223508Z" creationid="miura" creationdate="20261215T223508Z">
+        <seg>新機能については、上記の指示通り、既存のPythonテストファイルのいずれかの下にテストケースを作成してください。もし拡張機能に関してすでにスコープが設定されているテストがある場合は、そのファイルの下にテストケースを作成してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>As of 2023-03-27, the LinkML team has closed over 296 pull requests and 312 tickets in the main LinkML repository (https://github.com/linkml/linkml), with 34 active contributors, 22 of which are community members.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015147Z" creationid="miura" creationdate="20261212T015147Z">
@@ -2638,6 +2647,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T133706Z" creationid="miura" creationdate="20261215T133706Z">
         <seg>GitHubでは「&lt;i1&gt;最後&lt;/i1&gt;に一致したルール」が適用されるため、以下のサブシステムごとのルールは、それぞれのパスに関してはデフォルトのルールよりも優先されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Because of this mix, tests should always be run using the `pytest` CLI.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223525Z" creationid="miura" creationdate="20261215T223525Z">
+        <seg>この組み合わせのため、テストは常に`pytest` CLIを使用して実行すべきです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6229,6 +6246,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>If you are using uv (which manages virtual environments automatically), you can use `uv run` to run commands</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223538Z" creationid="miura" creationdate="20261215T223538Z">
+        <seg>仮想環境を自動的に管理するuvを使用している場合は、コマンドを実行するために`uv run` を使用できます</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>If you don't want your presentation posted online, it is the responsibility of the presenter to communicate that to the meeting organizers before your presentation.</seg>
@@ -6297,6 +6322,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222927Z" creationid="miura" creationdate="20261215T222927Z">
         <seg>テストケースをユニットテストに形式化したい場合は、テストの範囲を決め、テストを最も適切に収めるサブフォルダを見つけるべきです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If you want to isolate specific test functions from within your Python unit test file, then you can use the &lt;a0&gt;`-k` command line option&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223556Z" creationid="miura" creationdate="20261215T223556Z">
+        <seg>Python ユニットテストファイル内で特定のテスト関数を分離したい場合は、&lt;a0&gt;`-k`  コマンドラインオプション&lt;/a0&gt;を使用できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8728,6 +8761,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Or if not, then create a new Python test file with your unit test.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223509Z" creationid="miura" creationdate="20261215T223509Z">
+        <seg>もしそうでなければ、ユニットテストで新しいPythonテストファイルを作成してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Organizations may have different properties from people, but they may also share slots in common - for example, having a unique identifier and a name</seg>
@@ -10042,6 +10084,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221641Z" creationid="miura" creationdate="20261214T221641Z">
         <seg>また、「&lt;b0&gt;Biomedical Entitiesの同定をBioregistryと統合する&lt;/b0&gt;」(2022年)、&lt;a1&gt;doi:10.1038/s41597-022-01807-3&lt;/a1&gt;も参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>See below for more details on the transition.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223515Z" creationid="miura" creationdate="20261215T223515Z">
+        <seg>移行の詳細については以下をご覧ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11625,6 +11676,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The tests in this repo are a mix of Python &lt;a0&gt;unittest&lt;/a0&gt; tests and &lt;a1&gt;pytest&lt;/a1&gt; tests.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223512Z" creationid="miura" creationdate="20261215T223512Z">
+        <seg>このリポジトリのテストは、Python &lt;a0&gt;の unittest&lt;/a0&gt; テストと &lt;a1&gt;pytest&lt;/a1&gt; のテストを混ぜたものです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The top level takes its value from the document's root class.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122322Z" creationid="miura" creationdate="20261212T122322Z">
@@ -12429,6 +12489,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125005Z" creationid="miura" creationdate="20261212T125005Z">
         <seg>このポリシーをGitHubのUIで効果的にするためには、[admin](contributor-hierarchy.md)が1か月経過後に特定のPRに対するCODEOWNER要件を一時的に解除したり、将来的にボットにポリシーがエンコードされる場合があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>To run a single test file using `pytest`:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223612Z" creationid="miura" creationdate="20261215T223559Z">
+        <seg>`pytest`  を使用して単一のテストファイルを実行するには:</seg>
       </tuv>
     </tu>
     <tu>
@@ -13518,6 +13586,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>When you create a Pull Request with your unit test on the linkml repo, a GitHub Action run will be set off which runs the entire test suite with the new test case that you added, on that test case branch too.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223836Z" creationid="miura" creationdate="20261215T223836Z">
+        <seg>linkml リポジトリでユニットテストを使ってプルリクエストを作成すると、GitHub Action 実行がトリガーされ、追加した新しいテストケースをそのテストケースブランチでテストスイート全体を実行します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Where</seg>
       </tuv>
@@ -13999,6 +14076,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131211Z" creationid="miura" creationdate="20261212T131211Z">
         <seg>すべてのプレゼンテーションの要旨は、[abstracts page](symposium-2026-abstracts.md)で読むことができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>You can run the full test suite in the following way:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223614Z" creationid="miura" creationdate="20261215T223614Z">
+        <seg>テストスイート全体を以下の方法で実行できます:</seg>
       </tuv>
     </tu>
     <tu>
@@ -16376,6 +16462,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012329Z" creationid="miura" creationdate="20261212T012329Z">
         <seg>あるいは、Pythonのsqlite3モジュールを使う方法もあります(sqlite3がインストールされていない場合は)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>or via a shortcut Makefile target:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T223618Z" creationid="miura" creationdate="20261215T223618Z">
+        <seg>またはショートカットのMakefileターゲットを通じて:</seg>
       </tuv>
     </tu>
     <tu>
