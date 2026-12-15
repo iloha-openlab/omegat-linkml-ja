@@ -32,6 +32,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>(`make format` does the same.) Any remaining issues should be fixed before committing or pushing changes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T225009Z" creationid="miura" creationdate="20261215T225009Z">
+        <seg>(`make format`も同様の処理を行います。)残った問題は変更をコミットまたはプッシュする前に修正してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>(and yes, because LinkML is self-describing, we also talk about metamodel slots)</seg>
@@ -1531,6 +1539,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Warning&lt;/b0&gt;: snapshot testing can be very powerful, but it can also lead to brittle tests.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224748Z" creationid="miura" creationdate="20261215T224748Z">
+        <seg>&lt;b0&gt;警告&lt;/b0&gt;:スナップショットテストは非常に強力ですが、脆性テストにつながることもあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;b0&gt;What counts as "review".&lt;/b0&gt; Any substantive review activity by a CODEOWNER counts: an approval, a "changes requested" review, or review comments that engage with the content of the PR.</seg>
       </tuv>
@@ -2328,6 +2345,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T010752Z" creationid="miura" creationdate="20261213T010752Z">
         <seg>型セクションの例としては、次のようなものがあります:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>An exception to this rule is when preparing a new minor version of linkml after the metamodel changes, changes to the metamodel can have many (inconsequential) changes to multiple snapshots.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224826Z" creationid="miura" creationdate="20261215T224826Z">
+        <seg>このルールの例外として、メタモデルの変更後に新しいマイナーバージョンのlinkmlを準備する場合、メタモデルの変更は複数のスナップショットに多くの(重要でない)変更をもたらすことがあります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3170,6 +3196,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Code formatting and linting</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224940Z" creationid="miura" creationdate="20261215T224940Z">
+        <seg>コードの書式設定とリンティング</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Code of Conduct</seg>
@@ -3721,6 +3756,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Debugging tip: sometimes a snapshot-based test may fail on GitHub actions, but may appear to pass locally.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224920Z" creationid="miura" creationdate="20261215T224920Z">
+        <seg>デバッグのヒント:スナップショットベースのテストは、GitHub アクションで失敗することがありますが、ローカルでは合格しているように見えることがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>December 2 and 3, 2026 from 15:00 – 19:00 UTC (16:00–20:00 CET Berlin/Paris, 07:00–11:00 PST US West)</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131135Z" creationid="miura" creationdate="20261212T131135Z">
@@ -4158,6 +4202,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003845Z" creationid="miura" creationdate="20261212T003845Z">
         <seg>参加者による許容できない行動の例としては、次のようなものがあります：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>Examples:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224832Z" creationid="miura" creationdate="20261215T224829Z">
+        <seg>例</seg>
       </tuv>
     </tu>
     <tu>
@@ -6378,6 +6431,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222851Z" creationid="miura" creationdate="20261215T222851Z">
         <seg>UVを使ったことがない場合は、&lt;a2&gt;UVのドキュメント&lt;/a2&gt;でインストール手順を確認してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If you make a change that intentionally causes some output to not match the saved snapshot file(s), you should update the snapshots by running `pytest` with the `--generate-snapshots` flag.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224819Z" creationid="miura" creationdate="20261215T224819Z">
+        <seg>意図的に一部の出力が保存済みのスナップショットファイルと一致しない場合、`--generate-snapshots` フラグ付きの `pytest` を実行してスナップショットを更新してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10918,6 +10979,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Tests marked `network` run against local stubs by default (no network needed); pass `--with-network` only if you specifically want to exercise the live network instead.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224918Z" creationid="miura" creationdate="20261215T224918Z">
+        <seg>`network` とラベル付けされたテストは、デフォルトでローカルスタブに対して実行されます(ネットワーク不要)。`--with-network` は、特にライブネットワークを操作したい場合のみ合格してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The &lt;a0&gt;`.github/CODEOWNERS`&lt;/a0&gt; file is how we route PRs to the people who actually maintain each area.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T121332Z" creationid="miura" creationdate="20261215T121332Z">
@@ -11357,6 +11426,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T135128Z" creationid="miura" creationdate="20261215T135128Z">
         <seg>この取り決めは&lt;b0&gt;協働的&lt;/b0&gt;す。スチュワードシップには、その分野における実際の意思決定の重みが伴います。そして、その仕事を担ってきたスチュワードは、自分の判断が助言として扱われたり、声が多くの意見のひとつに過ぎないと感じるべきではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The artifacts are stored in a directory called `__snapshots__` alongside the test.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224745Z" creationid="miura" creationdate="20261215T224745Z">
+        <seg>アーティファクトはテストの隣に `__snapshots__` というディレクトリに保存されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11830,6 +11907,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The same checks run against pull requests, and the testing workflow will fail if issues are found.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T225011Z" creationid="miura" creationdate="20261215T225011Z">
+        <seg>プルリクエストに対しても同じチェックが実行され、問題が見つかった場合テストワークフローは失敗します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The schemata are altered through automated updates of infrastructural and organisational data as well as manual edits through dashboards.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131903Z" creationid="miura" creationdate="20261212T131903Z">
@@ -11914,6 +12000,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055706Z" creationid="miura" creationdate="20261211T055706Z">
         <seg>チュートリアルは進化中で、今後のバージョンで取り上げる内容は以下の通りです:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The updated snapshot files should be checked in to Git alongside your other code changes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224828Z" creationid="miura" creationdate="20261215T224828Z">
+        <seg>更新されたスナップショットファイルは、他のコード変更と一緒にGitにチェックインしてください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12075,6 +12170,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>These checks run through &lt;a0&gt;pre-commit&lt;/a0&gt;, which pins the tool versions in `.pre-commit-config.yaml`.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224956Z" creationid="miura" creationdate="20261215T224956Z">
+        <seg>これらのチェックは&lt;a0&gt;pre-commit&lt;/a0&gt;を通じて実行され、ツールのバージョンが `.pre-commit-config.yaml` にピンポイントされます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>These may not be the most appropriate serializations for high volume data such as brain imaging data, high throughput instrumentation readouts, satellite data, etc.</seg>
@@ -12231,6 +12334,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010647Z" creationid="miura" creationdate="20261212T010647Z">
         <seg>これは、[rdf-grapher](https://www.ldf.fi/service/rdf-grapher) を使用して、次のように可視化できます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This can happen if the test is marked as a slow test, in which case you may need to use `--generate-snapshots` in combination with `--with-slow` (see below).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224938Z" creationid="miura" creationdate="20261215T224938Z">
+        <seg>テストがスローテストとしてマークされている場合、その場合は`--generate-snapshots` と `--with-slow` を組み合わせて使用する必要がある場合があります(下記参照)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12470,6 +12581,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This repository is configured to use &lt;a0&gt;Ruff&lt;/a0&gt; to ensure good formatting and code quality standards, and &lt;a1&gt;codespell&lt;/a1&gt; to catch common misspellings.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224944Z" creationid="miura" creationdate="20261215T224944Z">
+        <seg>このリポジトリは、適切なフォーマットとコード品質基準を確保するために&lt;a0&gt;Ruff&lt;/a0&gt;を使用し、よくあるスペルミスを検出するために&lt;a1&gt;codespell&lt;/a1&gt;を使用するよう構成されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>This restricts to any subclass (transitive, non-self) of the term &lt;a0&gt;cell&lt;/a0&gt; in the cell ontology.</seg>
       </tuv>
@@ -12666,6 +12786,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>To check the whole repository, fixing formatting and some code quality issues automatically, run:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224959Z" creationid="miura" creationdate="20261215T224959Z">
+        <seg>リポジトリ全体をチェックし、書式やコード品質の問題を自動的に修正するには、以下を実行します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>To create an ER diagram for selected classes, use the --classes option.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031003Z" creationid="miura" creationdate="20261212T031003Z">
@@ -12782,6 +12911,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221801Z" creationid="miura" creationdate="20261214T221801Z">
         <seg>例を挙げると、Biolinkはid_prefixesを広範に活用しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>To set this up, first ensure that you have the pre-commit package installed globally.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T225015Z" creationid="miura" creationdate="20261215T225015Z">
+        <seg>これをセットアップするには、まずプリコミットパッケージがグローバルにインストールされていることを確認してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14223,6 +14361,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>You can also run the checks automatically before each commit.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T225013Z" creationid="miura" creationdate="20261215T225013Z">
+        <seg>各コミットの前に自動的にチェックを実行することもできます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>You can also use `Schema Automator &lt;https://linkml.io/schema-automator&gt;`_ to do the reverse translation.</seg>
       </tuv>
@@ -14598,12 +14745,30 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>You should &lt;b1&gt;seriously consider alternatives&lt;/b1&gt; before writing this type of test.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224755Z" creationid="miura" creationdate="20261215T224755Z">
+        <seg>この種のテストを書く前に、&lt;b1&gt;他の選択肢を真剣に検討&lt;/b1&gt;すべきです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>You should see a message indicating there were no validation issues found.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060211Z" creationid="miura" creationdate="20261211T060211Z">
         <seg>「検証上の問題は見つかりませんでした」というメッセージが表示されるはずです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>You should try to run only a single or small group of tests with this flag (as opposed to the entire test suite).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224822Z" creationid="miura" creationdate="20261215T224822Z">
+        <seg>このフラグでテストグループ全体ではなく、1つまたは少人数のテストグループだけを実行するようにしましょう。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16052,6 +16217,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T223930Z" creationid="miura" creationdate="20261215T223930Z">
         <seg>`slow` ― 技術的正確性を検証するために必要でありながら、通常の開発やローカルでのテスト実行時に除外する価値があるほど長いテスト。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>`snapshot` This fixture provides a way of comparing a string, temporary file, or temporary directory to a known, good artifact.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224736Z" creationid="miura" creationdate="20261215T224736Z">
+        <seg>`snapshot` このフィクスチャは、文字列、一時ファイル、または一時ディレクトリを既知で正常なアーティファクトと比較する方法を提供します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>`uv run pytest tests/linkml/test_scripts/test_gen_owl.py --with-slow --generate-snapshots` `uv run pytest tests/linkml/test_scripts/test_gen_shex.py --generate-snapshots`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224855Z" creationid="miura" creationdate="20261215T224855Z">
+        <seg>`uv run pytest tests/linkml/test_scripts/test_gen_owl.py --with-slow --generate-snapshots`  `uv run pytest tests/linkml/test_scripts/test_gen_shex.py --generate-snapshots`</seg>
       </tuv>
     </tu>
     <tu>
