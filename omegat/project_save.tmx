@@ -1177,6 +1177,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;project-generator&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T121125Z" creationid="miura" creationdate="20261215T121125Z">
+        <seg>&lt;a0&gt;project-generator&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;pyshacl&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120601Z" creationid="miura" creationdate="20261215T120601Z">
