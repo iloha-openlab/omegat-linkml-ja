@@ -25,6 +25,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>(Optional) An &lt;a0&gt;ORCID&lt;/a0&gt; linked to your GitHub account.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222115Z" creationid="miura" creationdate="20261215T222115Z">
+        <seg>(オプション)GitHub アカウントに紐づいた &lt;a0&gt;ORCID&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>(and yes, because LinkML is self-describing, we also talk about metamodel slots)</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010910Z" creationid="miura" creationdate="20261212T010910Z">
@@ -1380,11 +1389,29 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Hiatus.&lt;/b0&gt; If you need to step away for a defined period rather than indefinitely — a sabbatical, a heavy work stretch, parental leave, anything else — that is also fine.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222206Z" creationid="miura" creationdate="20261215T222206Z">
+        <seg>&lt;b0&gt;休止期間。&lt;/b0&gt;もし無期限ではなく、定められた期間だけ離れたいなら――サバティカル、重い仕事期間、育児休暇など――それも問題ありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;b0&gt;If no CODEOWNER has reviewed a PR within one month of review being requested, any member of the &lt;a1&gt;`core-team`&lt;/a1&gt; may approve and merge it.&lt;/b0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134559Z" creationid="miura" creationdate="20261215T134559Z">
         <seg>&lt;b0&gt;レビュー依頼から1か月以内に、共同所有者の誰もそのPRをレビューしなかった場合、&lt;a1&gt;`core-team`&lt;/a1&gt;のメンバーであれば誰でも、そのPRを承認し、マージすることができます。&lt;/b0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Inactivity.&lt;/b0&gt; If a CODEOWNER becomes unresponsive over an extended period without a hiatus arrangement, an admin or a core developer may open a PR to remove them, with prior notice.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222242Z" creationid="miura" creationdate="20261215T222242Z">
+        <seg>&lt;b0&gt;非活動。&lt;/b0&gt;CODEOWNERが長期間、休止期間なしで応答しない場合、管理者またはコア開発者が事前通知のもとPRを開いて削除することができます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1401,6 +1428,24 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T151346Z" creationid="miura" creationdate="20261213T151346Z">
         <seg>&lt;b0&gt;LinkML: an open data modeling framework&lt;/b0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Links to at least six merged PRs&lt;/b0&gt; in the area that justify codeownership, spanning at least six months of activity.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222048Z" creationid="miura" creationdate="20261215T222048Z">
+        <seg>少なくとも6か月にわたる活動期間にわたり、コード所有権を正当化する、少なくとも&lt;b0&gt;6つの合併PRへのリンク。&lt;/b0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Links to at least three reviews&lt;/b0&gt; you have given on other contributors' PRs anywhere in the LinkML repo (they do not need to be in the area you are requesting codeownership of), to show that you already engage with the wider group of contributors.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222057Z" creationid="miura" creationdate="20261215T222057Z">
+        <seg>LinkMLリポジトリ内のどこかで、他の貢献者のPRについて少なくとも&lt;b0&gt;3つのレビューへのリンクを貼ってください&lt;/b0&gt;(コードオーナーシップを求めているエリアにいる必要はありません)。これにより、すでにより広い貢献者グループと関わっていることを示します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1450,6 +1495,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134753Z" creationid="miura" creationdate="20261215T134753Z">
         <seg>&lt;b0&gt;スコープ。&lt;/b0&gt; フォールバックはレビュー承認にのみ適用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Voluntary stepping down.&lt;/b0&gt; If you no longer have capacity to review in an area, open a PR removing yourself from `CODEOWNERS`.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222155Z" creationid="miura" creationdate="20261215T222155Z">
+        <seg>&lt;b0&gt;自主的な辞任。&lt;/b0&gt;もしその地域で審査する能力がなくなった場合は、PRを開設し、『CODEOWNERS』から自分を外してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1842,6 +1896,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T054711Z" creationid="miura" creationdate="20261211T054711Z">
         <seg>フレームワーク間の架け橋</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>A brief statement of what you intend to do as a CODEOWNER (e.g. "respond to review requests within two weeks, help triage labelled issues").</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222111Z" creationid="miura" creationdate="20261215T222111Z">
+        <seg>CODEOWNERとして今後何をするつもりかの簡単な説明(例:「レビュー依頼には2週間以内に回答し、ラベル付けされた問題のトリアージを支援する」)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2485,6 +2548,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Be willing to &lt;b0&gt;respond to review requests&lt;/b0&gt; in a reasonable timeframe.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222001Z" creationid="miura" creationdate="20261215T222001Z">
+        <seg>&lt;b0&gt;レビュー依頼には&lt;/b0&gt;、合理的な期間内に対応する用意があること。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Because GitHub applies the *last* matching rule, the per-subsystem rules below still take precedence over the default for their own paths.</seg>
@@ -2698,6 +2770,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T023811Z" creationid="miura" creationdate="20261212T020248Z">
         <seg>LinkML から DBML変換ジェネレーター用の CLI です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>CODEOWNER status is a role, not a possession.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222147Z" creationid="miura" creationdate="20261215T222147Z">
+        <seg>CODEOWNERステータスは所有ではなく役割です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2936,6 +3017,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003432Z" creationid="miura" creationdate="20261212T003432Z">
         <seg>行動規範</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Codeownership is fundamentally a reviewing role, and these three reviews are how you demonstrate that you already engage with the wider group of contributors before being formally listed.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T221953Z" creationid="miura" creationdate="20261215T221953Z">
+        <seg>コードオーナーシップは基本的にレビューの役割であり、これら3つのレビューは、正式にリストに載る前にすでに幅広い貢献者グループと関わっていることを示す方法です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3892,6 +3982,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065309Z" creationid="miura" creationdate="20261211T065309Z">
         <seg>練習問題</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Existing CODEOWNERS of the area (or, if none, `@linkml/core-team`) review the PR.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222136Z" creationid="miura" creationdate="20261215T222136Z">
+        <seg>その地域の既存のCODEOWNER(またはいない場合は`@linkml/core-team`)がPRを確認します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5797,6 +5895,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>If no CODEOWNER engages with a PR within one month, any core-team member may approve and merge it (see &lt;a1&gt;Avoiding review bottlenecks&lt;/a1&gt;).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222003Z" creationid="miura" creationdate="20261215T222003Z">
+        <seg>1か月以内にCODEOWNERがPRに関与しない場合、コアチームのメンバーが承認し合併することができます(レビューの&lt;a1&gt;ボトルネック回避&lt;/a1&gt;を参照)。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>If no setting name is passed, show entire config</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015651Z" creationid="miura" creationdate="20261212T015651Z">
@@ -5996,6 +6103,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030743Z" creationid="miura" creationdate="20261212T030743Z">
         <seg>別の形式(e.g. html)を指定する場合は、各エンティティタイプごとにテンプレートを組み込んだtemplate_directory引数を指定する必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If your availability is limited, say so — we can still add you, but it helps to know, and you may want a co-owner to share the load.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222012Z" creationid="miura" creationdate="20261215T222012Z">
+        <seg>もしあなたの都合が限られているなら、そのことを伝えてください——まだ追加できますが、知っておくと助かりますし、負担を分担してもらう共同オーナーが欲しいかもしれません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6227,6 +6343,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151302Z" creationid="miura" creationdate="20261212T151302Z">
         <seg>マークダウンジェネレーターのような一部のジェネレーターでは、`Organization_name`のような「誘導」スロットが見られます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>In the PR description, include:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222042Z" creationid="miura" creationdate="20261215T222042Z">
+        <seg>PRの説明には以下を含めてください:</seg>
       </tuv>
     </tu>
     <tu>
@@ -6585,6 +6710,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T014819Z" creationid="miura" creationdate="20261212T014819Z">
         <seg>この本編のLinkMLガイドよりも、言語的によりフォーマルな内容になっています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>It is picked up and put down as circumstances and the project change.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222150Z" creationid="miura" creationdate="20261215T222150Z">
+        <seg>状況やプロジェクトの変化に応じて、その内容は拾い上げられ、また片付けられます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7856,6 +7990,24 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>No justification required.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222158Z" creationid="miura" creationdate="20261215T222158Z">
+        <seg>正当化は必要ありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>No separate request issue — just open a PR.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222017Z" creationid="miura" creationdate="20261215T222017Z">
+        <seg>別個の申請問題はなく、単にPRを開設すればいいです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>No, not at this time.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012415Z" creationid="miura" creationdate="20261213T012415Z">
@@ -8246,6 +8398,22 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Open a PR against `.github/CODEOWNERS` adding yourself (and ideally a co-owner) to the relevant path(s).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222039Z" creationid="miura" creationdate="20261215T222039Z">
+        <seg>`.github/CODEOWNERS` に対してPRを開き、自分(できれば共同所有者)を該当パスに追加してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Open a PR temporarily removing yourself with a note about when you expect to return, and add yourself back when you do.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222232Z" creationid="miura" creationdate="20261215T222208Z">
+        <seg>PRを一時的に自分で外し、復帰予定日を記載して、戻ったら自分も戻すとよいでしょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Optional Java 17 record implementation (deprecated, use --template-variant=records instead)</seg>
@@ -8558,6 +8726,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T062031Z" creationid="miura" creationdate="20261213T062031Z">
         <seg>PMID: 29688354; [PMC5819722](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819722)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>PR description template</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222140Z" creationid="miura" creationdate="20261215T222140Z">
+        <seg>PR説明テンプレート</seg>
       </tuv>
     </tu>
     <tu>
@@ -9258,6 +9435,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065956Z" creationid="miura" creationdate="20261211T065956Z">
         <seg>現時点では、このコンテナには「persons」という単一の属性／スロットしかありません。これは、`Person`のインスタンスを格納するだけでよいからです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Rough consensus is sufficient.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222139Z" creationid="miura" creationdate="20261215T222139Z">
+        <seg>大まかな合意で十分です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10112,6 +10298,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130422Z" creationid="miura" creationdate="20261212T130422Z">
         <seg>Stephan Heunis</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Stepping down</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222143Z" creationid="miura" creationdate="20261215T222143Z">
+        <seg>退任</seg>
       </tuv>
     </tu>
     <tu>
@@ -11024,6 +11219,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The process</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222015Z" creationid="miura" creationdate="20261215T222015Z">
+        <seg>プロセス</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>The project team is obligated to maintain confidentiality with regard to the reporter of an incident.</seg>
@@ -11221,6 +11425,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>There is no expectation to justify the break, and no clock running against you while you are away.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222210Z" creationid="miura" creationdate="20261215T222210Z">
+        <seg>休憩を正当化する必要もないし、留守中に時間に逆らうこともありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>These are used to make inline examples</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030846Z" creationid="miura" creationdate="20261212T030846Z">
@@ -11252,6 +11465,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004508Z" creationid="miura" creationdate="20261212T004508Z">
         <seg>これらは、それぞれのパスに関するデフォルト設定を上書きします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>These should be non-trivial contributions that demonstrate you understand the area's internals.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222052Z" creationid="miura" creationdate="20261215T222052Z">
+        <seg>これらは、その分野の内部構造を理解していることを示す、決して些細なものではない貢献であるべきです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -13261,6 +13483,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T014556Z" creationid="miura" creationdate="20261212T014556Z">
         <seg>[LinkML 用の公式 Docker/OCI イメージ](https://hub.docker.com/r/linkml/linkml)も使用できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>You can always be added back later.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222200Z" creationid="miura" creationdate="20261215T222200Z">
+        <seg>後でいつでも再加えることができます。</seg>
       </tuv>
     </tu>
     <tu>
