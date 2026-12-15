@@ -2441,6 +2441,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Be a member of the &lt;a0&gt;`developers-collaborators`&lt;/a0&gt; team.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135254Z" creationid="miura" creationdate="20261215T135254Z">
+        <seg>&lt;a0&gt;開発者協力者&lt;/a0&gt;チームのメンバーになりましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Be a member of the [`developers-collaborators`](https://github.com/orgs/linkml/teams/developers-collaborators) team.</seg>
@@ -5122,6 +5130,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>Have a track record of &lt;b0&gt;sustained, quality contributions&lt;/b0&gt; to the area in question, demonstrated over an extended period.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135305Z" creationid="miura" creationdate="20261215T135305Z">
+        <seg>対象分野に対して長期間にわたって持続的かつ質の高い貢献を行ってきた実績があること。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Helpful in including deprecated classes and slots in a separate YAML, and including it when necessary but not by default (e.g. in documentation or for backwards compatibility)</seg>
@@ -5876,6 +5893,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>If you are not yet, see the &lt;a1&gt;contributor hierarchy&lt;/a1&gt; for how to join.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135301Z" creationid="miura" creationdate="20261215T135301Z">
+        <seg>まだ参加していない場合は、参加方法については&lt;a1&gt;投稿者階層&lt;/a1&gt;を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>If you are not yet, see the [contributor hierarchy](contributor-hierarchy.md) for how to join.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125322Z" creationid="miura" creationdate="20261212T125322Z">
@@ -6523,6 +6549,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T014819Z" creationid="miura" creationdate="20261212T014819Z">
         <seg>この本編のLinkMLガイドよりも、言語的によりフォーマルな内容になっています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>It is the primary path between &lt;a0&gt;"collaborator"&lt;/a0&gt; and &lt;a1&gt;"core developer"&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135215Z" creationid="miura" creationdate="20261215T135215Z">
+        <seg>これは、&lt;a0&gt;共同研究者&lt;/a0&gt;と&lt;a1&gt;コア開発者&lt;/a1&gt;の間の主要な経路です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10532,6 +10566,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>The arrangement is &lt;b0&gt;collaborative&lt;/b0&gt;: stewardship comes with real decision-making weight in an area, and a steward who has carried that work should not feel their judgement is treated as advisory or their voice as one input among many.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135128Z" creationid="miura" creationdate="20261215T135128Z">
+        <seg>この取り決めは&lt;b0&gt;協働的&lt;/b0&gt;す。スチュワードシップには、その分野における実際の意思決定の重みが伴います。そして、その仕事を担ってきたスチュワードは、自分の判断が助言として扱われたり、声が多くの意見のひとつに過ぎないと感じるべきではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>The attribute slot can be used to avoid having to specify the slot separately</seg>
@@ -10547,6 +10589,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010758Z" creationid="miura" creationdate="20261212T010758Z">
         <seg>属性の構文は、単にこれを便利にするための仕組みに過ぎませんが、再利用の観点からは、スロットを明示的に宣言する方が好まれることがよくあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The baseline expectation is &lt;b1&gt;at least six merged PRs in the area, spanning at least six months&lt;/b1&gt; — a burst of ten PRs in a single week, however high in quality, does not by itself demonstrate the long-term familiarity that codeownership requires.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135345Z" creationid="miura" creationdate="20261215T135345Z">
+        <seg>管理する領域のPRは、レビュー依頼からおよそ&lt;b0&gt;2週間**以内に実質的なレビューを受け取れることが、慣習的に期待されています。</seg>
       </tuv>
     </tu>
     <tu>
