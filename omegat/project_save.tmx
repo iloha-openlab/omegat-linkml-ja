@@ -1307,6 +1307,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;b0&gt;Clock start.&lt;/b0&gt; The month starts when review is formally requested — typically when the PR is opened in a non-draft state, or when it is moved out of draft and a CODEOWNER is auto-requested as reviewer.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134616Z" creationid="miura" creationdate="20261215T134616Z">
+        <seg>&lt;b0&gt;期間の開始。&lt;/b0&gt; 期間は、レビューが正式に依頼された時点で開始されます。通常、PRがドラフト状態以外で作成されたとき、またはドラフト状態から移行され、CODEOWNERがレビュー担当として自動的に依頼されたときです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;Develop in line with LinkML's design principles.&lt;/b0&gt; Where the project has established architectural directions (the meta-model, generator interfaces, validation semantics, schema-driven workflows), changes in your area should remain consistent with them.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134226Z" creationid="miura" creationdate="20261215T134226Z">
@@ -1332,10 +1340,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;b0&gt;Good-faith escalation.&lt;/b0&gt; Before invoking the fallback, the PR author (or an interested core developer) should ping the CODEOWNER at least once in the PR and wait a few days.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134654Z" creationid="miura" creationdate="20261215T134654Z">
+        <seg>&lt;b0&gt;誠意あるエスカレーション。&lt;/b0&gt; フォールバックを発動する前に、PRの作成者（または関心のあるコア開発者）は、PR内でCODEOWNERに少なくとも1回は連絡を取り、数日間待つ必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;Governance rules&lt;/b0&gt; — `CODEOWNERS` itself and the governance documents in `docs/maintainers/` are owned by `@linkml/core-team` to prevent accidental self-appointments.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T133939Z" creationid="miura" creationdate="20261215T133939Z">
         <seg>&lt;b0&gt;ガバナンスに関する規則&lt;/b0&gt; — `CODEOWNERS` 自体および `docs/maintainers/` にあるガバナンス文書は、意図しない自己任命を防ぐため、`@linkml/core-team` が所有しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;If no CODEOWNER has reviewed a PR within one month of review being requested, any member of the &lt;a1&gt;`core-team`&lt;/a1&gt; may approve and merge it.&lt;/b0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134559Z" creationid="miura" creationdate="20261215T134559Z">
+        <seg>&lt;b0&gt;レビュー依頼から1か月以内に、共同所有者の誰もそのPRをレビューしなかった場合、&lt;a1&gt;`core-team`&lt;/a1&gt;のメンバーであれば誰でも、そのPRを承認し、マージすることができます。&lt;/b0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -1377,6 +1401,22 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134312Z" creationid="miura" creationdate="20261215T134312Z">
         <seg>&lt;b0&gt;プルリクエストは速やかにレビューしてください。&lt;/b0&gt; 平均レビュー所要時間は、CODEOWNERの取り組み姿勢を示す最も明確な指標となります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;What counts as "review".&lt;/b0&gt; Any substantive review activity by a CODEOWNER counts: an approval, a "changes requested" review, or review comments that engage with the content of the PR.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134641Z" creationid="miura" creationdate="20261215T134641Z">
+        <seg>&lt;b0&gt;「レビュー」とは何を指すのか。&lt;/b0&gt; 共同所有者による実質的なレビュー活動はすべて対象となります。具体的には、承認、「変更依頼」のレビュー、またはプルリクエストの内容に言及したレビューコメントなどが該当します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Who can invoke it.&lt;/b0&gt; Any member of `core-team` can provide the fallback approval.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134709Z" creationid="miura" creationdate="20261215T134709Z">
+        <seg>&lt;b0&gt;誰がこれを実行できるか。&lt;/b0&gt;  `core-team` のメンバーであれば誰でも、フォールバック承認を行うことができます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1814,6 +1854,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004904Z" creationid="miura" creationdate="20261212T004904Z">
         <seg>これらの期待事項に対する構造的なチェックがワークフローに組み込まれています。**すべてのプルリクエスト（PR）は、作成者以外の少なくとも1名によるレビューが必要**であり、これはCODEOWNERSやコア開発者が作成したPRも例外ではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A structural check on these expectations is built into the workflow: &lt;b0&gt;all PRs require review from at least one other person who is not the author&lt;/b0&gt;, including PRs authored by CODEOWNERS or core developers.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134437Z" creationid="miura" creationdate="20261215T134437Z">
+        <seg>これらの期待事項に対する構造的なチェックがワークフローに組み込まれています。&lt;b0&gt;すべてのプルリクエスト（PR）は、作成者以外の少なくとも1名によるレビューが必要&lt;/b0&gt;であり、これはCODEOWNERSやコア開発者が作成したPRも例外ではありません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2609,6 +2657,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T005027Z" creationid="miura" creationdate="20261212T005027Z">
         <seg>「CODEOWNERS」はスチュワードシップのシグナルであり、**拒否権ではありません**。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>CODEOWNERS is a stewardship signal, &lt;b0&gt;not a veto&lt;/b0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134520Z" creationid="miura" creationdate="20261215T134520Z">
+        <seg>「CODEOWNERS」はスチュワードシップのシグナルであり、&lt;b0&gt;拒否権ではありません&lt;/b0&gt;。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9075,6 +9131,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065956Z" creationid="miura" creationdate="20261211T065956Z">
         <seg>現時点では、このコンテナには「persons」という単一の属性／スロットしかありません。これは、`Person`のインスタンスを格納するだけでよいからです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Rules covering them are marked `EXPERIMENT` in &lt;a0&gt;`.github/CODEOWNERS`&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134507Z" creationid="miura" creationdate="20261215T134507Z">
+        <seg>これらに関するルールは、&lt;a0&gt;`.github/CODEOWNERS`&lt;/a0&gt; において `EXPERIMENT` とマークされています。</seg>
       </tuv>
     </tu>
     <tu>
