@@ -896,10 +896,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;DataHarmonizer&lt;/a0&gt; is an ontology-based curation tool that is being adapted to LinkML</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115509Z" creationid="miura" creationdate="20261215T115509Z">
+        <seg>&lt;a0&gt;DataHarmonizer&lt;/a0&gt;は、LinkMLに適応が進められているオントロジーベースのカレーションツールです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;LinkML Metamodel docs&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T113011Z" creationid="miura" creationdate="20261215T113011Z">
         <seg>&lt;a0&gt;LinkML Metamodel docs&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;LinkML-OWL&lt;/a0&gt; allows for generation of complex OWL axioms from datamodels</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115430Z" creationid="miura" creationdate="20261215T115430Z">
+        <seg>&lt;a0&gt;LinkML-OWL&lt;/a0&gt; を使用すると、データモデルから複雑な OWL 公理を生成することができます</seg>
       </tuv>
     </tu>
     <tu>
@@ -916,6 +932,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T113014Z" creationid="miura" creationdate="20261215T113014Z">
         <seg>&lt;a0&gt;SSSOM docs&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;SchemaSheets&lt;/a0&gt; converts between spreadsheets and schemas</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115448Z" creationid="miura" creationdate="20261215T115448Z">
+        <seg>&lt;a0&gt;SchemaSheets&lt;/a0&gt; は、スプレッドシートとスキーマの相互変換を行います。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1875,6 +1899,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131609Z" creationid="miura" creationdate="20261212T131609Z">
         <seg>AI、科学的機械学習、エージェントワークフローがエネルギー省(DOE)の科学の中心となる中、機械で実行可能なメタデータはデータセットだけでなく、モデル、エージェント、ソフトウェア、コンピューティングリソースもカバーしなければなりません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>As always, you can consult the &lt;a0&gt;FAQ&lt;/a0&gt; if you have issues.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115610Z" creationid="miura" creationdate="20261215T115610Z">
+        <seg>いつものように、問題が発生した場合は、&lt;a0&gt;FAQ&lt;/a0&gt;をご参照ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6579,6 +6611,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>LinkML is part of a growing &lt;a0&gt;ecosystem&lt;/a0&gt; of general purpose tools that make curating, mapping, ingesting, and organizing data much easier</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115343Z" creationid="miura" creationdate="20261215T115343Z">
+        <seg>LinkMLは、データのキュレーション、マッピング、取り込み、整理を大幅に容易にする汎用ツールの、拡大を続ける&lt;a0&gt;エコシステム&lt;/a0&gt;の一部です</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>LinkML is part of a growing [ecosystem](../ecosystem) of general purpose tools that make curating, mapping, ingesting, and organizing data much easier</seg>
@@ -8875,6 +8915,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>See the &lt;a0&gt;examples&lt;/a0&gt; pages</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115544Z" creationid="miura" creationdate="20261215T115544Z">
+        <seg>&lt;a0&gt;例&lt;/a0&gt;のページをご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>See the &lt;a0&gt;generators&lt;/a0&gt; section for more cli entrypoints, or &lt;a1&gt;continue to the tutorial&lt;/a1&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T111838Z" creationid="miura" creationdate="20261215T111838Z">
@@ -9617,6 +9665,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T005317Z" creationid="miura" creationdate="20261212T005317Z">
         <seg>LinkMLランタイムは、生成されたデータモデルクラスに必要なメソッドや、PythonオブジェクトをYAML、JSON、RDF、TSVに変換するためのユーティリティを提供する、独立したPythonライブラリです：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The LinkML schema language is itself &lt;a0&gt;defined in LinkML&lt;/a0&gt;, and we use our own toolchain for working with it!</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115530Z" creationid="miura" creationdate="20261215T115530Z">
+        <seg>LinkMLスキーマ言語自体は&lt;a0&gt;LinkMLで定義されています&lt;/a0&gt;、そして私たちはそれを扱うために独自のツールチェーンを使用しています！</seg>
       </tuv>
     </tu>
     <tu>
@@ -11535,6 +11591,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015201Z" creationid="miura" creationdate="20261212T015201Z">
         <seg>私たちは、GTP-3 API を介して言語モデルを導入し統合するツールを開発しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>We assume that you already have LinkML &lt;a0&gt;installed&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115558Z" creationid="miura" creationdate="20261215T115558Z">
+        <seg>すでに LinkML &lt;a0&gt;インストール&lt;/a0&gt;をお持ちであることを前提とします</seg>
       </tuv>
     </tu>
     <tu>
@@ -14333,6 +14397,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151431Z" creationid="miura" creationdate="20261212T151431Z">
         <seg>doi: [10.1093/gigascience/giaf152](https://doi.org/10.1093/gigascience/giaf152)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>easy &lt;a0&gt;programmatic manipulation of schemas&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115322Z" creationid="miura" creationdate="20261215T115322Z">
+        <seg>簡単な&lt;a0&gt;スキーマのプログラム操作&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
