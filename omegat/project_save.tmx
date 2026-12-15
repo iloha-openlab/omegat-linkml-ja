@@ -1315,10 +1315,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;b0&gt;Core-team override.&lt;/b0&gt; If discussion does not produce convergence and the change is consistent with documented LinkML design principles, the &lt;a1&gt;`core-team`&lt;/a1&gt; may approve and merge the PR over the CODEOWNER's objection.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134946Z" creationid="miura" creationdate="20261215T134946Z">
+        <seg>&lt;b0&gt;コアチームのオーバーライド。&lt;/b0&gt; 議論で収斂が見られず、変更が文書化されたLinkML設計原則に沿った場合、&lt;a1&gt;`コアチーム`&lt;/a1&gt;はCODEOWNERの異議を無視してPRを承認し統合することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;Develop in line with LinkML's design principles.&lt;/b0&gt; Where the project has established architectural directions (the meta-model, generator interfaces, validation semantics, schema-driven workflows), changes in your area should remain consistent with them.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134226Z" creationid="miura" creationdate="20261215T134226Z">
         <seg>&lt;b0&gt;LinkMLの設計原則に沿って開発を行ってください。&lt;/b0&gt; プロジェクトにおいてアーキテクチャの方向性（メタモデル、ジェネレータインターフェース、検証セマンティクス、スキーマ駆動型ワークフロー）が確立されている場合、担当領域における変更はそれらと整合性を保つ必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Discussion first.&lt;/b0&gt; Most disagreements resolve when both sides articulate the underlying design principle and trade-off explicitly, in the PR or in a linked governance issue.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134909Z" creationid="miura" creationdate="20261215T134909Z">
+        <seg>&lt;b0&gt;まずは議論から。&lt;/b0&gt;ほとんどの意見の相違は、双方が基礎となる設計原則やトレードオフを明確に、PRや関連するガバナンス問題で明確に述べることで解決します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1364,6 +1380,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;b0&gt;Intent.&lt;/b0&gt; The goal is to prevent stalled PRs, not to route around stewards.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134805Z" creationid="miura" creationdate="20261215T134805Z">
+        <seg>&lt;b0&gt;意図。&lt;/b0&gt; 目的は停滞したプルリクエストを防ぐことであって、スチュワードを迂回することではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;LinkML: an open data modeling framework&lt;/b0&gt;.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T151346Z" creationid="miura" creationdate="20261213T151346Z">
@@ -1377,6 +1401,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T133825Z" creationid="miura" creationdate="20261215T133825Z">
         <seg>特定のディレクトリ(例:'packages/linkml/src/linkml/generators/pydanticgen/'、'packages/linkml/src/linkml/generators/yarrrmlgen.py')に対して、コードの管理を自ら志願したディレクトリに対する&lt;b0&gt;ジェネレーターごと/サブシステムごとのルール&lt;/b0&gt;。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Realignment of stewardship.&lt;/b0&gt; If the misalignment between a CODEOWNER and the project's direction is persistent across many PRs in an area, repeated case-by-case overrides become a poor substitute for a clear stewardship arrangement.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135000Z" creationid="miura" creationdate="20261215T135000Z">
+        <seg>&lt;b0&gt;スチュワードシップの再調整。&lt;/b0&gt; CODEOWNERとプロジェクトの方向性の不一致が、ある地域の多くのPRで持続する場合、ケースバイケースの繰り返されるオーバーライドは、明確なスチュワードシップの取り決めの代わりにはならない。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1401,6 +1433,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134312Z" creationid="miura" creationdate="20261215T134312Z">
         <seg>&lt;b0&gt;プルリクエストは速やかにレビューしてください。&lt;/b0&gt; 平均レビュー所要時間は、CODEOWNERの取り組み姿勢を示す最も明確な指標となります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Scope.&lt;/b0&gt; The fallback applies to review approval only.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134753Z" creationid="miura" creationdate="20261215T134753Z">
+        <seg>&lt;b0&gt;スコープ。&lt;/b0&gt; フォールバックはレビュー承認にのみ適用されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5657,6 +5697,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T013029Z" creationid="miura" creationdate="20261212T012847Z">
         <seg>もし ``config_file`` が相対フォルダ指定なら、必ずユーザディレクトリ配下にしてください</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If a CODEOWNER consistently cannot meet the 1-month window, consider stepping down (see &lt;a0&gt;Stepping down&lt;/a0&gt;) or adding co-owners so that review is not dependent on a single person.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134838Z" creationid="miura" creationdate="20261215T134838Z">
+        <seg>CODEOWNERが1か月の期間を一貫して守れない場合は、退任(&lt;a0&gt;退任&lt;/a0&gt;を参照))を考えるか、共同所有者を追加して、審査が一人の人物に依存しないようにすることを検討します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10460,6 +10508,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The appropriate response is to revisit ownership of the area; see &lt;a1&gt;Stepping down&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T135015Z" creationid="miura" creationdate="20261215T135015Z">
+        <seg>適切な対応は、その領域の所有権を再検討することです。&lt;a1&gt;退任&lt;/a1&gt;を参照。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The appropriate response is to revisit ownership of the area; see [Stepping down](#stepping-down).</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125139Z" creationid="miura" creationdate="20261212T125122Z">
@@ -11132,6 +11188,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>They are expected to do a normal substantive review — the fallback removes the &lt;i1&gt;requirement&lt;/i1&gt; for CODEOWNER approval, not the need for &lt;i2&gt;some&lt;/i2&gt; informed approval.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134738Z" creationid="miura" creationdate="20261215T134738Z">
+        <seg>彼らは通常の実質的レビューを行うことが求められており、その代替案はCODEOWNERの承認という&lt;i1&gt;要件&lt;/i1&gt;を取り除くものであり、&lt;i2&gt;ある程度&lt;/i2&gt;情報に基づく承認が必要になるわけではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>They do not need to be the PR author.</seg>
@@ -11656,6 +11720,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130247Z" creationid="miura" creationdate="20261212T130247Z">
         <seg>LinkML Slack ワークスペースに参加するには、この[フォーム](https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog)にご記入ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>To make this policy effective in GitHub's UI, an &lt;a0&gt;admin&lt;/a0&gt; may temporarily remove the CODEOWNER requirement for a specific PR once the month has elapsed, or the policy may be encoded in a bot in the future.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134856Z" creationid="miura" creationdate="20261215T134856Z">
+        <seg>このポリシーをGitHubのUIで効果的にするためには、&lt;a0&gt;admin&lt;/a0&gt;が1か月経過後に特定のPRに対するCODEOWNER要件を一時的に解除したり、将来的にボットにポリシーがエンコードされる場合があります。</seg>
       </tuv>
     </tu>
     <tu>
