@@ -1299,6 +1299,31 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;b0&gt;Act in the interest of the broader LinkML community&lt;/b0&gt; — its users, downstream packages, and the long-term cohesion of the project — and not only their own technical preferences for an area.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134209Z" creationid="miura" creationdate="20261215T134209Z">
+        <seg>&lt;b0&gt;LinkMLコミュニティ全体&lt;/b0&gt; — すなわち、そのユーザー、下流のパッケージ、そしてプロジェクトの長期的な結束 — の利益を考慮して行動し、特定の分野における自分自身の技術的な好みだけに固執しないようにしてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Develop in line with LinkML's design principles.&lt;/b0&gt; Where the project has established architectural directions (the meta-model, generator interfaces, validation semantics, schema-driven workflows), changes in your area should remain consistent with them.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134226Z" creationid="miura" creationdate="20261215T134226Z">
+        <seg>&lt;b0&gt;LinkMLの設計原則に沿って開発を行ってください。&lt;/b0&gt; プロジェクトにおいてアーキテクチャの方向性（メタモデル、ジェネレータインターフェース、検証セマンティクス、スキーマ駆動型ワークフロー）が確立されている場合、担当領域における変更はそれらと整合性を保つ必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Engage constructively with proposals from the wider project&lt;/b0&gt;, including ones you would not have written yourself, when they are consistent with the project's direction.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134258Z" creationid="miura" creationdate="20261215T134258Z">
+        <seg>プロジェクト全体の提案、自分が書かないような提案であっても、プロジェクトの方向性と一貫している場合は&lt;b0&gt;建設的に関わりましょう&lt;/b0&gt;。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;FAIR principles and the IEDB: short-term improvements and a long-term vision of OBO-foundry mediated machine-actionable interoperability&lt;/b0&gt;.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T150925Z" creationid="miura" creationdate="20261213T150925Z">
@@ -1344,6 +1369,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T142621Z" creationid="miura" creationdate="20261213T142621Z">
         <seg>&lt;b0&gt;必須&lt;/b0&gt; Markdown ファイルを書き込むディレクトリへのパス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Review PRs in a timely manner.&lt;/b0&gt; Average time-to-review is the clearest signal of a CODEOWNER's commitment.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134312Z" creationid="miura" creationdate="20261215T134312Z">
+        <seg>&lt;b0&gt;プルリクエストは速やかにレビューしてください。&lt;/b0&gt; 平均レビュー所要時間は、CODEOWNERの取り組み姿勢を示す最も明確な指標となります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2405,6 +2438,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004607Z" creationid="miura" creationdate="20261212T004552Z">
         <seg>リストに掲載されると、ご自身のパスに関連するプルリクエストについては、**必ず**承認が必要となります（ただし、後述の[1か月のフォールバック](#avoiding-review-bottlenecks-the-1-month-fallback)が適用される場合があります）。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Being listed &lt;b0&gt;does&lt;/b0&gt; make your approval required on PRs touching your paths (subject to the &lt;a1&gt;1-month fallback&lt;/a1&gt; below).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134136Z" creationid="miura" creationdate="20261215T134136Z">
+        <seg>リストに掲載されると、ご自身のパスに関連するプルリクエストについては、&lt;b0&gt;必ず&lt;/b0&gt;承認が必要となります（ただし、後述の&lt;a1&gt;1か月のフォールバック&lt;/a1&gt;が適用される場合があります）。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10458,6 +10499,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>The cultural expectation is that most PRs in an owned area receive a substantive review within roughly &lt;b1&gt;two weeks&lt;/b1&gt; of review being requested.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134327Z" creationid="miura" creationdate="20261215T134327Z">
+        <seg>管理する領域のPRは、レビュー依頼からおよそ&lt;b1&gt;2週間&lt;/b1&gt; 以内に実質的なレビューを受け取れることが、慣習的に期待されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>The current default is to use a JSON Schema validator.</seg>
@@ -12340,6 +12389,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>We have not yet adopted a formal numeric threshold here — the &lt;a2&gt;1-month fallback&lt;/a2&gt; is the safety net, not the target.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134409Z" creationid="miura" creationdate="20261215T134409Z">
+        <seg>ここではまだ正式な数値の閾値を採択していません——&lt;a2&gt;1か月のフォールバック&lt;/a2&gt;措置は目標ではなくセーフティネットです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>We have not yet adopted a formal numeric threshold here — the [1-month fallback](#avoiding-review-bottlenecks-the-1-month-fallback) is the safety net, not the target.</seg>
@@ -12637,6 +12694,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004632Z" creationid="miura" creationdate="20261212T004603Z">
         <seg>可能な限り、各ルールには**少なくとも2名**を記載するようにしてください。そうすることで、1人のスチュワードが不在の場合でも、レビューが滞ることがなくなります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Where possible, each rule should list &lt;b0&gt;at least two people&lt;/b0&gt; so review is not blocked when one steward is unavailable.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T134148Z" creationid="miura" creationdate="20261215T134148Z">
+        <seg>可能な限り、各ルールには&lt;b0&gt;少なくとも2名&lt;/b0&gt;を記載するようにしてください。そうすることで、1人のスチュワードが不在の場合でも、レビューが滞ることがなくなります。</seg>
       </tuv>
     </tu>
     <tu>
