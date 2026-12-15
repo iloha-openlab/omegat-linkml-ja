@@ -2288,6 +2288,22 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Always make sure to use `assert` statements to compare the expected value with the actual value, rather than simply printing or logging the expected and actual values.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224235Z" creationid="miura" creationdate="20261215T224235Z">
+        <seg>期待値と実際の値を単に印刷またはログ付けするのではなく、必ず`assert`文を使用して期待値と実際の値を比較してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Always use import variables such as `INPUT_DIR`, `OUTPUT_DIR` and use `os.path.join()` to make file paths.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224355Z" creationid="miura" creationdate="20261215T224355Z">
+        <seg>ファイルパスを作成するには、常に `INPUT_DIR` や `OUTPUT_DIR` などのインポート変数を使用し、ファイルパスを作成するには `os.path.join()` を用いてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Ambiguity</seg>
@@ -2577,6 +2593,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121757Z" creationid="miura" creationdate="20261212T121757Z">
         <seg>上書き可能なテンプレート:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Avoid using `print` statements for logging purposes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224243Z" creationid="miura" creationdate="20261215T224243Z">
+        <seg>ログ記録目的で`print`文の使用は避けてください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4801,6 +4825,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T072618Z" creationid="miura" creationdate="20261211T072618Z">
         <seg>参考文献</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>General Tips</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224224Z" creationid="miura" creationdate="20261215T224224Z">
+        <seg>一般的なアドバイス</seg>
       </tuv>
     </tu>
     <tu>
@@ -8174,6 +8207,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Never hardcode any file paths.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224325Z" creationid="miura" creationdate="20261215T224325Z">
+        <seg>ファイルパスをハードコードしてはいけません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>New language features are always added to be backwards compatible with existing schemas.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132231Z" creationid="miura" creationdate="20261212T132231Z">
@@ -9818,6 +9860,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T002601Z" creationid="miura" creationdate="20261212T002601Z">
         <seg>以下のコマンドを実行すると、コンソールにエラーが表示されます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Running the test suite may change many files in the `output` folders accompanying the sub test suites which overloads the `git status` lists with unnecessary file changes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224416Z" creationid="miura" creationdate="20261215T224416Z">
+        <seg>テストスイートを実行すると、サブテストスイートに付属する `output` フォルダ内の多くのファイルが変更され、そのせいで `git status` リストに不要なファイル変更が過剰に増加する可能性があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12143,6 +12193,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>This ensures that the tests will run independent of the OS they are running on.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224358Z" creationid="miura" creationdate="20261215T224358Z">
+        <seg>これにより、テストが実行されているOSに依存して独立して実行されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>This flexibility allows an entity to be treated as both a class (concept) and an individual (instance), depending on the context in which it is used.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222411Z" creationid="miura" creationdate="20261214T222411Z">
@@ -12853,6 +12912,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012306Z" creationid="miura" creationdate="20261212T012306Z">
         <seg>[gen-sqltables](/generators/sqltable) コマンドを使用して SQL スキーマを作成します:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Use the `logging` module natively provided by Python appropriately with its various logging levels like `DEBUG`, `INFO`, `ERROR`, etc.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224302Z" creationid="miura" creationdate="20261215T224302Z">
+        <seg>Python がネイティブに提供している`logging`モジュールを、`DEBUG`、`INFO`、`ERROR` などのさまざまなログレベルを適切に活用してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14040,6 +14107,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055937Z" creationid="miura" creationdate="20261211T055937Z">
         <seg>インストールが正常に完了したかどうかは、次のように確認できます：</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>You can create a config file by copying the &lt;a0&gt;test_config.ini.example&lt;/a0&gt; to a `test_config.ini` file and making changes, for example, to the logging levels:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224323Z" creationid="miura" creationdate="20261215T224323Z">
+        <seg>&lt;a0&gt;test_config.ini.example&lt;/a0&gt;を `test_config.ini` ファイルにコピーし、ログレベルを変更することで設定ファイルを作成できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -15763,6 +15838,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015841Z" creationid="miura" creationdate="20261212T015841Z">
         <seg>`run-tutorial`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>`skip`, `xfail` - see &lt;a0&gt;skip and xfail docs&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T224217Z" creationid="miura" creationdate="20261215T224217Z">
+        <seg>`skip`, `xfail` -  &lt;a0&gt;Skip および Xfail ドキュメント&lt;/a0&gt;を参照してください</seg>
       </tuv>
     </tu>
     <tu>
