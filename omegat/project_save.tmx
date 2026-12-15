@@ -872,10 +872,50 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Biolink Model docs&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T113005Z" creationid="miura" creationdate="20261215T113005Z">
+        <seg>&lt;a0&gt;Biolink Model docs&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;CCDH Model docs&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T113007Z" creationid="miura" creationdate="20261215T113007Z">
+        <seg>&lt;a0&gt;CCDH Model docs&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Compatibility with RDF tooling&lt;/a0&gt;, without committing to an RDF stack</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T112622Z" creationid="miura" creationdate="20261215T112622Z">
         <seg>&lt;a0&gt;RDFツールとの互換性&lt;/a0&gt;、特定のRDFスタックに縛られることなく</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;LinkML Metamodel docs&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T113011Z" creationid="miura" creationdate="20261215T113011Z">
+        <seg>&lt;a0&gt;LinkML Metamodel docs&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;NMDC docs&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T113008Z" creationid="miura" creationdate="20261215T113008Z">
+        <seg>&lt;a0&gt;NMDC docs&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;SSSOM docs&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T113014Z" creationid="miura" creationdate="20261215T113014Z">
+        <seg>&lt;a0&gt;SSSOM docs&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -1289,6 +1329,22 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055136Z" creationid="miura" creationdate="20261211T055136Z">
         <seg>スキーマ、データ辞書、標準、メタデータを表現するための*標準*</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A &lt;i0&gt;reference tool stack&lt;/i0&gt; for doing things with artefacts that conform to the standard</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T113054Z" creationid="miura" creationdate="20261215T113054Z">
+        <seg>標準に準拠したアーティファクトを扱うための&lt;i0&gt;リファレンスツールスタック&lt;/i0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A &lt;i0&gt;standard&lt;/i0&gt; for representing schemas, data dictionaries, standards, and metadata</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T113031Z" creationid="miura" creationdate="20261215T113031Z">
+        <seg>スキーマ、データ辞書、標準、メタデータを表現するための&lt;i0&gt;標準&lt;/i0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -3921,6 +3977,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151620Z" creationid="miura" creationdate="20261212T151620Z">
         <seg>一般的に、ミキシン階層とis_a階層は層別に分類されるべきです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Generate &lt;a0&gt;SQL Schemas&lt;/a0&gt; or  &lt;a1&gt;SQL Alchemy&lt;/a1&gt; for use with relational databases and validate your database with &lt;a2&gt;SQL Validation&lt;/a2&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T112959Z" creationid="miura" creationdate="20261215T112959Z">
+        <seg>リレーショナルデータベースで使用するための &lt;a0&gt;SQLスキーマ&lt;/a0&gt; または &lt;a1&gt;SQL Alchemy&lt;/a1&gt; を生成し、&lt;a2&gt;SQL Validation&lt;/a2&gt; を使用してデータベースの検証をができます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9391,6 +9455,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The &lt;a0&gt;core LinkML toolchain&lt;/a0&gt; is written in Python allows for:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T113111Z" creationid="miura" creationdate="20261215T113111Z">
+        <seg>&lt;a0&gt;コア LinkML ツールチェーン&lt;/a0&gt; は Python で記述されており、以下を可能にします:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The &lt;a0&gt;linkml-model&lt;/a0&gt; repository (metamodel/schema) uses CC0</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T143206Z" creationid="miura" creationdate="20261213T143206Z">
@@ -14091,6 +14163,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030730Z" creationid="miura" creationdate="20261212T030730Z">
         <seg>csv | tsv</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>data &lt;a0&gt;conversion&lt;/a0&gt; between JSON, TSV, and RDF (where that data &lt;i1&gt;conforms&lt;/i1&gt; to a LinkML schema)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115248Z" creationid="miura" creationdate="20261215T115248Z">
+        <seg>データ&lt;a0&gt;変換&lt;/a0&gt; JSON、TSV、RDF(そのデータがLinkMLスキーマに&lt;i1&gt;準拠&lt;/i1&gt;する場合)</seg>
       </tuv>
     </tu>
     <tu>
