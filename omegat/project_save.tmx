@@ -1467,6 +1467,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;b0&gt;Realignment with project direction.&lt;/b0&gt; Occasionally, a CODEOWNER's vision for an area diverges materially from where the wider LinkML project is going, and case-by-case &lt;a1&gt;project-direction overrides&lt;/a1&gt; become a poor substitute for a clear stewardship arrangement.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222435Z" creationid="miura" creationdate="20261215T222312Z">
+        <seg>&lt;b0&gt;プロジェクトの方向性との再調整。&lt;/b0&gt;時には、ある分野に対するCODEOWNERのビジョンが、LinkMLプロジェクトの進む方向から大きく逸脱している場合。ケースバイケースでの&lt;a1&gt;プロジェクト方針の上書き&lt;/a1&gt;は、明確な管理体制の代わりにはなりません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;Required&lt;/b0&gt; Path to the LinkML schema YAML file</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T142608Z" creationid="miura" creationdate="20261213T142608Z">
@@ -5884,6 +5892,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>If alignment cannot be restored, the core team may, after explicit discussion with the person involved, open a PR to remove them as CODEOWNER for that area.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222519Z" creationid="miura" creationdate="20261215T222519Z">
+        <seg>もし方針の一貫性が回復できない場合、コアチームは関係者と明確な協議を行った上で、その地域のCODEOWNERからその人を解任するためのPRを開くことができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>If more than one class is marked as `tree_root`, a validation error will occur.</seg>
@@ -5970,6 +5986,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010458Z" creationid="miura" creationdate="20261212T010458Z">
         <seg>もし興味がなければ、次のセクションへ飛ばしても構いません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If this policy is ever tested in earnest and a more formal dispute resolution process is needed, the preference is for &lt;b0&gt;open discussion among active contributors&lt;/b0&gt;, with policy refined from there.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222611Z" creationid="miura" creationdate="20261215T222611Z">
+        <seg>もしこの方針が挑戦を受ける場合や、より正式な紛争解決プロセスが必要となる場合には、&lt;b0&gt;積極的な寄稿者の間でオープンな議論&lt;/b0&gt;を行い、そこから方針を洗練させることが望ましいでしょう。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11059,6 +11083,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The goal of the file is to route reviews to &lt;i1&gt;active&lt;/i1&gt; owners.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222251Z" creationid="miura" creationdate="20261215T222251Z">
+        <seg>このファイルの目的は、&lt;i1&gt;レビューをアクティブな&lt;/i1&gt;所有者にルーティングすることです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The guidelines aim to promote schemas that are easily reusable, composable, and extensible while preserving backward, and ideally forward, compatibility.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131548Z" creationid="miura" creationdate="20261212T131548Z">
@@ -11099,6 +11132,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221753Z" creationid="miura" creationdate="20261214T221753Z">
         <seg>id_prefixesは優先順位が低い順に並び、「優先」プレフィックスが先頭に表示されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The intent is realignment of formal sign-off, not removal of the person from the project — their expertise and past contributions are not erased, and they remain a valued contributor who can continue to review and advise informally.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222528Z" creationid="miura" creationdate="20261215T222528Z">
+        <seg>目的は正式な承認の再調整であり、その人物をプロジェクトから外すことではありません——その専門知識や過去の貢献は消されることなく、非公式にレビューや助言を続けられる貴重な貢献者として残ります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11762,6 +11804,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060110Z" creationid="miura" creationdate="20261211T060110Z">
         <seg>これは、LinkMLが複数のフレームワークと組み合わせて使えることを示す例にすぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This is not a punishment — it is hygiene.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222244Z" creationid="miura" creationdate="20261215T222244Z">
+        <seg>これは罰ではなく、衛生です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -13121,6 +13172,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T124909Z" creationid="miura" creationdate="20261212T124909Z">
         <seg>フォールバックが使用された場合でも、CODEOWNERはCODEOWNERのままです。変更が間違っていたと判断した場合、その後の問題を通じてマージに反対したり、PRを元に戻したりすることができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>When this happens, the preferred outcome is a conversation: clarify the design principle in question, look for an arrangement that respects both the CODEOWNER's expertise and the project's direction, and update governance documents if the underlying disagreement points to something that should be written down.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T222450Z" creationid="miura" creationdate="20261215T222450Z">
+        <seg>そのような場合、望ましい結果は対話です。すなわち、問題となっている設計原則を明確にし、CODEOWNERの専門知識とプロジェクトの方向性の両方を尊重する取り決めを探し、根底にある意見の相違が文書化すべき点を示している場合はガバナンス文書を更新することです。</seg>
       </tuv>
     </tu>
     <tu>
