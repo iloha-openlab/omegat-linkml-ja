@@ -968,6 +968,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Working with Data&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120200Z" creationid="miura" creationdate="20261215T120200Z">
+        <seg>&lt;a0&gt;Working with Data&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;all_of&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221027Z" creationid="miura" creationdate="20261214T221027Z">
@@ -1007,6 +1015,22 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;identifier&lt;/a0&gt; slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120223Z" creationid="miura" creationdate="20261215T120202Z">
+        <seg>&lt;a0&gt;identifier&lt;/a0&gt; スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;inlined_as_list&lt;/a0&gt; slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120000Z" creationid="miura" creationdate="20261215T115943Z">
+        <seg>&lt;a0&gt;inlined_as_list&lt;/a0&gt; スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>&lt;a0&gt;inlining&lt;/a0&gt;, which determines how relationships are serialized in formats like JSON</seg>
@@ -1041,6 +1065,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;multivalued&lt;/a0&gt; slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120032Z" creationid="miura" creationdate="20261215T115940Z">
+        <seg>&lt;a0&gt;multivalued&lt;/a0&gt; スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;none_of&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221030Z" creationid="miura" creationdate="20261214T221030Z">
@@ -1058,6 +1090,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;range&lt;/a0&gt; slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115951Z" creationid="miura" creationdate="20261215T115951Z">
+        <seg>&lt;a0&gt;range&lt;/a0&gt; スロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;schemasheets&lt;/a0&gt; is a tool that allows schemas to be edited as google sheets or excel files.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T150751Z" creationid="miura" creationdate="20261213T150751Z">
@@ -1070,6 +1110,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T140641Z" creationid="miura" creationdate="20261214T140641Z">
         <seg>&lt;a0&gt;traits&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;tree_root&lt;/a0&gt; slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T115933Z" creationid="miura" creationdate="20261215T115933Z">
+        <seg>&lt;a0&gt;tree_root&lt;/a0&gt; スロット</seg>
       </tuv>
     </tu>
     <tu>
@@ -7392,6 +7440,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Note that we haven't declared ranges for some fields, but the &lt;i0&gt;default_range&lt;/i0&gt; directive at the schema level ensures things default to string.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120137Z" creationid="miura" creationdate="20261215T120137Z">
+        <seg>一部のフィールドにはレンジを宣言していませんが、スキーマレベルでの &lt;i0&gt;default_range&lt;/i0&gt; ディレクティブにより、デフォルトで文字列が使われることになります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Note the specification is hosted on the [linkml-model](https://github.com/linkml/linkml-model) repository.</seg>
@@ -8959,6 +9015,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003334Z" creationid="miura" creationdate="20261212T003334Z">
         <seg>サンプルデータを使って反復処理を行い、検証に合格する結果が得られるかどうか試してみてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See the &lt;a0&gt;JSON-Schema generator&lt;/a0&gt; docs for more info on JSON-Schema validation</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120155Z" creationid="miura" creationdate="20261215T120155Z">
+        <seg>JSON-Schemaの検証に関する詳細については、&lt;a0&gt;JSON-Schemaジェネレータ&lt;/a0&gt;のドキュメントをご覧ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14155,6 +14219,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>adding &lt;i0&gt;range&lt;/i0&gt;s for fields such as age</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120050Z" creationid="miura" creationdate="20261215T120050Z">
+        <seg>年齢などのフィールドに&lt;i0&gt;range&lt;/i0&gt;を追加する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>adding textual descriptions of schema elements</seg>
@@ -14376,6 +14448,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T002437Z" creationid="miura" creationdate="20261212T002437Z">
         <seg>`id`スロットを*識別子*であると宣言する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>declaring the `id` slot to be an &lt;i0&gt;identifier&lt;/i0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120118Z" creationid="miura" creationdate="20261215T120118Z">
+        <seg>`id`スロットを&lt;i0&gt;識別子&lt;/i0&gt;であると宣言する</seg>
       </tuv>
     </tu>
     <tu>
@@ -15201,6 +15281,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221400Z" creationid="miura" creationdate="20261214T221400Z">
         <seg>&lt;a0&gt;LinkML-transformer&lt;/a0&gt;を使用して上流スキーマを&lt;i1&gt;変換&lt;/i1&gt;する(インポートするのではなく)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>using &lt;i0&gt;pattern&lt;/i0&gt; to force a field to conform to a regular expression</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T120101Z" creationid="miura" creationdate="20261215T120101Z">
+        <seg>&lt;i0&gt;pattern&lt;/i0&gt; を使用して、フィールドが正規表現に一致するように強制する</seg>
       </tuv>
     </tu>
     <tu>
