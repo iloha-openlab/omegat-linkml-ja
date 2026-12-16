@@ -27,3 +27,4 @@ enum	列挙
 RDF Resource	RDFリソース
 serialisation	シリアライズ
 fixture	フィックスチャ
+issue tracker	課題トラッカー
