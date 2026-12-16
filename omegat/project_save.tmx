@@ -5,6 +5,22 @@
   <body>
 <!-- Default translations -->
     <tu>
+      <tuv lang="en">
+        <seg>![](a_bad_issue.png)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231017Z" creationid="miura" creationdate="20261216T231017Z">
+        <seg>![](a_bad_issue.png)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>![](a_good_issue.png)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231015Z" creationid="miura" creationdate="20261216T231015Z">
+        <seg>![](a_good_issue.png)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>"Linked Data" ready</seg>
@@ -962,6 +978,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;FAQ: Contributing&lt;/a0&gt; - General info about how to contribute to LinkML.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231036Z" creationid="miura" creationdate="20261216T231036Z">
+        <seg>&lt;a0&gt;FAQ:  貢献&lt;/a0&gt; - LinkML への貢献方法に関する一般的な情報。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Generator and Validator Governance&lt;/a0&gt; — contributor history used to seed per-generator ownership groups</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222808Z" creationid="miura" creationdate="20261215T222710Z">
@@ -1601,6 +1625,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T151355Z" creationid="miura" creationdate="20261213T151355Z">
         <seg>&lt;i1&gt;GigaScience&lt;/i1&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;i3&gt;orphaned&lt;/i3&gt; PRs are reverted to &lt;i4&gt;draft&lt;/i4&gt; state and stay open for up to 3 months for possible adoption before being closed automatically.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230753Z" creationid="miura" creationdate="20261216T230753Z">
+        <seg>&lt;i3&gt;孤児&lt;/i3&gt;PRは&lt;i4&gt;ドラフト&lt;/i4&gt;状態に戻り、最大3か月間は採用の可能性のために開いたままとなり、その後自動的にクローズされます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3224,6 +3257,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Clearly state what needs to be done to close the ticket.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230943Z" creationid="miura" creationdate="20261216T230943Z">
+        <seg>チケットを閉じるために何をすべきかを明確に述べてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Click ‘OK’ to save</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T224521Z" creationid="miura" creationdate="20261215T224521Z">
@@ -3862,6 +3904,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Describe the problem and the context and include a repeatable example.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230940Z" creationid="miura" creationdate="20261216T230940Z">
+        <seg>問題とその背景を説明し、再現可能な例を含めてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Details:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T005045Z" creationid="miura" creationdate="20261212T005045Z">
@@ -4166,6 +4217,22 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065745Z" creationid="miura" creationdate="20261211T065745Z">
         <seg>データファイルの例</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Example of a Bad Issue:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231012Z" creationid="miura" creationdate="20261216T231012Z">
+        <seg>悪い課題の例:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Example of a Good Issue:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230955Z" creationid="miura" creationdate="20261216T230955Z">
+        <seg>良い課題チケットの例:</seg>
       </tuv>
     </tu>
     <tu>
@@ -5568,6 +5635,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Give your issue a short but actionable title</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231002Z" creationid="miura" creationdate="20261216T230937Z">
+        <seg>あなたの課題チケットに、短くも実行可能なタイトルを付けましょう</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Given a schema:</seg>
@@ -6260,6 +6335,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If a PR author withdraws themselves from a PR (by unassigning themselves), the PR is considered &lt;i2&gt;orphaned&lt;/i2&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230744Z" creationid="miura" creationdate="20261216T230744Z">
+        <seg>PRの著者がPRから自らを脱退(割り当て解除)した場合、そのPRは&lt;i2&gt;孤児&lt;/i2&gt;と見なされます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>If a ``value`` is absent, the key is deleted from the global yaml config.</seg>
       </tuv>
@@ -6545,6 +6629,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030743Z" creationid="miura" creationdate="20261212T030743Z">
         <seg>別の形式(e.g. html)を指定する場合は、各エンティティタイプごとにテンプレートを組み込んだtemplate_directory引数を指定する必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If you want someone else to be assigned to your PR, please clearly say so in the PR description.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230735Z" creationid="miura" creationdate="20261216T230735Z">
+        <seg>他の人にPRを割り当てたい場合は、PRの説明文に明確に記載してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8063,6 +8156,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Make a DRAFT PR for your branch even if you've just started working on something.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230825Z" creationid="miura" creationdate="20261216T230825Z">
+        <seg>たとえ仕事を始めたばかりで作業が途中でも、自分のトピックブランチ用のドラフトPRを作成しましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Making the “Common” in CDEs More Common Using LinkML and Microschemas</seg>
@@ -9060,6 +9161,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122130Z" creationid="miura" creationdate="20261212T122130Z">
         <seg>クラス生成に使用するオプションのjinja2テンプレート(--template-dirより優先)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Optional:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230757Z" creationid="miura" creationdate="20261216T230757Z">
+        <seg>オプション:</seg>
       </tuv>
     </tu>
     <tu>
@@ -10371,6 +10481,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003944Z" creationid="miura" creationdate="20261212T003944Z">
         <seg>適用範囲</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Search existing issues before creating a new one.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230922Z" creationid="miura" creationdate="20261216T230922Z">
+        <seg>新しい課題を作成する前に既存の課題を検索してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12701,6 +12819,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>This gives other developers insight into your work and allows them to provide feedback early on.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230903Z" creationid="miura" creationdate="20261216T230903Z">
+        <seg>作業途中から、他の開発者がその変更内容について洞察を得られるようになり、早期にフィードバックを提供できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>This has the advantage of keeping human-friendly nomenclature in the appropriate places without specifying redundant computer names and human names</seg>
@@ -13022,6 +13148,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011927Z" creationid="miura" creationdate="20261213T011832Z">
         <seg>これは次の場合にはうまく機能します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Ticket/Issue Creation</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230911Z" creationid="miura" creationdate="20261216T230911Z">
+        <seg>チケット/課題の作成</seg>
       </tuv>
     </tu>
     <tu>
