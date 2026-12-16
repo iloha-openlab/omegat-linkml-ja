@@ -1553,6 +1553,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;People actively stewarding LinkML as a whole.&lt;/b0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235204Z" creationid="miura" creationdate="20261216T235204Z">
+        <seg>&lt;b0&gt;LinkML全体を積極的に管理している人たち&lt;/b0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>&lt;b0&gt;Per-generator / per-subsystem rules&lt;/b0&gt; for specific directories (e.g. `packages/linkml/src/linkml/generators/pydanticgen/`, `packages/linkml/src/linkml/generators/yarrrmlgen.py`) where a contributor has explicitly volunteered to steward the code.</seg>
@@ -2348,6 +2356,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>All collaborator capabilities</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235211Z" creationid="miura" creationdate="20261216T235211Z">
+        <seg>すべてのコラボレーター権限</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>All complaints will be reviewed and investigated and will result in a response that is deemed necessary and appropriate to the circumstances.</seg>
@@ -3065,6 +3081,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>By default, core-team approval is what the &lt;a0&gt;CODEOWNERS&lt;/a0&gt; file requires everywhere; paths with a per-subsystem rule additionally require that area's CODEOWNER</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235336Z" creationid="miura" creationdate="20261216T235336Z">
+        <seg>デフォルトで&lt;a0&gt;CODEOWNERS&lt;/a0&gt;ファイルでは、すべての場所でコアチームの承認が可能です。サブシステムごとのルールを持つパスは、そのエリアのCODEOWNERも必要です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>By default, tests marked `slow` are not run, and require the `--with-slow` flag to run.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T223952Z" creationid="miura" creationdate="20261215T223952Z">
@@ -3256,6 +3280,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231128Z" creationid="miura" creationdate="20261216T231128Z">
         <seg>マージ権限</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Can review and approve PRs anywhere in the monorepo.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235221Z" creationid="miura" creationdate="20261216T235221Z">
+        <seg>リポジトリ内のどこでもPRを審査・承認できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8551,6 +8583,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>May invoke the &lt;a0&gt;1-month CODEOWNER fallback&lt;/a0&gt; to approve stalled PRs in areas with unresponsive CODEOWNERS</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235452Z" creationid="miura" creationdate="20261216T235452Z">
+        <seg>応答のないCODEOWNERによる停滞したPRを承認するため、&lt;a0&gt;1か月のCODEOWNERのフォールバック&lt;/a0&gt;を発動する可能性があります</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>May request &lt;a0&gt;CODEOWNERS&lt;/a0&gt; status for specific areas they maintain (e.g., a generator)</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231612Z" creationid="miura" creationdate="20261216T231612Z">
@@ -11607,6 +11647,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231331Z" creationid="miura" creationdate="20261216T231331Z">
         <seg>チームURLはLinkML GitHub組織のメンバーのみが閲覧可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Team: &lt;a0&gt;`core-team`&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235157Z" creationid="miura" creationdate="20261216T235157Z">
+        <seg>チーム: &lt;a0&gt;`core-team`&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
