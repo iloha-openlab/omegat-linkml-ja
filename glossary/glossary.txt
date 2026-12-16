@@ -28,3 +28,4 @@ RDF Resource	RDFリソース
 serialisation	シリアライズ
 fixture	フィックスチャ
 issue tracker	課題トラッカー
+issue	課題
