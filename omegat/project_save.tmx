@@ -889,6 +889,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>2.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231313Z" creationid="miura" creationdate="20261216T231313Z">
+        <seg>2.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>2018 Jan 1;2018:bax105.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T062028Z" creationid="miura" creationdate="20261213T062028Z">
@@ -909,6 +917,22 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151428Z" creationid="miura" creationdate="20261212T151428Z">
         <seg>2026;15:giaf152.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>3.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231323Z" creationid="miura" creationdate="20261216T231323Z">
+        <seg>3.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>4.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231325Z" creationid="miura" creationdate="20261216T231325Z">
+        <seg>4.</seg>
       </tuv>
     </tu>
     <tu>
@@ -966,6 +990,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T115509Z" creationid="miura" creationdate="20261215T115509Z">
         <seg>&lt;a0&gt;DataHarmonizer&lt;/a0&gt;は、LinkMLに適応が進められているオントロジーベースのカレーションツールです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Deprecation&lt;/a0&gt; - Handling deprecations</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231044Z" creationid="miura" creationdate="20261216T231044Z">
+        <seg>&lt;a0&gt;廃止&lt;/a0&gt; - 廃止の扱い</seg>
       </tuv>
     </tu>
     <tu>
@@ -1110,6 +1142,30 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120545Z" creationid="miura" creationdate="20261215T120545Z">
         <seg>&lt;a0&gt;Working with RDF Data&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;`admin`&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231258Z" creationid="miura" creationdate="20261216T231258Z">
+        <seg>&lt;a0&gt;`admin`&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;`core-team`&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231238Z" creationid="miura" creationdate="20261216T231238Z">
+        <seg>&lt;a0&gt;`core-team`&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;`developers-collaborators`&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231307Z" creationid="miura" creationdate="20261216T231155Z">
+        <seg>&lt;a0&gt;`developers-collaborators`&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -1551,6 +1607,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134753Z" creationid="miura" creationdate="20261215T134753Z">
         <seg>&lt;b0&gt;スコープ。&lt;/b0&gt; フォールバックはレビュー承認にのみ適用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;The default and most important entry point.&lt;/b0&gt; Zero friction.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231345Z" creationid="miura" creationdate="20261216T231345Z">
+        <seg>&lt;b0&gt;デフォルトで最も重要な入り口。&lt;/b0&gt;摩擦ゼロ。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2143,6 +2207,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010605Z" creationid="miura" creationdate="20261212T010605Z">
         <seg>スキーマへの URI の追加</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Admin</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231251Z" creationid="miura" creationdate="20261216T231251Z">
+        <seg>管理者</seg>
       </tuv>
     </tu>
     <tu>
@@ -2923,6 +2996,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Broad write</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231203Z" creationid="miura" creationdate="20261216T231203Z">
+        <seg>広い書き込み権限</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>But it could hold other kinds of data, too.</seg>
@@ -3146,6 +3227,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Can merge?</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231128Z" creationid="miura" creationdate="20261216T231128Z">
+        <seg>マージ権限</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Case</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012635Z" creationid="miura" creationdate="20261212T012635Z">
@@ -3310,6 +3399,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Collaborator</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231153Z" creationid="miura" creationdate="20261216T231153Z">
+        <seg>協力者</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Combined with the no-self-merge rule, the result is symmetrical: neither a CODEOWNER nor the core team can push a direction through an owned area without substantive engagement from someone else.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125210Z" creationid="miura" creationdate="20261212T125210Z">
@@ -3368,6 +3466,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130151Z" creationid="miura" creationdate="20261212T130151Z">
         <seg>コミュニティミーティングは録画され、当サイトの[YouTubeチャンネル](https://www.youtube.com/@LinkML-org)にアップロードされます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Community contributor</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231144Z" creationid="miura" creationdate="20261216T231144Z">
+        <seg>コミュニティ貢献者</seg>
       </tuv>
     </tu>
     <tu>
@@ -3447,6 +3553,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222817Z" creationid="miura" creationdate="20261215T222817Z">
         <seg>貢献ガイドライン</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Contributor Hierarchy</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231048Z" creationid="miura" creationdate="20261216T231048Z">
+        <seg>貢献者階層</seg>
       </tuv>
     </tu>
     <tu>
@@ -3552,6 +3667,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060332Z" creationid="miura" creationdate="20261211T060332Z">
         <seg>RDFへの変換</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Core developer</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231235Z" creationid="miura" creationdate="20261216T231235Z">
+        <seg>コア開発者</seg>
       </tuv>
     </tu>
     <tu>
@@ -7274,6 +7398,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>It exists to make expectations, permissions, and growth paths transparent across all LinkML repositories.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231056Z" creationid="miura" creationdate="20261216T231056Z">
+        <seg>これは、すべての LinkML リポジトリにおいて、期待値、権限、成長経路を透過的に把握するために存在します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>It has a core layer, and an ORM layer.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012441Z" creationid="miura" creationdate="20261212T012441Z">
@@ -7642,6 +7775,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222552Z" creationid="miura" creationdate="20261214T222552Z">
         <seg>「著者」をクラス(本を書く人や存在を表す)と属性(本と作者との関係を表す)の両方として定義するシナリオを想像してみましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Level</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231108Z" creationid="miura" creationdate="20261216T231108Z">
+        <seg>レベル</seg>
       </tuv>
     </tu>
     <tu>
@@ -8111,6 +8253,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T133632Z" creationid="miura" creationdate="20261215T133632Z">
         <seg>LinkMLでは、&lt;b0&gt;デフォルトルール&lt;/b0&gt;モデルが採用されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>LinkML uses a lightweight four-level contribution structure.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231052Z" creationid="miura" creationdate="20261216T231052Z">
+        <seg>LinkMLは軽量な4レベル寄与構造を採用しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8620,6 +8771,24 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>No</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231150Z" creationid="miura" creationdate="20261216T231150Z">
+        <seg>いいえ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>No (forks only)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231147Z" creationid="miura" creationdate="20261216T231147Z">
+        <seg>いいえ(フォークのみ)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>No coding required</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012251Z" creationid="miura" creationdate="20261212T012251Z">
@@ -9052,6 +9221,22 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Only in CODEOWNER areas</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231223Z" creationid="miura" creationdate="20261216T231223Z">
+        <seg>CODEOWNER領域のみ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Only in areas where they are a CODEOWNER</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231232Z" creationid="miura" creationdate="20261216T231205Z">
+        <seg>CODEOWNERである領域のみに限られます</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Only one class in a schema can be set as root.</seg>
@@ -9067,6 +9252,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030859Z" creationid="miura" creationdate="20261212T030859Z">
         <seg>これは meta.py 生成時のみに使う</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Only where explicitly listed in CODEOWNERS</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231249Z" creationid="miura" creationdate="20261216T231249Z">
+        <seg>CODEOWNERSに明示的にリストされている場合のみ</seg>
       </tuv>
     </tu>
     <tu>
@@ -9435,6 +9629,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121901Z" creationid="miura" creationdate="20261212T121901Z">
         <seg>Go パッケージ名を上書きします(デフォルト:スキーマ名から派生)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Overview</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231105Z" creationid="miura" creationdate="20261216T231105Z">
+        <seg>概要</seg>
       </tuv>
     </tu>
     <tu>
@@ -10247,6 +10450,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015512Z" creationid="miura" creationdate="20261212T015512Z">
         <seg>必須引数</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Required reviewer?</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231135Z" creationid="miura" creationdate="20261216T231135Z">
+        <seg>レビュアー必須か？</seg>
       </tuv>
     </tu>
     <tu>
@@ -11271,6 +11482,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Team</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231110Z" creationid="miura" creationdate="20261216T231110Z">
+        <seg>チーム</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Team URLs are only visible to members of the LinkML GitHub organization.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231331Z" creationid="miura" creationdate="20261216T231331Z">
+        <seg>チームURLはLinkML GitHub組織のメンバーのみが閲覧可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Templated OWL generation</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T124423Z" creationid="miura" creationdate="20261212T124423Z">
@@ -11985,6 +12214,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121754Z" creationid="miura" creationdate="20261212T121754Z">
         <seg>指定されたディレクトリは一致するテンプレートを検索し、オーバーライドが見つからない場合はデフォルトのテンプレートをバックアップとして使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The goal is not gatekeeping — the goal is to make it obvious &lt;b0&gt;how people grow into responsibility over time&lt;/b0&gt;, and to ensure that every PR has a clear path to review and merge.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231103Z" creationid="miura" creationdate="20261216T231103Z">
+        <seg>目的はゲートキーピングではなく、&lt;b0&gt;人々が時間とともにどのように責任を持って成長&lt;/b0&gt;していくかを明確にし、すべてのPRが見直しや統合するための明確な経路を持つようにすることです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14643,6 +14881,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Write access</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231122Z" creationid="miura" creationdate="20261216T231112Z">
+        <seg>書き込み権限</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Write access comes from &lt;a1&gt;team membership&lt;/a1&gt; (`developers-collaborators`, `core-team`, or `admin`).</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134101Z" creationid="miura" creationdate="20261215T134101Z">
@@ -14664,6 +14910,23 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060247Z" creationid="miura" creationdate="20261211T060247Z">
         <seg>YAML/JSON</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Yes</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231328Z" creationid="miura" creationdate="20261216T231328Z">
+        <seg>はい</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Yes (within branch protection)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T231246Z" creationid="miura" creationdate="20261216T231246Z">
+        <seg>はい(ブランチ保護の範囲内)</seg>
       </tuv>
     </tu>
     <tu>
