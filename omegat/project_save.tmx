@@ -6632,6 +6632,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>In an emergency you can bypass the pre-commit hooks by using the `--no-verify` flag on `git commit`.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T225052Z" creationid="miura" creationdate="20261215T225052Z">
+        <seg>緊急時には、`git commit`  の `--no-verify` フラグを使うことで、プレコミットフックをバイパスできます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>In both cases, we provide the value as a CURIE, and include a *prefixes* map that maps CURIEs to URIs.</seg>
@@ -8657,6 +8665,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Now each `git commit` will trigger a check of the files staged in that commit and block the commit if issues were found.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T225032Z" creationid="miura" creationdate="20261215T225032Z">
+        <seg>すると、各 `git commit` はそのコミットでステージ化されたファイルのチェックをトリガーし、問題が見つかった場合はコミットをブロックします。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Now let's collect some data!</seg>
@@ -8982,6 +8998,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T223509Z" creationid="miura" creationdate="20261215T223509Z">
         <seg>もしそうでなければ、ユニットテストで新しいPythonテストファイルを作成してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Or one of their &lt;a0&gt;other supported installation options&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T225020Z" creationid="miura" creationdate="20261215T225020Z">
+        <seg>または&lt;a0&gt;、他のサポートされているインストールオプション&lt;/a0&gt;のいずれかです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9929,6 +9954,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131618Z" creationid="miura" creationdate="20261212T131618Z">
         <seg>サポートの出所、学習、処理、そしてサポートの出所、ワークフロー構成、そして根拠のあるエージェントの推論に基づいて動くような関係性。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Release to PyPI</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225623Z" creationid="miura" creationdate="20261216T225623Z">
+        <seg>PyPIへのリリース</seg>
       </tuv>
     </tu>
     <tu>
@@ -12050,6 +12084,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Then to enable the pre-commit hooks in this repository run:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T225022Z" creationid="miura" creationdate="20261215T225022Z">
+        <seg>次に、このリポジトリでプリコミットフックを有効にするには、次の動作を実行してください:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Then try some commands:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261210T034628Z" creationid="miura" creationdate="20261210T034628Z">
@@ -12308,6 +12351,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131544Z" creationid="miura" creationdate="20261212T131544Z">
         <seg>この採用の拡大により、独立して開発されたLinkMLスキーマが相互運用可能であることを確保する必要が生じています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This can be done via &lt;a0&gt;pipx&lt;/a0&gt; or uv:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261215T225017Z" creationid="miura" creationdate="20261215T225017Z">
+        <seg>これをセットアップするには、まずプリコミットパッケージがグローバルにインストールされていることを確認してください。</seg>
       </tuv>
     </tu>
     <tu>
