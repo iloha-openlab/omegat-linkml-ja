@@ -9367,8 +9367,8 @@
       <tuv lang="en">
         <seg>PRs SHOULD be linked to at least one issue in on the &lt;a0&gt;LinkML issue tracker&lt;/a0&gt;.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261216T225820Z" creationid="miura" creationdate="20261216T225820Z">
-        <seg>PRは、&lt;a0&gt;LinkMLの課題トラッカー&lt;/a0&gt;にある少なくとも1つの課題にリンクされているべきです。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230106Z" creationid="miura" creationdate="20261216T225820Z">
+        <seg>PRは必ず、&lt;a0&gt;LinkMLの課題トラッカー&lt;/a0&gt;の課題の一つ（複数も可）にリンクしてください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12487,6 +12487,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>This also helps with process management and progress reporting.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230122Z" creationid="miura" creationdate="20261216T230122Z">
+        <seg>プロセス管理や進捗報告にも役立つルールです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>This broadening adoption creates a need to ensure that independently developed LinkML schemas are interoperable.</seg>
@@ -12616,6 +12624,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065936Z" creationid="miura" creationdate="20261211T065936Z">
         <seg>これは、必ずしも私たちのドメインにおける「現実世界」のエンティティを反映しているわけではなく、単にデータを格納するための便利な容器に過ぎません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This ensures that the community is aware of the work before it has started, understands its motivation and is able to respond before the work is performed.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225946Z" creationid="miura" creationdate="20261216T225824Z">
+        <seg>作業が行われる前に、開発コミュニティが課題や作業の動機を認識して対応できるようになります。</seg>
       </tuv>
     </tu>
     <tu>
