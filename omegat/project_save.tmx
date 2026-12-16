@@ -1915,6 +1915,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>A GitHub action is set up to automatically release the package to PyPI.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225626Z" creationid="miura" creationdate="20261216T225626Z">
+        <seg>パッケージを自動的にPyPIにリリースするためのGitHubアクションが設定されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>A LinkML-based metadata framework for the Open Microscopy Metadata model to enable easy extension, data exchange with instrument manufacturers, and integration with related models.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130726Z" creationid="miura" creationdate="20261212T130726Z">
@@ -2148,6 +2157,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>After the release is created, the GitHub action will be triggered to publish to PyPI.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225640Z" creationid="miura" creationdate="20261216T225640Z">
+        <seg>リリースが作成されると、GitHub アクションがトリガーされ、PyPI への公開が行われます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Aim 1.</seg>
       </tuv>
@@ -2196,6 +2214,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132242Z" creationid="miura" creationdate="20261212T132242Z">
         <seg>すべてのLinkMLリポジトリは標準的なオープンソース慣行に従い、各リポジトリルートに明確なLICENSEファイルがあるため、利用規約を理解しやすいです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>All automated tests should be passing via GitHub actions before a code review is requested.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225732Z" creationid="miura" creationdate="20261216T225732Z">
+        <seg>すべての自動化テストは、コードレビューを依頼する前にGitHubアクションで通過すべきです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3934,6 +3961,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Draft PRs minimize notification noise for maintainers—GitHub sends notifications on PR creation and each automated review, which can overwhelm those subscribed to "All Activity."</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225723Z" creationid="miura" creationdate="20261216T225723Z">
+        <seg>ドラフトPRはメンテナーの通知ノイズを最小限に抑えます—GitHubはPR作成や自動レビューごとに通知を送るため、「All Activity」に登録している人たちに圧倒されることがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>E.g. you may want to define all narrative text fields as being amenable to spellchecking, or machine learning natural language processing, or special kinds of indexing in ElasticSearch/Solr</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T010804Z" creationid="miura" creationdate="20261213T010804Z">
@@ -5482,6 +5518,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>GitHub Best Practices</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225646Z" creationid="miura" creationdate="20261216T225646Z">
+        <seg>GitHubベストプラクティス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>GitHub Guides</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011454Z" creationid="miura" creationdate="20261212T011454Z">
@@ -6283,6 +6328,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T123857Z" creationid="miura" creationdate="20261212T123857Z">
         <seg>設定されている場合、subproperty_of制約を列挙型制約に展開します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If the PyPI release failed, make fixes, &lt;a0&gt;delete&lt;/a0&gt; the GitHub release, and recreate a release with the same version again.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225645Z" creationid="miura" creationdate="20261216T225645Z">
+        <seg>PyPIリリースが失敗した場合は修正を行い、GitHubリリース&lt;a0&gt;を削除&lt;/a0&gt;して同じバージョンで再度リリースを作成してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8631,6 +8685,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Note we don't keep a separate CHANGELOG file, it all goes in the release notes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225638Z" creationid="miura" creationdate="20261216T225638Z">
+        <seg>ご注意点として、別個のCHANGELOGファイルは保持せず、すべてリリースノートに記載しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Note you don't need to directly view the python - but your favorite IDE should be able to autocomplete and type check as expected</seg>
@@ -9263,6 +9326,49 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222140Z" creationid="miura" creationdate="20261215T222140Z">
         <seg>PR説明テンプレート</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>PRs</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225714Z" creationid="miura" creationdate="20261216T225654Z">
+        <seg>プルリクエスト（PR）</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>PRs MUST be approved by at least one member of the &lt;a0&gt;LinkML core team&lt;/a0&gt; or a CODEOWNER from the &lt;a1&gt;developers-collaborators team&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225727Z" creationid="miura" creationdate="20261216T225727Z">
+        <seg>PRは、&lt;a0&gt;LinkMLコアチーム&lt;/a0&gt;の少なくとも1名、または&lt;a1&gt;開発者・共同研究者チーム&lt;/a1&gt;のCODEOWNERの承認が必要です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>PRs MUST be in a DRAFT state until they are ready for review and tests are passing.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225707Z" creationid="miura" creationdate="20261216T225707Z">
+        <seg>PRは審査の準備ができてテストが合格するまでドラフト状態にいなければなりません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>PRs MUST be merged by a member of the &lt;a0&gt;LinkML core team&lt;/a0&gt; or a CODEOWNER from the &lt;a1&gt;developers-collaborators team&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225730Z" creationid="miura" creationdate="20261216T225730Z">
+        <seg>PRは必ず&lt;a0&gt;LinkMLコアチーム&lt;/a0&gt;のメンバーまたは&lt;a1&gt;開発者・共同作業者チーム&lt;/a1&gt;のCODEOWNERによってマージされなければなりません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>PRs SHOULD be linked to at least one issue in on the &lt;a0&gt;LinkML issue tracker&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225820Z" creationid="miura" creationdate="20261216T225820Z">
+        <seg>PRは、&lt;a0&gt;LinkMLの課題トラッカー&lt;/a0&gt;にある少なくとも1つの課題にリンクされているべきです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9959,6 +10065,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Release notes should always be autogenerated (just click the "generate release notes" button) - these can be tweaked but the emphasis should be on making sure PR titles and githu issue titles are clear and concise.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225636Z" creationid="miura" creationdate="20261216T225636Z">
+        <seg>リリースノートは常に自動生成されるべきです(「リリースノート生成」ボタンをクリックするだけでOK)。これらは調整可能ですが、PRタイトルや初期号タイトルが明確で簡潔であることに重点を置くべきです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Release to PyPI</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T225623Z" creationid="miura" creationdate="20261216T225623Z">
@@ -9998,6 +10113,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015512Z" creationid="miura" creationdate="20261212T015512Z">
         <seg>必須引数</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Reviews can be requested of any member of the &lt;a0&gt;core team&lt;/a0&gt; or the &lt;a1&gt;developers-collaborators team&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225736Z" creationid="miura" creationdate="20261216T225736Z">
+        <seg>&lt;a0&gt;レビューはコアチーム&lt;/a0&gt;または&lt;a1&gt;開発者・共同研究者&lt;/a1&gt;チームの誰にでも依頼できます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11932,6 +12056,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The release version will be used to create the PyPI package.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225642Z" creationid="miura" creationdate="20261216T225642Z">
+        <seg>リリース版は PyPI パッケージの作成に使用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The results give an empirical picture of how well OWL and LinkML map onto each other in practice, and point to concrete improvements for both the conversion tools and ontology publishing practices.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131425Z" creationid="miura" creationdate="20261212T131425Z">
@@ -12061,6 +12194,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003857Z" creationid="miura" creationdate="20261212T003857Z">
         <seg>性的な表現や画像の使用、および望ましくない性的関心やアプローチ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The version should be in the vX.X.X format following &lt;a1&gt;the semantic versioning specification&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225632Z" creationid="miura" creationdate="20261216T225632Z">
+        <seg>バージョンは&lt;a1&gt;セマンティックバージョニング仕様&lt;/a1&gt;に従い、vX.X.X形式である必要があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14020,6 +14162,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222052Z" creationid="miura" creationdate="20261214T222052Z">
         <seg>マッピングを持つことが重要なのはいつですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>When it is ready for a new release, create a &lt;a0&gt;GitHub release&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T225629Z" creationid="miura" creationdate="20261216T225629Z">
+        <seg>新しいリリースの準備ができたら、&lt;a0&gt;GitHub リリース&lt;/a0&gt;を作成します。</seg>
       </tuv>
     </tu>
     <tu>
