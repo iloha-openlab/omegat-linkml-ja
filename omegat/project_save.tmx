@@ -6565,6 +6565,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>If you want you be assigned to your own PR but are not in the system, we will add you to the respective GitHub team.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230730Z" creationid="miura" creationdate="20261216T230644Z">
+        <seg>自分自身をPRに割り当ててもらいたいが、システム上で選択できない場合は、該当するGitHubチームを追加します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>If your availability is limited, say so — we can still add you, but it helps to know, and you may want a co-owner to share the load.</seg>
@@ -11224,6 +11232,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>The &lt;a1&gt;LinkML core team&lt;/a1&gt; will do its best to find reviewers for your work, but a nudge from time to time helps with prioritisation.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230619Z" creationid="miura" creationdate="20261216T230619Z">
+        <seg>&lt;a1&gt;LinkMLのコアチームは&lt;/a1&gt;、提案内容に合うレビュアーを見つける最善の努力を尽くしますが、場合によっては時々リマインドいただけると、優先順位を上げるのに役立ちます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>The Alliance of Genome Resources</seg>
@@ -12707,6 +12723,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010233Z" creationid="miura" creationdate="20261212T010155Z">
         <seg>これにはLinkMLをJSON-Schemaに変換する作業が含まれますが、LinkMLの一部機能はJSON-Schemaでサポートされていないため、現在はバリデータの完全性は保証されません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This is a critical component of a scalable Open Data effort - do not abandon your PRs hoping someone will finish them / deal with them.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230447Z" creationid="miura" creationdate="20261216T230447Z">
+        <seg>これはスケーラブルなオープンデータ推進の重要な要素です――誰かが完成させたり対処してくれることを期待してPRを見捨てたりしないでください。</seg>
       </tuv>
     </tu>
     <tu>
