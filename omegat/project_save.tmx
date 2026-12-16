@@ -2208,6 +2208,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>All &lt;i0&gt;open&lt;/i0&gt; PRs MUST be assigned to someone to be reviewed / processed by the core team.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230351Z" creationid="miura" creationdate="20261216T230246Z">
+        <seg>すべての&lt;i0&gt;未解決の&lt;/i0&gt;PRは、必ず著者に割り当てられ、コアチームによる審査・処理の対象となります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>All LinkML repositories follow standard open source practices with clear LICENSE files in each repository root, making it easy to understand the terms of use.</seg>
@@ -3032,6 +3040,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125051Z" creationid="miura" creationdate="20261212T125051Z">
         <seg>CODEOWNERやPR担当、そして関心のあるコア開発者は、エスカレーションする前にこのレベルで関与すべきです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>CODEOWNERs may choose to ignore this recommendation - the assumption being that this responsibility can add unnecessary busy work if larger tasks are broken into multiple small PRs.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230218Z" creationid="miura" creationdate="20261216T230156Z">
+        <seg>CODEOWNERは、次の理由で、このルールを無視するかもしれません。大きなタスクを複数の小さなPRに分割すると、この責任が不要な雑務を増やす可能性があるのです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12492,6 +12508,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T230122Z" creationid="miura" creationdate="20261216T230122Z">
         <seg>プロセス管理や進捗報告にも役立つルールです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This assignment means: the author (and no one else) is responsible for seeing this PR through.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T230430Z" creationid="miura" creationdate="20261216T230310Z">
+        <seg>この割り当ての意味：他の誰でもなく提案した著者が、このPRを最後までやり遂げる責任を負う、という意味です。</seg>
       </tuv>
     </tu>
     <tu>
