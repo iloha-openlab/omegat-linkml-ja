@@ -7094,6 +7094,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>If we are changing a default value that is `None` in the function signature and filled in the function body:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042611Z" creationid="miura" creationdate="20261217T042533Z">
+        <seg>関数シグネチャでデフォルト値が `None` で、関数本文に入力されている場合:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>If you are a developer and favor a language other than python, you may still be interested in this section.</seg>
@@ -8039,6 +8047,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>It's inelegant to check whether a python is called explicitly with a parameter or whether it is using the default, but it is possible:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042650Z" creationid="miura" creationdate="20261217T042650Z">
+        <seg>pythonがパラメータで明示的に呼び出しているのか、デフォルトを使っているのかを確認するのは、洗練されていないけれどもありえます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>JSON Schema</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055712Z" creationid="miura" creationdate="20261211T055712Z">
@@ -8816,6 +8832,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231052Z" creationid="miura" creationdate="20261216T231052Z">
         <seg>LinkMLは軽量な4レベル寄与構造を採用しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>LinkML's deprecation warnings are tested: when the version where a deprecation is marked to be removed is reached, the tests will fail (specifically `tests/test_utils/test_deprecation.py::test_removed_are_removed`).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042710Z" creationid="miura" creationdate="20261217T042710Z">
+        <seg>LinkMLの非推奨警告はテストされます。廃止が削除対象とマークされたバージョンに到達すると、テストは失敗します(具体的には`tests/test_utils/test_deprecation.py::test_removed_are_removed`)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10086,6 +10110,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Or if we are dropping support for calling a function with a `str` in favor of a `Path`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042607Z" creationid="miura" creationdate="20261217T042607Z">
+        <seg>あるいは、関数を `str` で呼ぶのをやめて代わりに `Path` を呼ぶ、という場合もあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Or one of their &lt;a0&gt;other supported installation options&lt;/a0&gt;.</seg>
@@ -11165,10 +11197,27 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Removal</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042652Z" creationid="miura" creationdate="20261217T042652Z">
+        <seg>削除</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Removal of features, classes, functions, and parameters</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T000635Z" creationid="miura" creationdate="20261217T000635Z">
         <seg>フィーチャー、クラス、関数、パラメータの削除</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Remove all deprecated functionality and the calls to {func}`deprecation_warning`, but leave the {class}`Deprecation` class declaration in place as a record.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042728Z" creationid="miura" creationdate="20261217T042728Z">
+        <seg>すべての非推奨機能と {func}`deprecation_warning` 呼び出しを削除し、{class}`Deprecation` クラス宣言はレコードとして残します。</seg>
       </tuv>
     </tu>
     <tu>
