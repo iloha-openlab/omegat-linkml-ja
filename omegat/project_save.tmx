@@ -1013,6 +1013,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;August 20, 2026&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045307Z" creationid="miura" creationdate="20261217T045307Z">
+        <seg>&lt;a0&gt;2026年8月20日&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Biolink Model docs&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T113005Z" creationid="miura" creationdate="20261215T113005Z">
@@ -1136,6 +1144,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;How LinkML supports autonomous science at EMSL&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045004Z" creationid="miura" creationdate="20261217T045004Z">
+        <seg>&lt;a0&gt;LinkMLがEMSLにおける自律科学を支援する方法&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;JSON Schema Generator&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120314Z" creationid="miura" creationdate="20261215T120314Z">
@@ -1175,6 +1191,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;LinkML-Scala: a cross-platform, robust, and fast LinkML implementation&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044944Z" creationid="miura" creationdate="20261217T044944Z">
+        <seg>&lt;a0&gt;LinkML-Scala:クロスプラットフォーム対応で堅牢かつ高速なLinkML実装&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;a0&gt;Mermaid&lt;/a0&gt; diagrams via `gen-erdiagram`</seg>
       </tuv>
@@ -1204,6 +1229,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T115920Z" creationid="miura" creationdate="20261215T115920Z">
         <seg>`gen-plantuml`による&lt;a0&gt;PlantUML&lt;/a0&gt; 図</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Provenance as a Primitive: Building Knowledge Graphs with LOKF&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045056Z" creationid="miura" creationdate="20261217T045056Z">
+        <seg>&lt;a0&gt;Provenance as a Primitive: Building Knowledge Graphs with LOKF&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -1244,6 +1277,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T115448Z" creationid="miura" creationdate="20261215T115448Z">
         <seg>&lt;a0&gt;SchemaSheets&lt;/a0&gt; は、スプレッドシートとスキーマの相互変換を行います。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;September 17, 2026&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045029Z" creationid="miura" creationdate="20261217T045029Z">
+        <seg>&lt;a0&gt;2026年9月17日&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -1352,6 +1393,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;here&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045010Z" creationid="miura" creationdate="20261217T045010Z">
+        <seg>&lt;a0&gt;here&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;https://github.com/linkml/linkml-registry/blob/main/linkml_registry.yaml&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T121221Z" creationid="miura" creationdate="20261215T121221Z">
@@ -1389,6 +1438,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120711Z" creationid="miura" creationdate="20261215T120711Z">
         <seg>&lt;a0&gt;java&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;link&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045100Z" creationid="miura" creationdate="20261217T045100Z">
+        <seg>&lt;a0&gt;link&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -6824,6 +6881,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T062226Z" creationid="miura" creationdate="20261213T062126Z">
         <seg>歴史的には、インポートは通常は例外的に使用されてきており、インポートされたスキーマはインポートするスキーマと直交するものであると想定されているため、これは大きな問題ではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>How &lt;a0&gt;sniff.world&lt;/a0&gt; uses LinkML: from consuming Biolink to publishing its own schemas</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045045Z" creationid="miura" creationdate="20261217T045045Z">
+        <seg>&lt;a0&gt;sniff.world&lt;/a0&gt;がLinkMLをどのように利用するか:Biolinkの利用から独自のスキーマの公開まで</seg>
       </tuv>
     </tu>
     <tu>
