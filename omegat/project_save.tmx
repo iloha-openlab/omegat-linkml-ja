@@ -5273,6 +5273,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>For example, 1.10.0-rc1 &lt; 1.10.0.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043322Z" creationid="miura" creationdate="20261217T043322Z">
+        <seg>例としては、1.10.0-rc1 &lt; 1.10.0 などです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>For example, for a simple database of material samples (biosamples, geosamples, etc), each sample may be considered a standalone entity described with an identifier and various properties.</seg>
@@ -11123,6 +11131,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Recommendation about what to do to replace the deprecated behavior</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043146Z" creationid="miura" creationdate="20261217T043146Z">
+        <seg>非推奨動作を置き換えるための推奨事項</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Recording</seg>
       </tuv>
@@ -11296,6 +11313,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003957Z" creationid="miura" creationdate="20261212T003957Z">
         <seg>プロジェクトの表現については、プロジェクトのメンテナによってさらに定義や明確化が行われる場合があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Representation of semantic version that supports inequality comparisons.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043256Z" creationid="miura" creationdate="20261217T043211Z">
+        <seg>inequality法による比較をサポートする意味論的バージョンの表現。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12061,6 +12086,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131539Z" creationid="miura" creationdate="20261212T131539Z">
         <seg>バイオイメージングコミュニティのいくつかのプロジェクトが、イメージング(メタデータ)データを正式に記述するためのスキーマ定義言語としてLinkMLを採用しているか、採用寸前にあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Shorthand, unique name used to refer to this deprecation</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043122Z" creationid="miura" creationdate="20261217T043122Z">
+        <seg>この廃止を指す固有の略称</seg>
       </tuv>
     </tu>
     <tu>
@@ -13276,6 +13309,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>The inequality methods test the numeric major, minor, and patch components of the version, and treat pre-release versions (rc, alpha, beta, etc.) as less than the corresponding release version.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043228Z" creationid="miura" creationdate="20261217T043228Z">
+        <seg>inequality法は、数値によるメジャー、マイナー、パッチ構成要素を検証し、プレリリース版(rc、alpha、betaなど)を対応するリリースバージョンより小さいものとして扱います。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>The intent is realignment of formal sign-off, not removal of the person from the project — their expertise and past contributions are not erased, and they remain a valued contributor who can continue to review and advise informally.</seg>
@@ -14169,6 +14210,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222244Z" creationid="miura" creationdate="20261215T222244Z">
         <seg>これは罰ではなく、衛生です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is not intended to be a general SemVer inequality calculator, but used only for testing deprecations.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043356Z" creationid="miura" creationdate="20261217T043356Z">
+        <seg>これは一般的な セマンティック バージョニングの大小比較ではなく、廃止を検証するためにのみ用いられるものです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -15139,6 +15188,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T043011Z" creationid="miura" creationdate="20261217T043011Z">
         <seg>この機能が非推奨となったバージョン</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Version that the feature will be removed in</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043149Z" creationid="miura" creationdate="20261217T043149Z">
+        <seg>この機能が削除されるバージョン</seg>
       </tuv>
     </tu>
     <tu>
