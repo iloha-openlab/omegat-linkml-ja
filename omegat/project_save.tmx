@@ -3492,6 +3492,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Both together: ``-A`` is layered over the file setting by setting, so naming one setting on the command line keeps the rest of that generator's settings from the file.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053102Z" creationid="miura" creationdate="20261217T053102Z">
+        <seg>両方を合わせると、 ``-A`` は設定ごとにファイル設定の上に重ねて設定されるため、コマンドラインで1つの設定に名前を付けると、そのジェネレーターの他の設定はファイルから保持されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Breaking changes</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T000556Z" creationid="miura" creationdate="20261217T000545Z">
@@ -4207,6 +4215,24 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T013033Z" creationid="miura" creationdate="20261212T013033Z">
         <seg>モデルの設定は、['ConfigDict'][pydantic.config.ConfigDict]に準拠した辞書である必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Configuration, on command line:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053038Z" creationid="miura" creationdate="20261217T053038Z">
+        <seg>コマンドラインでの設定:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Configuration, via yaml file:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053039Z" creationid="miura" creationdate="20261217T053039Z">
+        <seg>設定はyamlファイルによるものです:</seg>
       </tuv>
     </tu>
     <tu>
@@ -5042,6 +5068,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>E.g. linkml_model, biolink_model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053115Z" creationid="miura" creationdate="20261217T053115Z">
+        <seg>例: linkml_model, biolink_model</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>E.g. you may want to define all narrative text fields as being amenable to spellchecking, or machine learning natural language processing, or special kinds of indexing in ElasticSearch/Solr</seg>
@@ -5390,6 +5424,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T020542Z" creationid="miura" creationdate="20261213T020542Z">
         <seg>ローカルファイルインポートは保持しつつ、URLベースの外部語彙インポートから要素を除外します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Exclusion lists: all except ShEx:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053033Z" creationid="miura" creationdate="20261217T053033Z">
+        <seg>除外リスト:ShExを除くすべて:</seg>
       </tuv>
     </tu>
     <tu>
@@ -6434,6 +6477,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122043Z" creationid="miura" creationdate="20261212T122043Z">
         <seg>指定されたクラスに対してビジターインターフェイスを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate all downstream artefacts using default configuration:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053031Z" creationid="miura" creationdate="20261217T053031Z">
+        <seg>デフォルト設定を使用してすべての下流アーティファクトを生成します:</seg>
       </tuv>
     </tu>
     <tu>
@@ -7673,6 +7725,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If not set, defaults to all</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053125Z" creationid="miura" creationdate="20261217T053125Z">
+        <seg>設定されていない場合は、デフォルトですべて</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>If not specified, DBML will be printed to stdout.</seg>
       </tuv>
@@ -8479,6 +8540,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Include all classes and enumerations from the schema.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T052916Z" creationid="miura" creationdate="20261217T052916Z">
+        <seg>スキーマのすべてのクラスと列挙型を含めてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Include metadata in output</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030451Z" creationid="miura" creationdate="20261212T030451Z">
@@ -8525,6 +8595,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T235938Z" creationid="miura" creationdate="20261216T235933Z">
         <seg>以下を含めてください:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Inclusion lists: only jsonschema and python:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053036Z" creationid="miura" creationdate="20261217T053036Z">
+        <seg>含まれるリスト:jsonschema と python のみ:</seg>
       </tuv>
     </tu>
     <tu>
@@ -10051,6 +10130,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>Merge imports into source file</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053128Z" creationid="miura" creationdate="20261217T053128Z">
+        <seg>インポートをソースファイルに統合します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Merge imports into source file (default=mergeimports)</seg>
@@ -11308,6 +11396,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Output file path</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053026Z" creationid="miura" creationdate="20261217T053026Z">
+        <seg>出力ファイルパス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Output format</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030437Z" creationid="miura" creationdate="20261212T030437Z">
@@ -11356,6 +11453,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121901Z" creationid="miura" creationdate="20261212T121901Z">
         <seg>Go パッケージ名を上書きします(デフォルト:スキーマ名から派生)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Overrides --classes and implies all enumerations are rendered.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053020Z" creationid="miura" creationdate="20261217T053020Z">
+        <seg> --classes によるオーバーライドは、すべての列挙がレンダリングされます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11600,6 +11705,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122149Z" creationid="miura" creationdate="20261212T122149Z">
         <seg>デフォルト値を提供する YAML 設定ファイルのパスで、'generator_args: {java: {package: ...}}'</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Path to a YAML config file supplying defaults under 'generator_args: {proto: {importmap: ...}}'.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053153Z" creationid="miura" creationdate="20261217T053153Z">
+        <seg>デフォルト値を提供する YAML 設定ファイルのパスで、`generator_args: {proto: {importmap: ...}}`</seg>
       </tuv>
     </tu>
     <tu>
@@ -19282,6 +19395,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'proto'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053157Z" creationid="miura" creationdate="20261217T053157Z">
+        <seg>``'proto'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``'puml'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053023Z" creationid="miura" creationdate="20261217T053023Z">
+        <seg>``'puml'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'py'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045503Z" creationid="miura" creationdate="20261217T045503Z">
@@ -19711,6 +19840,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>config.yaml:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053042Z" creationid="miura" creationdate="20261217T053042Z">
+        <seg>config.yaml:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>context | json</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045442Z" creationid="miura" creationdate="20261217T045442Z">
@@ -19878,6 +20015,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044545Z" creationid="miura" creationdate="20261217T044545Z">
         <seg>デスティネーションクラス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>directory in which to place generated files.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053105Z" creationid="miura" creationdate="20261217T053105Z">
+        <seg>生成ファイルを配置するディレクトリ。</seg>
       </tuv>
     </tu>
     <tu>
@@ -20284,6 +20430,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>json | tsv</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053028Z" creationid="miura" creationdate="20261217T053028Z">
+        <seg>json | tsv</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>json | yaml</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045458Z" creationid="miura" creationdate="20261217T045458Z">
@@ -20378,6 +20532,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012739Z" creationid="miura" creationdate="20261212T012739Z">
         <seg>linkml_config.yaml</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>list of artefacts to be excluded</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053122Z" creationid="miura" creationdate="20261217T053122Z">
+        <seg>除外すべき遺物一覧</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>list of artefacts to be included.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053123Z" creationid="miura" creationdate="20261217T053123Z">
+        <seg>含めるアーティファクトの一覧。</seg>
       </tuv>
     </tu>
     <tu>
@@ -20532,6 +20704,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>path to yaml configuration</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053120Z" creationid="miura" creationdate="20261217T053120Z">
+        <seg>YAML構成へのパス</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>personinfo-mapped.yaml:</seg>
       </tuv>
@@ -20569,6 +20750,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122019Z" creationid="miura" creationdate="20261212T122019Z">
         <seg>png | bmp | canon | cgimage | cmap | cmapx | cmapx_np | dot | dot_json | eps | exr | fig | gd | gd2 | gif | gtk | gv | ico | imap | imap_np | ismap | jp2 | jpe | jpeg | jpg | json | json0 | pct | pdf | pic | pict | plain | plain-ext | png | pov | ps | ps2 | psd | sgi | svg | svg_inline | svgz | tga | tif | tiff | tk | vml | vmlz | vrml | wbmp | webp | x11 | xdot | xdot1.2 | xdot1.4 | xdot_json | xlib</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>puml | plantuml | png | pdf | jpg | json | svg</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053024Z" creationid="miura" creationdate="20261217T053024Z">
+        <seg>puml | plantuml | png | pdf | jpg | json | svg</seg>
       </tuv>
     </tu>
     <tu>
@@ -21015,6 +21204,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031146Z" creationid="miura" creationdate="20261212T031146Z">
         <seg>xlsx</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>yaml configuration for generators</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053119Z" creationid="miura" creationdate="20261217T053119Z">
+        <seg>ジェネレーター用の yaml 設定</seg>
       </tuv>
     </tu>
     <tu>
