@@ -964,6 +964,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>24</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044033Z" creationid="miura" creationdate="20261217T044033Z">
+        <seg>24</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>3.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231323Z" creationid="miura" creationdate="20261216T231323Z">
@@ -2118,6 +2126,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T140504Z" creationid="miura" creationdate="20261213T140504Z">
         <seg>&lt;r0&gt;linkml-validate&lt;/r0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>@cmungall</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044030Z" creationid="miura" creationdate="20261217T044030Z">
+        <seg>@cmungall</seg>
       </tuv>
     </tu>
     <tu>
@@ -3981,6 +3997,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Contributor</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044013Z" creationid="miura" creationdate="20261217T044013Z">
+        <seg>貢献者</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Contributor Hierarchy</seg>
@@ -5110,6 +5134,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Expressions</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044157Z" creationid="miura" creationdate="20261217T044157Z">
+        <seg>表現</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Extend the container object to include dataset-level metadata:</seg>
@@ -5615,6 +5648,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151459Z" creationid="miura" creationdate="20261212T151459Z">
         <seg>Python生成では、データクラスの代わりにpydanticを使ってもいいですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>For simple string based expressions, &lt;a0&gt;string_serialization&lt;/a0&gt; can be used:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044235Z" creationid="miura" creationdate="20261217T044235Z">
+        <seg>単純な文字列ベースの式には、&lt;a0&gt;string_serialization&lt;/a0&gt;を使用できます:</seg>
       </tuv>
     </tu>
     <tu>
@@ -6353,6 +6395,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012653Z" creationid="miura" creationdate="20261212T012653Z">
         <seg>値の取得</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>GitHub</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044022Z" creationid="miura" creationdate="20261217T044022Z">
+        <seg>GitHub</seg>
       </tuv>
     </tu>
     <tu>
@@ -7311,6 +7361,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>If you are looking for documentation on how to use LinkML to build schemas, see the :ref:`developers` guide.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044143Z" creationid="miura" creationdate="20261217T044143Z">
+        <seg>LinkMLを使ってスキーマを構築する方法のドキュメントをお探しの場合は、:ref:`developers` ガイドを参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>If you are looking to contribute to the LinkML framework itself, see the :ref:`maintainers` guide.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125545Z" creationid="miura" creationdate="20261212T125545Z">
@@ -7959,6 +8017,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T220132Z" creationid="miura" creationdate="20261214T220132Z">
         <seg>誘導スロットは、&lt;a1&gt;linkml 生成器&lt;/a1&gt; を用いて属性として&lt;i0&gt;マテリアライズ&lt;/i0&gt;できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Inferring Missing Values</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044154Z" creationid="miura" creationdate="20261217T044154Z">
+        <seg>欠落値の推論</seg>
       </tuv>
     </tu>
     <tu>
@@ -8991,6 +9058,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>LinkML supports the use of expressions to define how slot values can be derived from other slot values.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044200Z" creationid="miura" creationdate="20261217T044200Z">
+        <seg>LinkMLは、他のスロット値からスロット値をどのように導出できるかを定義するための式の使用をサポートしています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>LinkML treats slots as first class entities.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151932Z" creationid="miura" creationdate="20261212T151932Z">
@@ -9080,6 +9156,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130332Z" creationid="miura" creationdate="20261212T130332Z">
         <seg>Maia Kapur</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Maintainers Guide</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044054Z" creationid="miura" creationdate="20261217T044054Z">
+        <seg>メンテナーズガイド</seg>
       </tuv>
     </tu>
     <tu>
@@ -12534,6 +12619,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>String serialization</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044233Z" creationid="miura" creationdate="20261217T044233Z">
+        <seg>文字列シリアライゼーション</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Success!</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060216Z" creationid="miura" creationdate="20261211T060216Z">
@@ -13377,6 +13471,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The following code will populate missing values:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044206Z" creationid="miura" creationdate="20261217T044206Z">
+        <seg>以下のコードが欠落した値を埋めます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The following code will populate the full address:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044237Z" creationid="miura" creationdate="20261217T044237Z">
+        <seg>以下のコードが完全なアドレスを入力します:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The following escape hatches apply, in order of preference:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125024Z" creationid="miura" creationdate="20261212T125024Z">
@@ -13721,6 +13833,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131445Z" creationid="miura" creationdate="20261212T131445Z">
         <seg>セッションでは、任意のRDFにLinkMLメタモデルの使用を強制する際の課題、OWL制約、マルチクラスドメインと範囲、推論トリプルによる冗長性、さらにこれらの処理を試みるLinkMLランタイム処理スクリプトのカスタマイズも取り上げます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The slot &lt;a0&gt;equals_expression&lt;/a0&gt; specifies how to calculate the value of a slot, as demonstrated here:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044204Z" creationid="miura" creationdate="20261217T044204Z">
+        <seg>スロット&lt;a0&gt;equals_expression&lt;/a0&gt;はスロットの値を計算する方法を指定しており、以下のように示されています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14536,6 +14657,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>This section is for contributors to the LinkML framework itself and maintainers of the core repositories.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044057Z" creationid="miura" creationdate="20261217T044057Z">
+        <seg>このセクションは、LinkML フレームワーク自体の貢献者およびコアリポジトリのメンテナーのためのものです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>This session discusses representing ontologies and detailed relationship statistics of RDF graphs in the Open Knowledge Network (okn.us, formerly the Proto-OKN) in the LinkML schema format.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131442Z" creationid="miura" creationdate="20261212T131442Z">
@@ -15344,8 +15474,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv lang="en">
         <seg>Validators</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261212T015856Z" creationid="miura" creationdate="20261212T015856Z">
-        <seg>バリデータ</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044047Z" creationid="miura" creationdate="20261212T015856Z">
+        <seg>Validators</seg>
       </tuv>
     </tu>
     <tu>
@@ -16497,6 +16627,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T014556Z" creationid="miura" creationdate="20261212T014556Z">
         <seg>[LinkML 用の公式 Docker/OCI イメージ](https://hub.docker.com/r/linkml/linkml)も使用できます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>You can also use the ``linkml-convert`` script with the ``--infer`` flag</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044229Z" creationid="miura" creationdate="20261217T044229Z">
+        <seg>また、``-infer`` フラグ付きの ``linkml-convert`` スクリプトを使用することもできます</seg>
       </tuv>
     </tu>
     <tu>
