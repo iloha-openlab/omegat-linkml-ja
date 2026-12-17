@@ -66,6 +66,32 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>(Optional) an issue that contains further information.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001334Z" creationid="miura" creationdate="20261217T001321Z">
+        <seg>(任意)追加情報を含む課題チケット。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>(Optional) what should be done instead</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001318Z" creationid="miura" creationdate="20261217T001318Z">
+        <seg>(任意)代わりに何をすべきか</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>(Optional) which version it will be removed in</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001315Z" creationid="miura" creationdate="20261217T001315Z">
+        <seg>(任意) どのバージョンで削除されるか</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>(`make format` does the same.) Any remaining issues should be fixed before committing or pushing changes.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T225009Z" creationid="miura" creationdate="20261215T225009Z">
@@ -3591,6 +3617,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Class</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001545Z" creationid="miura" creationdate="20261217T001545Z">
+        <seg>Class</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Class(es) to transform</seg>
@@ -4321,6 +4355,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Declaring the deprecation will add it to the &lt;a0&gt;Deprecation Log&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001424Z" creationid="miura" creationdate="20261217T001424Z">
+        <seg>非推奨を宣言すると、&lt;a0&gt;非推奨ログ&lt;/a0&gt;に追加されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Definitely not!</seg>
@@ -4345,6 +4387,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T000647Z" creationid="miura" creationdate="20261217T000647Z">
         <seg>依存関係</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Dependency Version</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001547Z" creationid="miura" creationdate="20261217T001547Z">
+        <seg>依存関係バージョン</seg>
       </tuv>
     </tu>
     <tu>
@@ -4672,6 +4723,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011434Z" creationid="miura" creationdate="20261212T011434Z">
         <seg>これらの出力アーティファクトすべてが必ずしも必要というわけではありませんが、スキーマを変更するたびに定期的にこれらを生成すると便利です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Everywhere the deprecated feature would be used, add a {func}`deprecation_warning` call that uses the `name` of the `Deprecation` object.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001511Z" creationid="miura" creationdate="20261217T001511Z">
+        <seg>非推奨機能が使われる場所には、その `Deprecation` オブジェクトの `name` を使う {func}`deprecation_warning` コールを追加します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5189,6 +5248,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>For example, if we are deprecating a feature for rendering a linkml schema to &lt;a0&gt;semaphore&lt;/a0&gt;, we might create an object like this:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001414Z" creationid="miura" creationdate="20261217T001414Z">
+        <seg>例えば、linkml スキーマを&lt;a0&gt;セマフォ&lt;/a0&gt;にレンダリングする機能を非推奨にする場合、次のようなオブジェクトを作成するでしょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>For example, if we wanted to model a DNA sequence variant type as being a fixed set of terms from SO:</seg>
@@ -5521,6 +5588,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132650Z" creationid="miura" creationdate="20261212T132620Z">
         <seg>参考文献:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Function</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001543Z" creationid="miura" creationdate="20261217T001543Z">
+        <seg>Function</seg>
       </tuv>
     </tu>
     <tu>
@@ -8903,6 +8978,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Mark the Deprecation</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001428Z" creationid="miura" creationdate="20261217T001428Z">
+        <seg>非推奨をマークする</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Markdown-data-dictionary generator with Vlad Korolev</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130638Z" creationid="miura" creationdate="20261212T130638Z">
@@ -9054,6 +9138,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T072613Z" creationid="miura" creationdate="20261211T072613Z">
         <seg>テストデータセットを修正し、クラーク・ケントの別名として「スーパーマン」と「マン・オブ・スティール」を含めるようにしてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Module</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001539Z" creationid="miura" creationdate="20261217T001539Z">
+        <seg>Module</seg>
       </tuv>
     </tu>
     <tu>
@@ -11958,6 +12050,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Some examples:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001536Z" creationid="miura" creationdate="20261217T001536Z">
+        <seg>いくつかの例を挙げます:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Some generators have effectively a single active developer, so requiring reviews specifically in that area would be a catch-22.</seg>
       </tuv>
@@ -13964,6 +14065,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This looks different depending on what is being deprecated, see &lt;a0&gt;this guide&lt;/a0&gt; for further examples of how to deprecate various python language constructs.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001533Z" creationid="miura" creationdate="20261217T001533Z">
+        <seg>これは、非推奨対象のものによって見た目が異なります。さまざまな Python 言語の構成文を非推奨化する方法については、&lt;a0&gt;このガイド&lt;/a0&gt;を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This means if you want to import a schema `personinfo`, and `personinfo` includes a class `Person`, or another imported schema or your own schema has a class `Person`, there will be an element clash, and you will need to either remove the import, change the imported schema, or change your own schema.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T062122Z" creationid="miura" creationdate="20261213T062122Z">
@@ -14127,6 +14236,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012311Z" creationid="miura" creationdate="20261212T012311Z">
         <seg>これでSQLiteデータベース「persons.db」が作成されます(スキーマの作成は自動で処理されますので、その点は気にする必要はありません)。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This will emit a {class}`DeprecationWarning` that looks like this:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001522Z" creationid="miura" creationdate="20261217T001522Z">
+        <seg>これにより、次のような{class}`DeprecationWarning` が発出されます:</seg>
       </tuv>
     </tu>
     <tu>
@@ -17535,6 +17652,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>`deprecation.py`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001416Z" creationid="miura" creationdate="20261217T001416Z">
+        <seg>`deprecation.py`</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>`description` of the dataset</seg>
@@ -17724,6 +17849,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>`semaphore.py`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001540Z" creationid="miura" creationdate="20261217T001540Z">
+        <seg>`semaphore.py`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>`skip`, `xfail` - see &lt;a0&gt;skip and xfail docs&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T224217Z" creationid="miura" creationdate="20261215T224217Z">
@@ -17784,8 +17917,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv lang="en">
         <seg>after which version it is considered deprecated</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T001305Z" creationid="miura" creationdate="20261217T001243Z">
-        <seg>どのバージョン以降は非推奨と見なされますか</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001311Z" creationid="miura" creationdate="20261217T001243Z">
+        <seg>どのバージョン以降は非推奨と見なされるか</seg>
       </tuv>
     </tu>
     <tu>
@@ -18115,6 +18248,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>eg.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001602Z" creationid="miura" creationdate="20261217T001602Z">
+        <seg>例、</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>env vars</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012815Z" creationid="miura" creationdate="20261212T012740Z">
@@ -18197,6 +18338,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132031Z" creationid="miura" creationdate="20261212T132031Z">
         <seg>新機能のアイデア</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>if we were deprecating all versions of `pysemaphore&lt;2.0.0`, in every place it is imported:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001635Z" creationid="miura" creationdate="20261217T001635Z">
+        <seg>もし `Pysemaphore&lt;2.0.0` のすべてのバージョンを非推奨にする場合、インポートされるすべての場所で:</seg>
       </tuv>
     </tu>
     <tu>
