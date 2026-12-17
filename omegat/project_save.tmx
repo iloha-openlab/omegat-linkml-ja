@@ -4365,6 +4365,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Default Value</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001658Z" creationid="miura" creationdate="20261217T001658Z">
+        <seg>デフォルト値</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Definitely not!</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132418Z" creationid="miura" creationdate="20261212T132418Z">
@@ -7421,6 +7430,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065836Z" creationid="miura" creationdate="20261211T065836Z">
         <seg>「データの取り扱い」(../data/csvs) では、このようなデータをTSV形式で表現する方法について学びます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In `linkml/__init__.py`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001654Z" creationid="miura" creationdate="20261217T001654Z">
+        <seg> `linkml/__init__.py` 中で</seg>
       </tuv>
     </tu>
     <tu>
@@ -10837,6 +10854,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120802Z" creationid="miura" creationdate="20261215T120802Z">
         <seg>Python &lt;a0&gt;dataclasses&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Python Version</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001639Z" creationid="miura" creationdate="20261217T001639Z">
+        <seg>Python バージョン</seg>
       </tuv>
     </tu>
     <tu>
