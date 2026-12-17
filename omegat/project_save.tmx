@@ -13682,8 +13682,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv lang="en">
         <seg>Source always includes #[cfg(feature="serde")] derives/attrs; this flag only enables the crate feature by default.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T222352Z" creationid="miura" creationdate="20261217T222352Z">
-        <seg>ソースには常に`#[cfg(feature="serde")] derives/attrs;` を含む;このフラグはデフォルトでのみ crate 機能を有効にします。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222611Z" creationid="miura" creationdate="20261217T222352Z">
+        <seg>ソースには常に '#[cfg(feature="serde")]' ドライバ/アトリビュートを含みます。そして、このフラグはデフォルトで crate 機能が有効になります。</seg>
       </tuv>
     </tu>
     <tu>
