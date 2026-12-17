@@ -2280,6 +2280,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Admin status is not requested; it is offered.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000344Z" creationid="miura" creationdate="20261217T000344Z">
+        <seg>管理者ステータスは求められていません。提供されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Admins are typically appointed by existing admins as responsibility transitions over time.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T235638Z" creationid="miura" creationdate="20261216T235638Z">
@@ -2715,6 +2724,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131609Z" creationid="miura" creationdate="20261212T131609Z">
         <seg>AI、科学的機械学習、エージェントワークフローがエネルギー省(DOE)の科学の中心となる中、機械で実行可能なメタデータはデータセットだけでなく、モデル、エージェント、ソフトウェア、コンピューティングリソースもカバーしなければなりません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>As a soft guideline:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000158Z" creationid="miura" creationdate="20261217T000158Z">
+        <seg>ソフトなガイドラインとして:</seg>
       </tuv>
     </tu>
     <tu>
@@ -3540,6 +3558,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Collaborator → Core developer</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000134Z" creationid="miura" creationdate="20261217T000134Z">
+        <seg>協力者→コア開発者</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Combined with the no-self-merge rule, the result is symmetrical: neither a CODEOWNER nor the core team can push a direction through an owned area without substantive engagement from someone else.</seg>
@@ -3691,6 +3717,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Contributing to LinkML is voluntary.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000356Z" creationid="miura" creationdate="20261217T000356Z">
+        <seg>LinkMLへの貢献は任意です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Contribution Guidelines</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222817Z" creationid="miura" creationdate="20261215T222817Z">
@@ -3818,6 +3853,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231235Z" creationid="miura" creationdate="20261216T231235Z">
         <seg>コア開発者</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Core developer → Admin</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000340Z" creationid="miura" creationdate="20261217T000340Z">
+        <seg>コア開発者→管理者</seg>
       </tuv>
     </tu>
     <tu>
@@ -6889,6 +6933,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If you have thoughts on who should be an admin, raise them in a governance issue.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000351Z" creationid="miura" creationdate="20261217T000351Z">
+        <seg>誰が管理者になるべきかについて考えがある場合は、ガバナンスの課題でそれを提起してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>If you make a change that intentionally causes some output to not match the saved snapshot file(s), you should update the snapshots by running `pytest` with the `--generate-snapshots` flag.</seg>
       </tuv>
@@ -7505,6 +7558,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004006Z" creationid="miura" creationdate="20261212T004006Z">
         <seg>虐待的、嫌がらせ的、あるいはその他容認できない行為があった場合は、プロジェクトチームの担当者（smoxon@lbl.gov）までご連絡ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Intent to participate in LinkML developer calls</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000314Z" creationid="miura" creationdate="20261217T000314Z">
+        <seg>LinkML 開発者オンライン・ミーティングに参加する意図</seg>
       </tuv>
     </tu>
     <tu>
@@ -9589,6 +9650,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Open an issue requesting core developer status, linking to your contribution and review history.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000320Z" creationid="miura" creationdate="20261217T000320Z">
+        <seg>コア開発者の地位を求める問題を開き、あなたの貢献とレビュー履歴へのリンクを添えてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Open to Run/Debug</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T224449Z" creationid="miura" creationdate="20261215T224449Z">
@@ -10670,6 +10740,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Regular review activity (a rough target: ~1 completed issue + ~2 PR reviews per week, sustained over several weeks)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000241Z" creationid="miura" creationdate="20261217T000241Z">
+        <seg>定期的なレビュー活動(おおよその目標:週に~1つの完了した課題+週に~2回のPRレビュー、数週間にわたり継続)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Related Policies</seg>
@@ -10807,6 +10885,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222139Z" creationid="miura" creationdate="20261215T222139Z">
         <seg>大まかな合意で十分です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Roughly &lt;b0&gt;~10 merged PRs&lt;/b0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000213Z" creationid="miura" creationdate="20261217T000213Z">
+        <seg>およそ&lt;b0&gt;~10のPR統合&lt;/b0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -11726,6 +11812,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Stepping back</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000354Z" creationid="miura" creationdate="20261217T000354Z">
+        <seg>一歩引く</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Stepping down</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222143Z" creationid="miura" creationdate="20261215T222143Z">
@@ -11773,6 +11868,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T020203Z" creationid="miura" creationdate="20261212T020203Z">
         <seg>サマリー</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Sustained contribution over time.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000155Z" creationid="miura" creationdate="20261217T000155Z">
+        <seg>長期間の継続的な貢献。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12144,6 +12247,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>The PR description must link to &lt;b2&gt;at least three merged PRs&lt;/b2&gt; in that area that justify codeownership.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000115Z" creationid="miura" creationdate="20261217T000115Z">
+        <seg>PRの説明には、コード所有権を正当化する、&lt;b2&gt;その領域内で少なくとも3つの統合PR&lt;/b2&gt;へのリンクが必要です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>The Pydantic, SQLAlchemy and Pandera generators do.</seg>
@@ -12487,6 +12598,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030749Z" creationid="miura" creationdate="20261212T030749Z">
         <seg>例ディレクトリには、例ごとに1つのファイルが含まれ、命名規則に従って &lt;ClassName&gt;-&lt;ExampleName&gt;.&lt;extension&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The existing core team discusses and — if there is rough consensus — an admin adds you to the `core-team` team.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000336Z" creationid="miura" creationdate="20261217T000336Z">
+        <seg>既存のコアチームが話し合い、大まかな合意があれば管理者があなたを `core-team` チームに加えます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14970,6 +15089,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131141Z" creationid="miura" creationdate="20261212T131132Z">
         <seg>開催日程</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>When an existing admin needs to step back, or when the project's administrative load grows, the existing admins invite a core developer to take on the role.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000348Z" creationid="miura" creationdate="20261217T000348Z">
+        <seg>既存の管理者が一歩引く必要がある場合や、プロジェクトの管理負荷が増えた場合、既存の管理者はコア開発者を招いてその役割を引き受けさせます。</seg>
       </tuv>
     </tu>
     <tu>
