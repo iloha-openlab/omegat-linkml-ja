@@ -956,6 +956,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>2026</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044916Z" creationid="miura" creationdate="20261217T044916Z">
+        <seg>2026</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>2026;15:giaf152.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151428Z" creationid="miura" creationdate="20261212T151428Z">
@@ -1062,6 +1070,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Corey Cox&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044704Z" creationid="miura" creationdate="20261217T044704Z">
+        <seg>&lt;a0&gt;Corey Cox&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;DataHarmonizer&lt;/a0&gt; is an ontology-based curation tool that is being adapted to LinkML</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T115509Z" creationid="miura" creationdate="20261215T115509Z">
@@ -1136,6 +1152,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Kevin Schaper&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044703Z" creationid="miura" creationdate="20261217T044703Z">
+        <seg>&lt;a0&gt;Kevin Schaper&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;LinkML Metamodel docs&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T113011Z" creationid="miura" creationdate="20261215T113011Z">
@@ -1164,6 +1188,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T113008Z" creationid="miura" creationdate="20261215T113008Z">
         <seg>&lt;a0&gt;NMDC docs&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;October 15, 2026&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044936Z" creationid="miura" creationdate="20261217T044936Z">
+        <seg>&lt;a0&gt;2026年10月15日&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -1200,6 +1232,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Sarah Gehrke&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044701Z" creationid="miura" creationdate="20261217T044701Z">
+        <seg>&lt;a0&gt;Sarah Gehrke&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;SchemaSheets&lt;/a0&gt; converts between spreadsheets and schemas</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T115448Z" creationid="miura" creationdate="20261215T115448Z">
@@ -1212,6 +1252,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T120549Z" creationid="miura" creationdate="20261215T120549Z">
         <seg>&lt;a0&gt;ShEx&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Sierra Moxon&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044706Z" creationid="miura" creationdate="20261217T044706Z">
+        <seg>&lt;a0&gt;Sierra Moxon&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -1498,6 +1546,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;b0&gt;&lt;a1&gt;Community Meeting Agenda&lt;/a1&gt;&lt;/b0&gt;: In this document you can find the Zoom link to join the monthly call along with other helpful content.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044822Z" creationid="miura" creationdate="20261217T044822Z">
+        <seg>&lt;b0&gt;&lt;a1&gt;コミュニティミーティングの議題&lt;/a1&gt;&lt;/b0&gt;:このドキュメントには月例会議に参加するためのZoomリンクやその他の役立つコンテンツが掲載されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;b0&gt;A default (`*`) rule&lt;/b0&gt; requiring `@linkml/core-team` approval on any path not covered by a more specific rule.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T133650Z" creationid="miura" creationdate="20261215T133650Z">
@@ -1644,6 +1700,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134805Z" creationid="miura" creationdate="20261215T134805Z">
         <seg>&lt;b0&gt;意図。&lt;/b0&gt; 目的は停滞したプルリクエストを防ぐことであって、スチュワードを迂回することではありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Interested in presenting?&lt;/b0&gt; Contact Sarah Gehrke on Slack and they can help get you on the schedule!</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044755Z" creationid="miura" creationdate="20261217T044755Z">
+        <seg>&lt;b0&gt;プレゼンテーションに興味がありますか?&lt;/b0&gt; Slack の Sarah Gehrke に連絡すれば、スケジュールの調整をお手伝いします!</seg>
       </tuv>
     </tu>
     <tu>
@@ -2683,6 +2747,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>All presenters, whether from academia, non-profit, or industry, share our &lt;b0&gt;Open Science philosophy&lt;/b0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044720Z" creationid="miura" creationdate="20261217T044720Z">
+        <seg>学術界、非営利団体、産業界のいずれの発表者も、私たちの&lt;b0&gt;オープンサイエンスの理念&lt;/b0&gt;を共有しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>All schemas have a corresponding JSON-LD context</seg>
@@ -3016,6 +3088,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015147Z" creationid="miura" creationdate="20261212T015147Z">
         <seg>2023年3月27日時点で、LinkMLチームはメインのLinkMLリポジトリ(https://github.com/linkml/linkml)で296件以上のプルリクエストと312件のチケットを閉鎖しており、34人のアクティブな貢献者がおり、そのうち22人がコミュニティメンバーです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>As of 2026, find community calls on the &lt;a0&gt;LinkML Youtube channel&lt;/a0&gt; to view anytime.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044913Z" creationid="miura" creationdate="20261217T044913Z">
+        <seg>2026年時点では、&lt;a0&gt;LinkML YouTubeチャンネル&lt;/a0&gt;でいつでもコミュニティの会議をご覧いただけます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3928,12 +4008,28 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Community Meeting updates are often shared in the &lt;b0&gt;#linkml-community Slack channel&lt;/b0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044836Z" creationid="miura" creationdate="20261217T044836Z">
+        <seg>コミュニティミーティングの更新情報は、&lt;b0&gt;#linkml-communityのSlackチャンネル&lt;/b0&gt;でよく共有されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Community Meetings</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125959Z" creationid="miura" creationdate="20261212T125959Z">
         <seg>コミュニティミーティング</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Community Meetings are recorded and uploaded to our &lt;a0&gt;YouTube channel&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044743Z" creationid="miura" creationdate="20261217T044743Z">
+        <seg>コミュニティミーティングは録画され、当サイトの&lt;a0&gt;YouTubeチャンネル&lt;/a0&gt;にアップロードされます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -15123,6 +15219,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T224435Z" creationid="miura" creationdate="20261215T224435Z">
         <seg>変更されたファイルを無視するには、シェルスクリプト `hide_test_changes.sh` を実行します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>To join the LinkML Slack workspace, fill out this &lt;a1&gt;form&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044854Z" creationid="miura" creationdate="20261217T044854Z">
+        <seg>LinkML Slack ワークスペースに参加するには、この&lt;a1&gt;フォーム&lt;/a1&gt;にご記入ください。</seg>
       </tuv>
     </tu>
     <tu>
