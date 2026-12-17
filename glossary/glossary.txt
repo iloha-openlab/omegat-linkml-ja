@@ -33,3 +33,4 @@ branch protection rules	ブランチ保護ルール
 Collaborator	協力者
 LinkML developer call	LinkMLオンライン・ミーティング
 contribution	貢献
+Contributor	貢献者
