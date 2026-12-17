@@ -4077,6 +4077,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Create a :class:`.Deprecation` object within the `DEPRECATIONS` tuple</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042936Z" creationid="miura" creationdate="20261217T042936Z">
+        <seg> `DEPRECATIONS` タプル内に :class:`.Deprecation` オブジェクトを作成します</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Create a test data instance to indicate Clark Kent has an occupation of reporter and is employed by the Daily Planet</seg>
@@ -4666,6 +4674,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Emitting DeprecationWarnings</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042751Z" creationid="miura" creationdate="20261217T042751Z">
+        <seg>非推奨警告の発行</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Enabling that setting requires &lt;a1&gt;admin&lt;/a1&gt; access.</seg>
       </tuv>
@@ -5057,6 +5074,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151510Z" creationid="miura" creationdate="20261212T151510Z">
         <seg>よくある質問:モデリング</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fail tests when something marked as removed_in is still present in the specified version</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042845Z" creationid="miura" creationdate="20261217T042845Z">
+        <seg>指定したバージョンに removed_in としてマークされたものが存在している場合にテストに失敗します</seg>
       </tuv>
     </tu>
     <tu>
@@ -6207,6 +6232,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222814Z" creationid="miura" creationdate="20261215T222814Z">
         <seg>&lt;a0&gt;CODEOWNERS 構文&lt;/a0&gt;に関する GitHub ドキュメント</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>GitHub version describing deprecation</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043040Z" creationid="miura" creationdate="20261217T043018Z">
+        <seg>GitHubバージョンの非推奨についての説明</seg>
       </tuv>
     </tu>
     <tu>
@@ -9149,6 +9182,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Message to be displayed explaining the deprecation</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043021Z" creationid="miura" creationdate="20261217T043021Z">
+        <seg>廃止を説明するメッセージが表示されます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Metamodel Specification</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T072627Z" creationid="miura" creationdate="20261211T072627Z">
@@ -10463,6 +10505,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Parameterization of a deprecation.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043008Z" creationid="miura" creationdate="20261217T043008Z">
+        <seg>非推奨のパラメータ化。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Parent directories are _not_ checked.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012548Z" creationid="miura" creationdate="20261212T012548Z">
@@ -11216,8 +11267,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv lang="en">
         <seg>Remove all deprecated functionality and the calls to {func}`deprecation_warning`, but leave the {class}`Deprecation` class declaration in place as a record.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T042728Z" creationid="miura" creationdate="20261217T042728Z">
-        <seg>すべての非推奨機能と {func}`deprecation_warning` 呼び出しを削除し、{class}`Deprecation` クラス宣言はレコードとして残します。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042745Z" creationid="miura" creationdate="20261217T042728Z">
+        <seg>すべての非推奨機能と {func}`deprecation_warning` 呼び出しを削除し、{class}`Deprecation` クラス宣言は記録として残します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11655,6 +11706,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125611Z" creationid="miura" creationdate="20261212T125611Z">
         <seg>LinkML コミュニティミーティングの[このプレゼンテーション](https://lbnl.zoom.us/rec/share/chiJad2dFzJcnvHWnMXjVLOhuTv9z9izp5wcdvfc_EEdXDgpD9EcUiEHot4d8jVk.-qE8OtMpb-06lVi2?startTime=1686841814000)を参照してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>See also</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043004Z" creationid="miura" creationdate="20261217T043004Z">
+        <seg>関連項目</seg>
       </tuv>
     </tu>
     <tu>
@@ -14419,6 +14479,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>To deprecate something:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042858Z" creationid="miura" creationdate="20261217T042858Z">
+        <seg>何かを非推奨にする場合:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>To do this, make a GitHub Pull Request (PR) on the main &lt;a0&gt;linkml-registry&lt;/a0&gt; metadata file, which is here:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T121213Z" creationid="miura" creationdate="20261215T121213Z">
@@ -14608,6 +14676,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130457Z" creationid="miura" creationdate="20261212T130457Z">
         <seg>トピック2</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Tracking deprecated and removed in versions</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042830Z" creationid="miura" creationdate="20261217T042830Z">
+        <seg>各バージョンでの廃止・削除された機能/APIを追跡する</seg>
       </tuv>
     </tu>
     <tu>
@@ -14836,6 +14912,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Use the :func:`.deprecation_warning` function wherever the deprecated feature would be used to emit the warning</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043000Z" creationid="miura" creationdate="20261217T043000Z">
+        <seg>警告を出す際には、非推奨機能が使われる場合は :func:`.deprecation_warning`  関数を使用してください</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Use the &lt;a0&gt;gen-sqltables&lt;/a0&gt; command to make a SQL schema:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T121238Z" creationid="miura" creationdate="20261215T121238Z">
@@ -14949,6 +15033,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Utilities for deprecating functionality and dependencies.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T042749Z" creationid="miura" creationdate="20261217T042749Z">
+        <seg>機能や依存関係を非推奨化するためのユーティリティ。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Utils</seg>
       </tuv>
@@ -15037,6 +15130,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030631Z" creationid="miura" creationdate="20261212T030631Z">
         <seg>選択肢</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Version that the feature was deprecated in</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043011Z" creationid="miura" creationdate="20261217T043011Z">
+        <seg>この機能が非推奨となったバージョン</seg>
       </tuv>
     </tu>
     <tu>
@@ -18404,6 +18506,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011425Z" creationid="miura" creationdate="20261212T011425Z">
         <seg>RDFデータで使用するためのShExおよびJSON-LDコンテキストの生成方法</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>https://linkml.io/linkml/maintainers/deprecation.html</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043006Z" creationid="miura" creationdate="20261217T043006Z">
+        <seg>https://linkml.io/linkml/maintainers/deprecation.html</seg>
       </tuv>
     </tu>
     <tu>
