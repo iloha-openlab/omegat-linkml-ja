@@ -1168,6 +1168,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;July 16, 2026&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045356Z" creationid="miura" creationdate="20261217T045356Z">
+        <seg>&lt;a0&gt;2026年7月16日&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Kevin Schaper&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044703Z" creationid="miura" creationdate="20261217T044703Z">
@@ -3457,6 +3465,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>BigQuery DDL</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045412Z" creationid="miura" creationdate="20261217T045412Z">
+        <seg>BigQuery DDL</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Bioregistry is used commonly in the life sciences, but it is not restricted to this domain.</seg>
@@ -3917,6 +3933,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Classes become EntityType concepts, enums and types become ValueType concepts, slots become relationships, and is_a and mixins become extends.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045529Z" creationid="miura" creationdate="20261217T045529Z">
+        <seg>クラスはEntityTypeの概念となり、列挙型や型はValueTypeの概念となり、スロットはリレーションシップとなり、is_aやミキシンは拡張になります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Classes can be arranged in &lt;a0&gt;inheritance hierarchies&lt;/a0&gt;</seg>
       </tuv>
@@ -4129,6 +4154,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T054704Z" creationid="miura" creationdate="20261211T054704Z">
         <seg>[SHACL](../generators/shacl)および[ShEx](../generators/shex)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Complete</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045424Z" creationid="miura" creationdate="20261217T045424Z">
+        <seg>Complete</seg>
       </tuv>
     </tu>
     <tu>
@@ -4792,6 +4825,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T123851Z" creationid="miura" creationdate="20261212T123851Z">
         <seg>非推奨の互換性オプション;構造化されたパターンは自動的に解決されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Deprecated: materialize structured patterns as patterns</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045450Z" creationid="miura" creationdate="20261217T045450Z">
+        <seg>非推奨:構造化されたパターンをパターンとして具現化</seg>
       </tuv>
     </tu>
     <tu>
@@ -6279,6 +6321,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate a namespace manager for all of the prefixes represented in a LinkML model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045500Z" creationid="miura" creationdate="20261217T045500Z">
+        <seg>LinkML モデルで表現されるすべてのプレフィックスに対して名前空間マネージャーを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Generate a namespace manager for all of...</seg>
       </tuv>
@@ -6296,6 +6347,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate an Apache Ossie ontology from a LinkML model.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045526Z" creationid="miura" creationdate="20261217T045526Z">
+        <seg>LinkML モデルから Apache Ossie オントロジーを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Generate an Apache Ossie ontology from a...</seg>
       </tuv>
@@ -6309,6 +6369,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T025521Z" creationid="miura" creationdate="20261212T025521Z">
         <seg>LinkMLモデルからOWL表現を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate an OpenAPI YAML with resources modelled with LinkML.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045508Z" creationid="miura" creationdate="20261217T045508Z">
+        <seg>LinkMLでモデリングされたリソースを用いてOpenAPI YAMLを生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7471,6 +7540,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>If no OpenAPI template is provided, a generic one with one exemplary class/type schema is printed out.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045510Z" creationid="miura" creationdate="20261217T045510Z">
+        <seg>OpenAPIテンプレートが提供されていない場合は、1つの模範クラス/タイプスキーマを含む汎用テンプレートが印刷されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>If no setting name is passed, show entire config</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015651Z" creationid="miura" creationdate="20261212T015651Z">
@@ -8288,6 +8366,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Inline enum subschemas into their parent schemas instead of generating separate schema entries</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045520Z" creationid="miura" creationdate="20261217T045520Z">
+        <seg>個別のスキーマエントリを生成するのではなく、親スキーマにインライン列挙型サブスキーマを組み込む</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Inspired by the work on enterprise engineering by late Jan Dietz, we are currently exploring the extension of this model into a general data custodian model that can also be applied outside the field of heritage.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131857Z" creationid="miura" creationdate="20261212T131857Z">
@@ -8649,6 +8736,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131053Z" creationid="miura" creationdate="20261212T131053Z">
         <seg>6月4日</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Keep schemas listed in the template even if not referenced by any endpoint</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045516Z" creationid="miura" creationdate="20261217T045516Z">
+        <seg>どのエンドポイントからも参照されていなくても、テンプレート内にスキーマを一覧表示する</seg>
       </tuv>
     </tu>
     <tu>
@@ -9638,6 +9734,24 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Materialize induced slots as attributes</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045452Z" creationid="miura" creationdate="20261217T045452Z">
+        <seg>誘導スロットを属性としてマテリアライズする</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Materialize induced slots as attributes and use the deprecated structured-pattern materialization behavior</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045455Z" creationid="miura" creationdate="20261217T045455Z">
+        <seg>誘導スロットを属性としてマテリアライズし、廃止された構造化パターンマテリアライゼーション動作を使用します</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Matt Diller</seg>
       </tuv>
@@ -9876,6 +9990,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031142Z" creationid="miura" creationdate="20261212T031142Z">
         <seg>作成するExcelスプレッドシートの名前、または分割ワークブックを作成するディレクトリ名</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Name of JSON or YAML file to be created</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045445Z" creationid="miura" creationdate="20261217T045445Z">
+        <seg>作成する JSON または YAML ファイルの名前</seg>
       </tuv>
     </tu>
     <tu>
@@ -10620,6 +10743,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>OpenAPI template - includes the header, the endpoints and the security schemes</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045512Z" creationid="miura" creationdate="20261217T045512Z">
+        <seg>OpenAPIテンプレート - ヘッダー、エンドポイント、セキュリティスキームを含みます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Optional Java 17 record implementation (deprecated, use --template-variant=records instead)</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122049Z" creationid="miura" creationdate="20261212T122049Z">
@@ -11278,6 +11410,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151453Z" creationid="miura" creationdate="20261212T151453Z">
         <seg>バグや機能リクエストがあればトラッカーにご連絡ください!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Please submit bug reports and feature requests to https://github.com/NeverBlink-OSS/ohi/issues</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045552Z" creationid="miura" creationdate="20261217T045552Z">
+        <seg>バグ報告や機能リクエストは https://github.com/NeverBlink-OSS/ohi/issues に提出してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -13886,6 +14026,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The generator is implemented in ohi LinkML, which is maintained separately.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045537Z" creationid="miura" creationdate="20261217T045537Z">
+        <seg>このジェネレーターは ohi LinkML で実装されており、LinkML は別途管理されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The given directory will be searched for matching templates, and use the default templates as a fallback if an override is not found.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121754Z" creationid="miura" creationdate="20261212T121754Z">
@@ -15607,6 +15756,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Use --pruning-mode to leave out elements that are not reachable from the root schema or from the tree root class.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045535Z" creationid="miura" creationdate="20261217T045535Z">
+        <seg>ルートスキーマやツリールートクラスから到達できない要素を除外するには、--pruning-mode を使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Use CURIEs based on class_uri/slot_uri for class definitions and non-identifier slot properties.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122326Z" creationid="miura" creationdate="20261212T122326Z">
@@ -15647,6 +15805,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030506Z" creationid="miura" creationdate="20261212T030506Z">
         <seg>モデルURISではなくクラスおよびスロットURIを使用。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Use class_uri/slot_uri CURIEs as class and non-identifier slot context keys; identifier slots retain their slot-name key and map to @id.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045437Z" creationid="miura" creationdate="20261217T045437Z">
+        <seg>class_uri/slot_uri CURIEをクラスおよび非識別子スロットのコンテキストキーとして使用します。識別子スロットはスロット名キーを保持し、@idにマッピングします。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16799,6 +16966,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011818Z" creationid="miura" creationdate="20261213T011444Z">
         <seg> `meaning`  プロパティがなければ、RDF では`Not`enum値の用法は文字列のリテラルとして表されます:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Working across boundaries: LinkML in the &lt;a0&gt;Zebrafish Phenotype Atlas Project&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045320Z" creationid="miura" creationdate="20261217T045320Z">
+        <seg>境界を越えた作業:&lt;a0&gt;ゼブラフィッシュ表現型アトラスプロジェクト&lt;/a0&gt;におけるLinkML</seg>
       </tuv>
     </tu>
     <tu>
@@ -18537,6 +18713,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'context'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045440Z" creationid="miura" creationdate="20261217T045440Z">
+        <seg>``'context'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'csv'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030727Z" creationid="miura" creationdate="20261212T030727Z">
@@ -18625,6 +18809,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'openapi'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045522Z" creationid="miura" creationdate="20261217T045522Z">
+        <seg>``'openapi'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'output'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122153Z" creationid="miura" creationdate="20261212T122153Z">
@@ -18637,6 +18829,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122017Z" creationid="miura" creationdate="20261212T122017Z">
         <seg>``'png'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``'py'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045503Z" creationid="miura" creationdate="20261217T045503Z">
+        <seg>``'py'``</seg>
       </tuv>
     </tu>
     <tu>
@@ -19042,6 +19242,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055405Z" creationid="miura" creationdate="20261211T055405Z">
         <seg>開発者向けのコード（Python、Java、TypeScriptにおけるデータクラス、ORM、列挙型）</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>context | json</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045442Z" creationid="miura" creationdate="20261217T045442Z">
+        <seg>context | json</seg>
       </tuv>
     </tu>
     <tu>
@@ -19595,6 +19803,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>json | yaml</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045458Z" creationid="miura" creationdate="20261217T045458Z">
+        <seg>json | yaml</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>jsonld | json</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T124039Z" creationid="miura" creationdate="20261212T124039Z">
@@ -19784,6 +20000,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>openapi</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045523Z" creationid="miura" creationdate="20261217T045523Z">
+        <seg>openapi</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">TM:[generic]</prop>
       <tuv lang="en">
         <seg>options</seg>
@@ -19848,6 +20072,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122019Z" creationid="miura" creationdate="20261212T122019Z">
         <seg>png | bmp | canon | cgimage | cmap | cmapx | cmapx_np | dot | dot_json | eps | exr | fig | gd | gd2 | gif | gtk | gv | ico | imap | imap_np | ismap | jp2 | jpe | jpeg | jpg | json | json0 | pct | pdf | pic | pict | plain | plain-ext | png | pov | ps | ps2 | psd | sgi | svg | svg_inline | svgz | tga | tif | tiff | tk | vml | vmlz | vrml | wbmp | webp | x11 | xdot | xdot1.2 | xdot1.4 | xdot_json | xlib</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>py</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045505Z" creationid="miura" creationdate="20261217T045505Z">
+        <seg>py</seg>
       </tuv>
     </tu>
     <tu>
