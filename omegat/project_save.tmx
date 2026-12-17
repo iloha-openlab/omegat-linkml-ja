@@ -1495,6 +1495,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Deprecation&lt;/b0&gt; - A feature is deprecated when it is marked for removal.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001125Z" creationid="miura" creationdate="20261217T001125Z">
+        <seg>&lt;b0&gt;非推奨&lt;/b0&gt; - 削除対象としてマークされた機能が非推奨になります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;b0&gt;Develop in line with LinkML's design principles.&lt;/b0&gt; Where the project has established architectural directions (the meta-model, generator interfaces, validation semantics, schema-driven workflows), changes in your area should remain consistent with them.</seg>
       </tuv>
@@ -1642,6 +1651,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231534Z" creationid="miura" creationdate="20261216T231534Z">
         <seg>&lt;b0&gt;通常の貢献者&lt;/b0&gt;には、LinkMLリポジトリ全体で広範な書き込みアクセス権がありますが、任意の変更をマージすることは期待されていません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Removal&lt;/b0&gt; - A previously deprecated feature is removed from the package.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001130Z" creationid="miura" creationdate="20261217T001130Z">
+        <seg>&lt;b0&gt;削除&lt;/b0&gt; - 以前に非推奨となっていた機能がパッケージから削除されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2476,6 +2494,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>All changes to the minimum supported python versions should be deprecated with at least a patch version of notice.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001044Z" creationid="miura" creationdate="20261217T001044Z">
+        <seg>サポートされる最低限の Python バージョンの変更はすべて、少なくともパッチ版の通知をもって非推奨にすべきです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>All collaborator capabilities</seg>
       </tuv>
@@ -2490,6 +2517,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004012Z" creationid="miura" creationdate="20261212T004012Z">
         <seg>すべての苦情については、審査および調査を行い、状況に応じて必要かつ適切と判断される対応をいたします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>All deprecations use the tools in the {mod}`~linkml.utils.deprecation` module.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001149Z" creationid="miura" creationdate="20261217T001149Z">
+        <seg>すべての非推奨は {mod}`~linkml.utils.deprecation` モジュールのツールを使用します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4279,6 +4314,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Declare the Deprecation</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001152Z" creationid="miura" creationdate="20261217T001152Z">
+        <seg>非推奨を宣言する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Definitely not!</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132418Z" creationid="miura" creationdate="20261212T132418Z">
@@ -4470,6 +4514,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T225723Z" creationid="miura" creationdate="20261216T225723Z">
         <seg>ドラフトPRはメンテナーの通知ノイズを最小限に抑えます—GitHubはPR作成や自動レビューごとに通知を送るため、「All Activity」に登録している人たちに圧倒されることがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Duration of Deprecation</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001049Z" creationid="miura" creationdate="20261217T001049Z">
+        <seg>非推奨期間</seg>
       </tuv>
     </tu>
     <tu>
@@ -9277,6 +9330,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>No new code should use that feature, and its usage should emit a warning.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001128Z" creationid="miura" creationdate="20261217T001128Z">
+        <seg>新しいコードはその機能を使うべきではなく、その使用には警告が出るはずです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>No separate request issue — just open a PR.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222017Z" creationid="miura" creationdate="20261215T222017Z">
@@ -10550,6 +10612,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030649Z" creationid="miura" creationdate="20261212T030639Z">
         <seg>エラーが発生した際にスタックトレースを出力する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>Process</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001107Z" creationid="miura" creationdate="20261217T001103Z">
+        <seg>プロセス</seg>
       </tuv>
     </tu>
     <tu>
@@ -12044,6 +12115,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Supported Python Version</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001040Z" creationid="miura" creationdate="20261217T001040Z">
+        <seg>サポートされている Python バージョン</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Sustained contribution over time.</seg>
       </tuv>
@@ -12537,6 +12617,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The ``Deprecation`` object contains</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001237Z" creationid="miura" creationdate="20261217T001237Z">
+        <seg> ``Deprecation`` オブジェクトには</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The `emit_metadata` value is forced to be False.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T123945Z" creationid="miura" creationdate="20261212T123945Z">
@@ -12576,6 +12664,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222830Z" creationid="miura" creationdate="20261214T222830Z">
         <seg>`range: uriorcurie` は、このスロットが著者の識別子(CURIE)を保持することが期待されていることを示します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The amount of time (or, the number of versions between when a feature is marked as deprecated and when it is removed) depends on the size of the change and the complexity of adapting to it, but typically they should coincide with a minor or major version.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001101Z" creationid="miura" creationdate="20261217T001101Z">
+        <seg>機能が非推奨とマークされてから削除されるまでの期間(またはバージョン数)は、変更の規模やそれへの適応の複雑さによって異なりますが、通常はマイナーバージョンまたはメジャーバージョンと一致するのが良いでしょう。</seg>
       </tuv>
     </tu>
     <tu>
@@ -13362,6 +13459,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>There are two phases to a deprecation:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001122Z" creationid="miura" creationdate="20261217T001122Z">
+        <seg>廃止には2つの段階があります:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>There are various complexities involved in going between these, but YAML and JSON are basically interchangeable with LinkML</seg>
@@ -14110,6 +14215,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031003Z" creationid="miura" creationdate="20261212T031003Z">
         <seg>選択したクラスのER図を作成するには、--classesオプションを使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>To declare a deprecation, create a new {class}`Deprecation` class and add it to the {class}`DEPRECATIONS` tuple in {mod}`linkml.utils.deprecation` .</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001216Z" creationid="miura" creationdate="20261217T001216Z">
+        <seg>非推奨を宣言するには、新しい {class}`Deprecation` クラスを作成し、それを {mod}`linkml.utils.deprecation` の {class}`DEPRECATIONS` タプルに追加します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -17669,6 +17782,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>after which version it is considered deprecated</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001305Z" creationid="miura" creationdate="20261217T001243Z">
+        <seg>どのバージョン以降は非推奨と見なされますか</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>alternatives to imports and inheritance, such as using &lt;a0&gt;implements&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221340Z" creationid="miura" creationdate="20261214T221340Z">
@@ -18634,6 +18755,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012326Z" creationid="miura" creationdate="20261212T012326Z">
         <seg>次のコマンド</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>the information about what is being deprecated,</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001256Z" creationid="miura" creationdate="20261217T001240Z">
+        <seg>非推奨対象となる情報、</seg>
       </tuv>
     </tu>
     <tu>
