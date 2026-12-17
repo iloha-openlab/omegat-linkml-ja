@@ -3919,6 +3919,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Class(es) to emit</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045918Z" creationid="miura" creationdate="20261217T045918Z">
+        <seg>発信するクラス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Class(es) to transform</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030725Z" creationid="miura" creationdate="20261212T030725Z">
@@ -6377,6 +6386,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate a UML representation of a LinkML model.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045913Z" creationid="miura" creationdate="20261217T045913Z">
+        <seg>LinkMLモデルのUML表現を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Generate a UML representation of a LinkML...</seg>
       </tuv>
@@ -7767,6 +7785,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045727Z" creationid="miura" creationdate="20261217T045727Z">
         <seg>もし true の場合は、linkml メタモデルクラスをスーパークラスとして含めてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, render enumerations referenced by the selected classes as PlantUML enum blocks and add association arrows from classes to their enum-typed slots.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T052836Z" creationid="miura" creationdate="20261217T052836Z">
+        <seg>Trueの場合は、選択したクラスが参照する列挙型をPlantUML列挙ブロックとして表示し、クラスから列挙型スロットに関連付け矢印を追加します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11228,6 +11255,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Output directory - if supplied, PlantUML rendering will be saved in file; otherwise, only PlantUML code will be printed out</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045922Z" creationid="miura" creationdate="20261217T045922Z">
+        <seg>出力ディレクトリ - 提供されている場合、PlantUML レンダリングはファイルに保存されます。そうでなければ、PlantUML コードのみが印刷されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Output directory - if supplied, a graph per class will be generated</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122004Z" creationid="miura" creationdate="20261212T122004Z">
@@ -11610,6 +11646,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>PlantUML code print out only if no directory provided.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045915Z" creationid="miura" creationdate="20261217T045915Z">
+        <seg>PlantUML コードはディレクトリが指定されていない場合にのみ出力されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Please review our &lt;a0&gt;AI Covenant&lt;/a0&gt; for community norms around AI-assisted contributions.</seg>
       </tuv>
@@ -11715,6 +11760,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Preserve original LinkML names in PlantUML diagram output (e.g., for class names, slot names, file names).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045928Z" creationid="miura" creationdate="20261217T045928Z">
+        <seg>PlantUML図の出力には元のLinkML名を保持します(例:クラス名、スロット名、ファイル名など)。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Preserve original LinkML names in documentation output (e.g., for page titles, links, and file names).</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030805Z" creationid="miura" creationdate="20261212T030805Z">
@@ -11745,6 +11799,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030649Z" creationid="miura" creationdate="20261212T030639Z">
         <seg>エラーが発生した際にスタックトレースを出力する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Print out Kroki URL calls instead of sending the real requests</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045926Z" creationid="miura" creationdate="20261217T045926Z">
+        <seg>実際のリクエストを送信する代わりに、Kroki のURL呼び出しを印刷してください</seg>
       </tuv>
     </tu>
     <tu>
@@ -12095,6 +12158,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131158Z" creationid="miura" creationdate="20261212T131158Z">
         <seg>録画</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Reduce blank-node label churn across edits.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045848Z" creationid="miura" creationdate="20261217T045848Z">
+        <seg>編集間での空白ノードラベルの切り替えを減らす。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12722,6 +12794,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030349Z" creationid="miura" creationdate="20261212T030349Z">
         <seg>https://github.com/linkml/linkml-runtime.js参照</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See https://linkml.io/linkml/howtos/collaborative-development.html#rdf-in-version-control</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045903Z" creationid="miura" creationdate="20261217T045903Z">
+        <seg>参照 https://linkml.io/linkml/howtos/collaborative-development.html#rdf-in-version-control</seg>
       </tuv>
     </tu>
     <tu>
@@ -15952,6 +16032,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>URL of the Kroki server to use for diagram drawing</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045924Z" creationid="miura" creationdate="20261217T045924Z">
+        <seg>図面作成に使用する Kroki サーバーの URL</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Under the hood, all elements in a LinkML schema are identified by a URI, but we typically expose these as CURIEs.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221413Z" creationid="miura" creationdate="20261214T221413Z">
@@ -19169,6 +19258,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'owl'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045905Z" creationid="miura" creationdate="20261217T045905Z">
+        <seg>``'owl'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'png'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122017Z" creationid="miura" creationdate="20261212T122017Z">
@@ -20416,6 +20513,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T223618Z" creationid="miura" creationdate="20261215T223618Z">
         <seg>またはショートカットのMakefileターゲットを通じて:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>owl | ttl | json-ld | xml | n3 | turtle | ttl | ntriples | nt | nt11 | nquads | trix | trig | hext | patch</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045906Z" creationid="miura" creationdate="20261217T045906Z">
+        <seg>owl | ttl | json-ld | xml | n3 | turtle | ttl | ntriples | nt | nt11 | nquads | trix | trig | hext | patch</seg>
       </tuv>
     </tu>
     <tu>
