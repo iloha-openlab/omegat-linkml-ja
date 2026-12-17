@@ -41,6 +41,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>(Optional but encouraged) an &lt;a0&gt;ORCID&lt;/a0&gt; linked to your GitHub account — this helps with long-term attribution across the dependency graph</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235948Z" creationid="miura" creationdate="20261216T235948Z">
+        <seg>(任意ですが推奨)GitHubアカウントに紐づいた&lt;a0&gt;ORCID&lt;/a0&gt;は、依存関係グラフ全体にわたる長期的な帰属に役立ちます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>(Optional) An &lt;a0&gt;ORCID&lt;/a0&gt; linked to your GitHub account.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222115Z" creationid="miura" creationdate="20261215T222115Z">
@@ -2097,6 +2106,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>A member of the core team or admin will review and add you to the `developers-collaborators` team if approved.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000002Z" creationid="miura" creationdate="20261217T000002Z">
+        <seg>コアチームのメンバーや管理者が審査し、承認されれば`developers-collaborators` チームに追加します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>A minimal test case entails that you only use the elements you need in the schema for your unit test and not bloat the test schema with more elements that necessary.</seg>
@@ -2112,6 +2129,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055018Z" creationid="miura" creationdate="20261211T055018Z">
         <seg>急速に拡大するツールチェーン</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>A short note on what areas you expect to contribute to</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235943Z" creationid="miura" creationdate="20261216T235943Z">
+        <seg>どの分野に貢献すると見込まれているかについての簡単なメモ</seg>
       </tuv>
     </tu>
     <tu>
@@ -3506,6 +3532,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Collaborator → CODEOWNER for a specific area</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000027Z" creationid="miura" creationdate="20261217T000005Z">
+        <seg>協力者→特定領域のCODEOWNER</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Combined with the no-self-merge rule, the result is symmetrical: neither a CODEOWNER nor the core team can push a direction through an owned area without substantive engagement from someone else.</seg>
@@ -3574,6 +3608,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231144Z" creationid="miura" creationdate="20261216T231144Z">
         <seg>コミュニティ貢献者</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Community contributor → Collaborator</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235927Z" creationid="miura" creationdate="20261216T235757Z">
+        <seg>コミュニティ貢献者→協力者</seg>
       </tuv>
     </tu>
     <tu>
@@ -5956,6 +5998,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Have roughly &lt;b0&gt;three merged PRs&lt;/b0&gt; across any LinkML repository.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235813Z" creationid="miura" creationdate="20261216T235813Z">
+        <seg>任意のLinkMLリポジトリにおよそ&lt;b0&gt;3つのPRを統合&lt;/b0&gt;した実績があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Help triage issues and review PRs across the project, not just your own patches</seg>
@@ -7166,6 +7216,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>In short: demonstrate sustained, quality contributions to a specific area (generator, validator, subsystem), then &lt;b1&gt;open a PR&lt;/b1&gt; adding yourself to `.github/CODEOWNERS` for that path.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000104Z" creationid="miura" creationdate="20261217T000104Z">
+        <seg>要するに:　特定の領域(ジェネレーター、バリデーター、サブシステム)に対して持続的かつ質の高い貢献を示し、そのパスのために自分を「.github/CODEOWNERS」に追加する&lt;b1&gt;PRを開いて&lt;/b1&gt;ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>In some cases, the use of schema composition can be avoided by using simple inheritance patterns.</seg>
@@ -7335,6 +7393,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031006Z" creationid="miura" creationdate="20261212T031006Z">
         <seg>上流クラスを含める</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Include:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235938Z" creationid="miura" creationdate="20261216T235933Z">
+        <seg>以下を含めてください:</seg>
       </tuv>
     </tu>
     <tu>
@@ -8398,6 +8464,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231052Z" creationid="miura" creationdate="20261216T231052Z">
         <seg>LinkMLは軽量な4レベル寄与構造を採用しています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Links to the merged PRs</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235940Z" creationid="miura" creationdate="20261216T235940Z">
+        <seg>統合されたPRへのリンク</seg>
       </tuv>
     </tu>
     <tu>
@@ -9501,6 +9576,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222232Z" creationid="miura" creationdate="20261215T222208Z">
         <seg>PRを一時的に自分で外し、復帰予定日を記載して、戻ったら自分も戻すとよいでしょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Open an issue in &lt;a0&gt;`linkml/linkml`&lt;/a0&gt; requesting collaborator status.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235918Z" creationid="miura" creationdate="20261216T235918Z">
+        <seg>&lt;a0&gt;'linkml/linkml'&lt;/a0&gt; で「協力者」ステータスを請求する課題を作成してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -10939,6 +11022,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T230922Z" creationid="miura" creationdate="20261216T230922Z">
         <seg>新しい課題を作成する前に既存の課題を検索してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See &lt;a0&gt;CODEOWNERS&lt;/a0&gt; for the full process.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000045Z" creationid="miura" creationdate="20261217T000045Z">
+        <seg>プロセス全体は、&lt;a0&gt;CODEOWNERS&lt;/a0&gt; を参照。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12629,6 +12720,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010409Z" creationid="miura" creationdate="20261212T010409Z">
         <seg>次のセクションでは、RDFデータの取り扱いについて解説します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The number is a soft floor, not a hard rule — the point is to demonstrate sustained engagement and familiarity with the review process.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261216T235831Z" creationid="miura" creationdate="20261216T235831Z">
+        <seg>この数字は厳格なルールではなく、柔らかい基準です。重要なのは、継続的な関与とレビュープロセスへの慣れていることを示すことです。</seg>
       </tuv>
     </tu>
     <tu>
