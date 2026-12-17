@@ -30,3 +30,5 @@ fixture	フィックスチャ
 issue tracker	課題トラッカー
 issue	課題
 branch protection rules	ブランチ保護ルール
+Collaborator	協力者
+LinkML developer call	LinkMLオンライン・ミーティング
