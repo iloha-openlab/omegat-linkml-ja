@@ -776,10 +776,50 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>- attribute.py.jinja</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053400Z" creationid="miura" creationdate="20261217T053400Z">
+        <seg>- attribute.py.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>- base_model.py.jinja</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053402Z" creationid="miura" creationdate="20261217T053402Z">
+        <seg>- base_model.py.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>- class.py.jinja</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053404Z" creationid="miura" creationdate="20261217T053404Z">
+        <seg>- class.py.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>- conditional_import.py.jinja</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053406Z" creationid="miura" creationdate="20261217T053406Z">
+        <seg>- conditional_import.py.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>- enum.go.jinja</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121808Z" creationid="miura" creationdate="20261212T121808Z">
         <seg>- enum.go.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>- enum.py.jinja</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053407Z" creationid="miura" creationdate="20261217T053407Z">
+        <seg>- enum.py.jinja</seg>
       </tuv>
     </tu>
     <tu>
@@ -800,6 +840,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>- imports.py.jinja</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053409Z" creationid="miura" creationdate="20261217T053409Z">
+        <seg>- imports.py.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>- module.go.jinja</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121802Z" creationid="miura" creationdate="20261212T121802Z">
@@ -808,10 +856,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>- module.py.jinja</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053411Z" creationid="miura" creationdate="20261217T053411Z">
+        <seg>- module.py.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>- struct.go.jinja</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121805Z" creationid="miura" creationdate="20261212T121805Z">
         <seg>- struct.go.jinja</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>- validator.py.jinja</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053412Z" creationid="miura" creationdate="20261217T053412Z">
+        <seg>- validator.py.jinja</seg>
       </tuv>
     </tu>
     <tu>
@@ -4793,6 +4857,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Default (auto) is to include all metadata that can't be otherwise represented</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053224Z" creationid="miura" creationdate="20261217T053224Z">
+        <seg>デフォルト(自動)は、他では表現できないすべてのメタデータを含むことです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Default BCP 47 language tag for human-readable string literals (e.g. en, de, zh-Hans).</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045840Z" creationid="miura" creationdate="20261217T045840Z">
@@ -4815,6 +4888,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T001658Z" creationid="miura" creationdate="20261217T001658Z">
         <seg>デフォルト値</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Default is list of lists.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053241Z" creationid="miura" creationdate="20261217T053241Z">
+        <seg>デフォルトはリスト一覧です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5153,6 +5235,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T124047Z" creationid="miura" creationdate="20261212T124047Z">
         <seg>プレフィックスのコンテキストをエミットする(デフォルト=--プレフィックス)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Emit metadata heading</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053422Z" creationid="miura" creationdate="20261217T053422Z">
+        <seg>メタデータの見出し</seg>
       </tuv>
     </tu>
     <tu>
@@ -6102,6 +6193,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Format generated models with black (must be present in the environment)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053230Z" creationid="miura" creationdate="20261217T053230Z">
+        <seg>生成モデルを黒でフォーマットする(環境内に存在していること)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Forwarded to the underlying ``DataframeGenerator`` (and the SchemaLoader used to materialize the metamodel) so ``gen-pandera`` accepts the same flag every other LinkML generator CLI does.</seg>
       </tuv>
@@ -6227,6 +6327,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T112959Z" creationid="miura" creationdate="20261215T112959Z">
         <seg>リレーショナルデータベースで使用するための &lt;a0&gt;SQLスキーマ&lt;/a0&gt; または &lt;a1&gt;SQL Alchemy&lt;/a1&gt; を生成し、&lt;a2&gt;SQL Validation&lt;/a2&gt; を使用してデータベースの検証をができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate CLASSVAR info</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053424Z" creationid="miura" creationdate="20261217T053424Z">
+        <seg>CLASSVAR 情報を生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -6377,6 +6486,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T025930Z" creationid="miura" creationdate="20261212T025930Z">
         <seg>LinkMLモデルからSSSOM TSVを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate Slot information</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053425Z" creationid="miura" creationdate="20261217T053425Z">
+        <seg>スロット情報を生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -6540,6 +6658,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate an RDF representation of a LinkML model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053429Z" creationid="miura" creationdate="20261217T053429Z">
+        <seg>LinkMLモデルのRDF表現を生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Generate an RDF representation of a LinkML...</seg>
       </tuv>
@@ -6667,10 +6794,27 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Generate pydantic classes to represent a LinkML model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053211Z" creationid="miura" creationdate="20261217T053211Z">
+        <seg>LinkMLモデルを表す pydanticクラスを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Generate pydantic classes to represent a...</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T025649Z" creationid="miura" creationdate="20261212T025649Z">
         <seg>LinkMLモデルからpydanticクラスを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate python classes to represent a LinkML model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053420Z" creationid="miura" creationdate="20261217T053420Z">
+        <seg>LinkML モデルを表す Python クラスを生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -7288,6 +7432,24 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125245Z" creationid="miura" creationdate="20261212T125245Z">
         <seg>CODEOWNERステータスへの昇格方法</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>How to handle extra fields in BaseModel.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053235Z" creationid="miura" creationdate="20261217T053235Z">
+        <seg>BaseModel で余分なフィールドを扱う方法。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>How to include linkml schema metadata in generated pydantic classes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053218Z" creationid="miura" creationdate="20261217T053218Z">
+        <seg>生成された pydantic クラスに linkml スキーマのメタデータを含める方法。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8983,6 +9145,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>JSONLD context file (default: vendored meta.context.jsonld)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053457Z" creationid="miura" creationdate="20261217T053433Z">
+        <seg>JSONLD コンテキストファイル(デフォルト:ベンダーあり meta.context.jsonld)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Join the LinkML community for regular sessions featuring presentations on LinkML applications, best practices, and community projects.</seg>
@@ -9796,6 +9966,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T235940Z" creationid="miura" creationdate="20261216T235940Z">
         <seg>統合されたPRへのリンク</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>List of array representations to accept for array slots.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053240Z" creationid="miura" creationdate="20261217T053240Z">
+        <seg>アレイスロットで受け入れ可能な配列表現の一覧。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11122,6 +11301,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Optional jinja2 template directory to use for class generation.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053245Z" creationid="miura" creationdate="20261217T053245Z">
+        <seg>クラス生成に使うオプションのjinja2テンプレートディレクトリ。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Optional jinja2 template directory within module (not used with --package)</seg>
       </tuv>
@@ -11679,6 +11867,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T235547Z" creationid="miura" creationdate="20261216T235547Z">
         <seg>LinkML 開発者のオンライン・ミーティングに参加する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Pass a directory containing templates with the same name as any of the default :class:`.PydanticTemplateModel` templates to override them.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053353Z" creationid="miura" creationdate="20261217T053353Z">
+        <seg>テンプレートのオーバーライドのために、デフォルトの :class:`.PydanticTemplateModel` と同じ名前のテンプレートを含むディレクトリを渡します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12907,6 +13103,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T223515Z" creationid="miura" creationdate="20261215T223515Z">
         <seg>移行の詳細については以下をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>See docs for MetadataMode for full description of choices.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053220Z" creationid="miura" creationdate="20261217T053220Z">
+        <seg>選択肢の詳細については、MetadataMode のドキュメントを参照してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14481,6 +14686,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045537Z" creationid="miura" creationdate="20261217T045537Z">
         <seg>このジェネレーターは ohi LinkML で実装されており、LinkML は別途管理されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>The given directory will be searched for matching templates, and use the default templates as a fallback if an override is not found</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053359Z" creationid="miura" creationdate="20261217T053359Z">
+        <seg>指定されたディレクトリは一致するテンプレートを検索し、オーバーライドが見つからない場合はデフォルトのテンプレートをバックアップとして使用します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16297,6 +16511,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Use empty list for optional multivalued defaults instead of None (default behavior).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053215Z" creationid="miura" creationdate="20261217T053215Z">
+        <seg>オプションの複数値デフォルトには、None(デフォルトの動作)ではなく空のリストを使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Use in Python</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010027Z" creationid="miura" creationdate="20261212T010027Z">
@@ -16485,6 +16708,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015817Z" creationid="miura" creationdate="20261212T015817Z">
         <seg>ユーティリティ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Validate generated code by compiling it</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053427Z" creationid="miura" creationdate="20261217T053427Z">
+        <seg>生成されたコードをコンパイルして検証する</seg>
       </tuv>
     </tu>
     <tu>
@@ -19243,6 +19475,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'/home/miurahr/PyCharmProjects/linkml/packages/linkml_runtime/src/linkml_runtime/linkml_model/jsonld/meta.context.jsonld'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053441Z" creationid="miura" creationdate="20261217T053441Z">
+        <seg>``'/home/miurahr/PyCharmProjects/linkml/packages/linkml_runtime/src/linkml_runtime/linkml_model/jsonld/meta.context.jsonld'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'WARNING'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030534Z" creationid="miura" creationdate="20261212T030534Z">
@@ -19419,6 +19659,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'pydantic'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053414Z" creationid="miura" creationdate="20261217T053414Z">
+        <seg>``'pydantic'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'skip'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045632Z" creationid="miura" creationdate="20261217T045632Z">
@@ -19431,6 +19679,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030439Z" creationid="miura" creationdate="20261212T030439Z">
         <seg>``'text'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``'ttl'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053458Z" creationid="miura" creationdate="20261217T053458Z">
+        <seg>``'ttl'``</seg>
       </tuv>
     </tu>
     <tu>
@@ -19741,6 +19997,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T001311Z" creationid="miura" creationdate="20261217T001243Z">
         <seg>どのバージョン以降は非推奨と見なされるか</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>allow | ignore | forbid</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053237Z" creationid="miura" creationdate="20261217T053237Z">
+        <seg>allow | ignore | forbid</seg>
       </tuv>
     </tu>
     <tu>
@@ -20142,6 +20406,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044551Z" creationid="miura" creationdate="20261217T044551Z">
         <seg>拡張</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>full | except_children | auto | None</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053228Z" creationid="miura" creationdate="20261217T053228Z">
+        <seg>full | except_children | auto | None</seg>
       </tuv>
     </tu>
     <tu>
@@ -20553,6 +20825,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>list | numpydantic | json_schema</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053243Z" creationid="miura" creationdate="20261217T053243Z">
+        <seg>list | numpydantic | json_schema</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>log that the deprecated feature was accessed in ``EMITTED`` for testing deprecations and muting warnings</seg>
@@ -20754,6 +21034,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>proto</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053158Z" creationid="miura" creationdate="20261217T053158Z">
+        <seg>proto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>puml | plantuml | png | pdf | jpg | json | svg</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T053024Z" creationid="miura" creationdate="20261217T053024Z">
@@ -20766,6 +21054,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045505Z" creationid="miura" creationdate="20261217T045505Z">
         <seg>py</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>pydantic</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053415Z" creationid="miura" creationdate="20261217T053415Z">
+        <seg>pydantic</seg>
       </tuv>
     </tu>
     <tu>
@@ -21074,6 +21370,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045620Z" creationid="miura" creationdate="20261217T045620Z">
         <seg>tree_root - tree_rootクラスから到達できないすべての要素を削除します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>ttl | hext | json-ld | n3 | nquads | nt | nt11 | ntriples | patch | trig | trix | ttl | turtle | xml</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T053500Z" creationid="miura" creationdate="20261217T053500Z">
+        <seg>ttl | hext | json-ld | n3 | nquads | nt | nt11 | ntriples | patch | trig | trix | ttl | turtle | xml</seg>
       </tuv>
     </tu>
     <tu>
