@@ -1061,6 +1061,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Deprecation Log&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043644Z" creationid="miura" creationdate="20261217T043644Z">
+        <seg>&lt;a0&gt;非推奨ログ&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;a0&gt;Deprecation&lt;/a0&gt; - Handling deprecations</seg>
       </tuv>
@@ -1523,6 +1532,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>&lt;b0&gt;Decision deadlocks&lt;/b0&gt; around breaking changes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043848Z" creationid="miura" creationdate="20261217T043848Z">
+        <seg>変更をめぐって&lt;b0&gt;決定が行き詰&lt;/b0&gt;まる。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>&lt;b0&gt;Deprecation&lt;/b0&gt; - A feature is deprecated when it is marked for removal.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T001125Z" creationid="miura" creationdate="20261217T001125Z">
@@ -1602,6 +1620,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222242Z" creationid="miura" creationdate="20261215T222242Z">
         <seg>&lt;b0&gt;非活動。&lt;/b0&gt;CODEOWNERが長期間、休止期間なしで応答しない場合、管理者またはコア開発者が事前通知のもとPRを開いて削除することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Inconsistent quality&lt;/b0&gt; across generators.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043835Z" creationid="miura" creationdate="20261217T043835Z">
+        <seg>ジェネレータ間で&lt;b0&gt;品質が一貫しない&lt;/b0&gt;。</seg>
       </tuv>
     </tu>
     <tu>
@@ -1730,11 +1756,28 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Stalled maintenance&lt;/b0&gt; becomes invisible.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043815Z" creationid="miura" creationdate="20261217T043815Z">
+        <seg>&lt;b0&gt;停滞したメンテナンス&lt;/b0&gt;は見えなくなります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;b0&gt;The default and most important entry point.&lt;/b0&gt; Zero friction.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231440Z" creationid="miura" creationdate="20261216T231345Z">
         <seg>&lt;b0&gt;既定で最も重要な入り口。&lt;/b0&gt;摩擦ゼロ。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Unreviewed changes&lt;/b0&gt; can break downstream consumers who depend on a specific output format.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043805Z" creationid="miura" creationdate="20261217T043805Z">
+        <seg>&lt;b0&gt;レビューされない変更&lt;/b0&gt;は、特定の出力フォーマットに依存している下流のユーザのシステムを壊す可能性があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2172,6 +2215,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222111Z" creationid="miura" creationdate="20261215T222111Z">
         <seg>CODEOWNERとして今後何をするつもりかの簡単な説明(例:「レビュー依頼には2週間以内に回答し、ラベル付けされた問題のトリアージを支援する」)。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>A change to the JSON Schema generator, for example, can silently invalidate validation pipelines across many projects.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043810Z" creationid="miura" creationdate="20261217T043810Z">
+        <seg>例えば、JSON スキーマジェネレーターの変更は、多くのプロジェクトで検証パイプラインを静かに無効化させる可能性があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3445,6 +3497,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>CSV Generator (`gen-csv`)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043939Z" creationid="miura" creationdate="20261217T043939Z">
+        <seg>CSVジェネレータ (`gen-csv`)</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Call this with the name of the deprecation object wherever the deprecated functionality will be used</seg>
@@ -4121,6 +4181,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Current line attribution per generator/validator based on `git blame`, run on the 4th February 2026 (Lines reflect the current codebase, not historical contributions).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043913Z" creationid="miura" creationdate="20261217T043913Z">
+        <seg>`git blame` に基づくジェネレーター/バリデータごとの現在の行の帰属は、2026年2月4日に実行されました(行数は現在のコードベースを反映しており、過去の貢献度を反映していません)。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Currently a default set of templates for markdown is provided (see the folder linkml/generators/docgen/)</seg>
@@ -4776,6 +4844,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T010813Z" creationid="miura" creationdate="20261213T010813Z">
         <seg>列挙型は文字列よりも語彙をより制御された形で管理します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Establishing per-generator maintainers, documenting contributor history, and linking to the relevant issue trackers makes it possible to route questions, reviews, and decisions to the right people, and to identify generators that need new maintainers or should be deprecated.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043856Z" creationid="miura" creationdate="20261217T043856Z">
+        <seg>ジェネレーターごとのメンテナを設け、貢献者の履歴を文書化し、関連する問題トラッカーへのリンクを付けることで、質問やレビュー、決定を適切な担当者にルーティングし、新しいメンテナーが必要なものや廃止すべきジェネレーターを特定することが可能となります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6148,6 +6225,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Generates CSV summaries of schema classes and slots.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043944Z" creationid="miura" creationdate="20261217T043944Z">
+        <seg>スキーマクラスとスロットのCSV要約を生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Generating SQL CREATE TABLE statements</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012303Z" creationid="miura" creationdate="20261212T012303Z">
@@ -6188,6 +6274,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131732Z" creationid="miura" creationdate="20261212T131732Z">
         <seg>ヒューマンリファレンスアトラスKGの生成</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generator and Validator Governance</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043646Z" creationid="miura" creationdate="20261217T043646Z">
+        <seg>ジェネレーターおよびバリデーターのガバナンス</seg>
       </tuv>
     </tu>
     <tu>
@@ -8874,6 +8969,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T014755Z" creationid="miura" creationdate="20261212T014755Z">
         <seg>LinkML仕様</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>LinkML supports a large and growing number of output formats, each maintained by different contributors with varying levels of activity.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043727Z" creationid="miura" creationdate="20261217T043727Z">
+        <seg>LinkMLは、膨大かつ増加し続ける出力フォーマットをサポートしていくために、さまざまな活動レベルの異なる貢献者によって維持されています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12299,6 +12402,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Some have extensive test coverage and active reviewers; others have little of either.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043839Z" creationid="miura" creationdate="20261217T043839Z">
+        <seg>中には広範な試験対象と積極的なレビュアーを持つものもあります。ほとんどそのどちらもないところもあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Some language features may be unsupported in some toolchains.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132237Z" creationid="miura" creationdate="20261212T132237Z">
@@ -13371,6 +13483,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The idea is to (1) define the teams collaboratively (and organically as issues arise) and (2) enshrine editorial policies in CODEOWNERS.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043925Z" creationid="miura" creationdate="20261217T043925Z">
+        <seg>その狙いは、(1) チームを協調的に(そして問題が生じた際に自然に)定義し、(2) CODEOWNERSに編集方針を定着させることです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>The inequality methods test the numeric major, minor, and patch components of the version, and treat pre-release versions (rc, alpha, beta, etc.) as less than the corresponding release version.</seg>
       </tuv>
@@ -13899,6 +14020,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004508Z" creationid="miura" creationdate="20261212T004508Z">
         <seg>これらは、それぞれのパスに関するデフォルト設定を上書きします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>These serve as &lt;i0&gt;candidates&lt;/i0&gt; to form generator-level governance teams, and do not constitute the final structure.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043920Z" creationid="miura" creationdate="20261217T043920Z">
+        <seg>これらは発電機レベルのガバナンスチームを構成する&lt;i0&gt;候補&lt;/i0&gt;として機能し、最終的な組織構成を構成するものではありません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -15081,6 +15211,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Users have no way to gauge the maturity or reliability of a given output format.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043842Z" creationid="miura" creationdate="20261217T043842Z">
+        <seg>ユーザーは、特定の出力フォーマットの成熟度や信頼性を測る手段がありません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Users include:</seg>
       </tuv>
@@ -15889,6 +16028,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>When the sole contributor to a generator moves on, there is no clear path for someone else to pick up responsibility, and issues accumulate without triage.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043829Z" creationid="miura" creationdate="20261217T043829Z">
+        <seg>ジェネレータの唯一の貢献者が去ると、他の誰かが責任を引き継ぐ明確な道筋がなくなり、トリアージなしに問題が蓄積します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>When this happens, the preferred outcome is a conversation: clarify the design principle in question, look for an arrangement that respects both the CODEOWNER's expertise and the project's direction, and update governance documents if the underlying disagreement points to something that should be written down.</seg>
@@ -16060,6 +16207,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Why generator-level governance matters</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043700Z" creationid="miura" creationdate="20261217T043700Z">
+        <seg>なぜジェネレータレベルのガバナンスが重要なのか</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Why would I need to define my own types?</seg>
@@ -16075,6 +16230,23 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T010807Z" creationid="miura" creationdate="20261213T010807Z">
         <seg>なぜ文字列ではなく列挙型を使いたいのでしょうか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Without a designated maintainer who understands the design intent and user base, even straightforward improvements can stall in review.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043852Z" creationid="miura" creationdate="20261217T043852Z">
+        <seg>設計意図やユーザーベースを理解している専任のメンテナーがいなければ、単純な改善でさえレビューで停滞してしまうことがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Without clear ownership and decision-making processes at the generator level, several problems arise:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043748Z" creationid="miura" creationdate="20261217T043748Z">
+        <seg>ジェネレータレベルで明確な所有権と意思決定プロセスがなければ、さまざまな問題が生じます:</seg>
       </tuv>
     </tu>
     <tu>
