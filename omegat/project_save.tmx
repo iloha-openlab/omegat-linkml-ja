@@ -3553,6 +3553,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>By default such axioms are emitted for every abstract class that has direct is_a children.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045834Z" creationid="miura" creationdate="20261217T045834Z">
+        <seg>デフォルトでは、直is_a子を持つすべての抽象クラスに対して、そのような公理が放出されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>By default, all entities traversable from the tree_root are included.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031000Z" creationid="miura" creationdate="20261212T031000Z">
@@ -4749,10 +4758,37 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Default BCP 47 language tag for human-readable string literals (e.g. en, de, zh-Hans).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045840Z" creationid="miura" creationdate="20261217T045840Z">
+        <seg>人間が読みやすい文字列リテラル(例:en, de, zh-Hans)用のデフォルトBCP 47言語タグ。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Default OWL type for permissible values</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045759Z" creationid="miura" creationdate="20261217T045759Z">
+        <seg>許容値のデフォルトのOWLタイプ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Default Value</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T001658Z" creationid="miura" creationdate="20261217T001658Z">
         <seg>デフォルト値</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Default will change to true in a future release.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045814Z" creationid="miura" creationdate="20261217T045814Z">
+        <seg>デフォルトは将来のリリースでtrueに変更されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4807,6 +4843,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222258Z" creationid="miura" creationdate="20261214T222258Z">
         <seg>回答に応じて、LinkMLにはさまざまなモデリング構成要素があります。例えば:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Deprecated and without effect: slots whose values are IRIs, such as uri and uriorcurie, are always object properties.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045838Z" creationid="miura" creationdate="20261217T045838Z">
+        <seg>非推奨で効果なし:uri や uriorcurie のように IRI 値のスロットは常にオブジェクトプロパティです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5021,6 +5066,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222618Z" creationid="miura" creationdate="20261215T222618Z">
         <seg>CODEOWNERS ファイルの編集</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Element-level in_language overrides this.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045846Z" creationid="miura" creationdate="20261217T045846Z">
+        <seg>エレメントレベルのin_languageはこれを上書きします。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5865,6 +5919,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>For more info, see: https://linkml.io/linkml/generators/owl</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045700Z" creationid="miura" creationdate="20261217T045700Z">
+        <seg>詳細については、https://linkml.io/linkml/generators/owl をご覧ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>For more, see &lt;a0&gt;URIs and Mappings&lt;/a0&gt;</seg>
       </tuv>
@@ -6192,6 +6255,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Generate OWL using default parameters:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045645Z" creationid="miura" creationdate="20261217T045645Z">
+        <seg>デフォルトのパラメータを使用してOWLを生成する:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Generate Pandera classes to represent a LinkML model</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031149Z" creationid="miura" creationdate="20261212T031149Z">
@@ -6361,6 +6433,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T025504Z" creationid="miura" creationdate="20261212T025504Z">
         <seg>LinkMLモデルからApache Ossieオントロジーを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate an OWL representation of a LinkML model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045640Z" creationid="miura" creationdate="20261217T045640Z">
+        <seg>LinkMLモデルのOWL表現を生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -7387,6 +7468,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>IRI separator for enums.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045807Z" creationid="miura" creationdate="20261217T045807Z">
+        <seg>列挙個体のIRIセパレーター。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Ideally, it is also advised not to bloat the output folders under each sub test suites with large autogenerated outputs.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T223336Z" creationid="miura" creationdate="20261215T223336Z">
@@ -7632,6 +7722,104 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222611Z" creationid="miura" creationdate="20261215T222611Z">
         <seg>もしこの方針が挑戦を受ける場合や、より正式な紛争解決プロセスが必要となる場合には、&lt;b0&gt;積極的な寄稿者の間でオープンな議論&lt;/b0&gt;を行い、そこから方針を洗練させることが望ましいでしょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, add owl:equivalentClass between a class and a class_uri</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045736Z" creationid="miura" creationdate="20261217T045736Z">
+        <seg>もしそれが正しい場合は、クラスとclass_uriの間に owl:equivalentClass を追加してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, auto-include annotations from https://www.ebi.ac.uk/ols/docs/installation-guide</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045729Z" creationid="miura" creationdate="20261217T045729Z">
+        <seg>trueの場合は、https://www.ebi.ac.uk/ols/docs/installation-guide からの注釈を自動的に含めます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, emit a single owl:cardinality restriction when minimum_cardinality equals maximum_cardinality, instead of separate owl:minCardinality and owl:maxCardinality.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045826Z" creationid="miura" creationdate="20261217T045826Z">
+        <seg>もし true の場合、owl:cardinality の制限を owl:minCardinality と owl:maxCardinality を別々に使うのではなく、単一の owl:cardinality 制限minimum_cardinality maximum_cardinalityを放出してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, include linkml metamodel classes as metaclasses.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045711Z" creationid="miura" creationdate="20261217T045711Z">
+        <seg>trueの場合は、linkmlメタモデルクラスをメタクラスとして含めてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, include linkml metamodel classes as superclasses.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045727Z" creationid="miura" creationdate="20261217T045727Z">
+        <seg>もし true の場合は、linkml メタモデルクラスをスーパークラスとして含めてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, suppress owl:allValuesFrom restrictions whose filler is owl:Thing or the same URI as the property's globally declared rdfs:range, as these are entailed and carry no additional information.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045812Z" creationid="miura" creationdate="20261217T045812Z">
+        <seg>もし true の場合は、owl:allValuesFrom のフィラーであるか、プロパティのグローバルに宣言された rdfs:range と同じ URI の制限を抑制してください。これらは含意するものであり、追加情報を含みません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, suppress owl:minCardinality 0 restrictions.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045817Z" creationid="miura" creationdate="20261217T045817Z">
+        <seg>trueの場合はowl:minCardinalityの制限を抑制します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, suppress rdfs:subClassOf owl:unionOf(subclasses) covering axioms for abstract classes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045832Z" creationid="miura" creationdate="20261217T045832Z">
+        <seg>もし true の場合、抽象クラスの公理をカバーする rdfs:subClassOf owl:unionOf(subclasses) を抑制します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If true, then mixins are represented as existential expressions</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045751Z" creationid="miura" creationdate="20261217T045740Z">
+        <seg>もしそれが真ならば、mixins は実存的表現として表されます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, translate LinkML enum inherits relationships into OWL rdfs:subClassOf axioms.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045829Z" creationid="miura" creationdate="20261217T045829Z">
+        <seg>もしそれが正しい場合、LinkML enum は関係を継承する OWL rdfs:subClassOf 公理に翻訳します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If true, will model linkml types as objects, not literals</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045709Z" creationid="miura" creationdate="20261217T045709Z">
+        <seg>trueの場合、linkml型をリテラルではなくオブジェクトとしてモデル化します</seg>
       </tuv>
     </tu>
     <tu>
@@ -10301,6 +10489,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Note that in previous versions of this generator, the default was to use type objects and to include metaclasses.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045652Z" creationid="miura" creationdate="20261217T045652Z">
+        <seg>このジェネレーターの以前のバージョンでは、デフォルトでは型オブジェクトを使用し、メタクラスを含めることが標準でした。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Note that not every generator protects you from names that are reserved in its target language.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012727Z" creationid="miura" creationdate="20261213T012727Z">
@@ -10387,6 +10584,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Note this introduces punning in OWL-DL</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045724Z" creationid="miura" creationdate="20261217T045713Z">
+        <seg>これはOWL-DLにおけるPunningを導入することに注意してください</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Note we don't keep a separate CHANGELOG file, it all goes in the release notes.</seg>
@@ -10419,6 +10624,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T223854Z" creationid="miura" creationdate="20261215T223854Z">
         <seg>注:`test_issue_NNN.py` と名付けられた複数の号が表示されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Note: an info message is logged for abstract classes with zero children (no axiom); a warning is emitted for one child (equivalence).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045836Z" creationid="miura" creationdate="20261217T045836Z">
+        <seg>注:子がゼロの抽象クラス(公理なし)については情報メッセージが記録されます。1つの子(同値性)に対しては警告が発せられます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11035,6 +11249,15 @@
         <seg>Output file name</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T124150Z" creationid="miura" creationdate="20261212T124150Z">
+        <seg>出力ファイル名</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>Output file name.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045558Z" creationid="miura" creationdate="20261217T045558Z">
         <seg>出力ファイル名</seg>
       </tuv>
     </tu>
@@ -12833,6 +13056,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Show the linkml and ohi LinkML versions and exit.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045554Z" creationid="miura" creationdate="20261217T045554Z">
+        <seg>linkml と ohi の LinkML バージョンを表示して終了します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Show the version and exit.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T020244Z" creationid="miura" creationdate="20261212T020244Z">
@@ -13130,10 +13362,28 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Such axioms are vacuously satisfied by every individual and never carry information.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045819Z" creationid="miura" creationdate="20261217T045819Z">
+        <seg>こうした公理は、すべての個人によって空虚に満たされており、決して情報が伴わない。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Such ‘data’ must be accompanied with ‘metadata’ on how the data were generated.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132507Z" creationid="miura" creationdate="20261212T132507Z">
         <seg>そのような「データ」には、データがどのように生成されたかに関する「メタデータ」が添付されなければなりません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Suffix to append to schema id to generate OWL Ontology IRI</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045731Z" creationid="miura" creationdate="20261217T045731Z">
+        <seg>スキーマIDに追加してOWL Ontology IRIを生成するための接尾辞</seg>
       </tuv>
     </tu>
     <tu>
@@ -15478,6 +15728,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>To restore this behavior:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045653Z" creationid="miura" creationdate="20261217T045653Z">
+        <seg>この動作を復元するには:</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>To run a single test file using `pytest`:</seg>
       </tuv>
@@ -15626,6 +15885,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121941Z" creationid="miura" creationdate="20261212T121941Z">
         <seg>無効な名前やスキーマ要素に関する警告はエラーとして扱います。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Tree root class name to use instead of the schema-defined tree_root.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045615Z" creationid="miura" creationdate="20261217T045615Z">
+        <seg>スキーマで定義されたtree_rootの代わりに使用するツリールートクラス名。</seg>
       </tuv>
     </tu>
     <tu>
@@ -15832,6 +16100,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T223901Z" creationid="miura" creationdate="20261215T223901Z">
         <seg>マークを使用してテストグループを実行または除外します:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Use model URIs rather than class/slot URIs</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045756Z" creationid="miura" creationdate="20261217T045756Z">
+        <seg>クラス/スロットURIではなくモデルURIを使用してください</seg>
       </tuv>
     </tu>
     <tu>
@@ -16644,6 +16921,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>What kind of metadata profile to use for annotations on generated OWL objects</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045702Z" creationid="miura" creationdate="20261217T045702Z">
+        <seg>生成されたOWLオブジェクトの注釈に使用するメタデータプロファイルの種類</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>What to Deprecate</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T000524Z" creationid="miura" creationdate="20261217T000524Z">
@@ -16700,6 +16986,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125012Z" creationid="miura" creationdate="20261212T125012Z">
         <seg>プロジェクトの方向性とCODEOWNERが意見が合わない場合</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>When set, rdfs:label, rdfs:comment, skos:definition and other text annotations are emitted with the specified language tag.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045843Z" creationid="miura" creationdate="20261217T045843Z">
+        <seg>設定すると、指定された言語タグとともに rdfs:label、rdfs:comment、skos:definition およびその他のテキスト注釈が出力されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16812,6 +17107,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030827Z" creationid="miura" creationdate="20261212T030806Z">
         <seg>ドキュメント内で、クラスやスロットなどの長文(場合によっては複数行にまたがる)説明を削るかどうか</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Which unused elements (classes, types, enums) to remove.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045617Z" creationid="miura" creationdate="20261217T045617Z">
+        <seg>どの未使用要素(クラス、型、列挙)を削除するか。</seg>
       </tuv>
     </tu>
     <tu>
@@ -17036,6 +17340,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004548Z" creationid="miura" creationdate="20261212T004548Z">
         <seg>書き込み権限は、[チームメンバーシップ](contributor-hierarchy.md)（`developers-collaborators`、`core-team`、または`admin`）によって付与されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Writes to stdout if not given.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045612Z" creationid="miura" creationdate="20261217T045601Z">
+        <seg>提示されていない場合は、標準出力に書きます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -18705,6 +19017,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'#'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045808Z" creationid="miura" creationdate="20261217T045808Z">
+        <seg>``'#'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``'.owl.ttl'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045733Z" creationid="miura" creationdate="20261217T045733Z">
+        <seg>``'.owl.ttl'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'WARNING'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030534Z" creationid="miura" creationdate="20261212T030534Z">
@@ -18761,6 +19089,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'http://www.w3.org/2002/07/owl#Class'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045801Z" creationid="miura" creationdate="20261217T045801Z">
+        <seg>``'http://www.w3.org/2002/07/owl#Class'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'index'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030949Z" creationid="miura" creationdate="20261212T030949Z">
@@ -18789,6 +19125,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T124037Z" creationid="miura" creationdate="20261212T124037Z">
         <seg>``'jsonld'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``'linkml'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045706Z" creationid="miura" creationdate="20261217T045706Z">
+        <seg>``'linkml'``</seg>
       </tuv>
     </tu>
     <tu>
@@ -18841,6 +19185,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'skip'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045632Z" creationid="miura" creationdate="20261217T045632Z">
+        <seg>``'skip'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'text'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030439Z" creationid="miura" creationdate="20261212T030439Z">
@@ -18853,6 +19205,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031144Z" creationid="miura" creationdate="20261212T031144Z">
         <seg>``'xlsx'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``'yaml'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045635Z" creationid="miura" creationdate="20261217T045635Z">
+        <seg>``'yaml'``</seg>
       </tuv>
     </tu>
     <tu>
@@ -19534,6 +19894,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>gen-owl --metaclasses --type-objects my_schema.yaml</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045657Z" creationid="miura" creationdate="20261217T045657Z">
+        <seg>gen-owl --metaclasses --type-objects my_schema.yaml</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>gen-owl my_schema.yaml</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045648Z" creationid="miura" creationdate="20261217T045648Z">
+        <seg>gen-owl my_schema.yaml</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>general suggestions on how we can do better</seg>
@@ -19868,6 +20244,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>linkml | rdfs | ols</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045707Z" creationid="miura" creationdate="20261217T045707Z">
+        <seg>linkml | rdfs | ols</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>linkml-model-template</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012216Z" creationid="miura" creationdate="20261212T012216Z">
@@ -20110,10 +20494,35 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>schema - remove all elements unreachable from any of the classes defined in the root schema.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045623Z" creationid="miura" creationdate="20261217T045623Z">
+        <seg>schema - ルートスキーマで定義されたいずれのクラスからも到達できないすべての要素を削除します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>scoping directory for source if it is a file or url</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044548Z" creationid="miura" creationdate="20261217T044548Z">
         <seg>ファイルまたはURLの場合、ソースディレクトリのスコーピング</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>skip - do not remove unused elements.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045631Z" creationid="miura" creationdate="20261217T045631Z">
+        <seg>スキップ - 未使用の要素を削除しない。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>skip | schema | tree_root</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045634Z" creationid="miura" creationdate="20261217T045634Z">
+        <seg>skip | schema | tree_root</seg>
       </tuv>
     </tu>
     <tu>
@@ -20357,6 +20766,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>tree_root - remove all elements unreachable from the tree_root class.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045620Z" creationid="miura" creationdate="20261217T045620Z">
+        <seg>tree_root - tree_rootクラスから到達できないすべての要素を削除します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>use OWL reasoning over schemas and data (with the caveat that OWL uses *Open World* reasoning)</seg>
       </tuv>
@@ -20484,6 +20902,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031146Z" creationid="miura" creationdate="20261212T031146Z">
         <seg>xlsx</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>yaml | json</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T045638Z" creationid="miura" creationdate="20261217T045638Z">
+        <seg>yaml | json</seg>
       </tuv>
     </tu>
     <tu>
