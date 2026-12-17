@@ -30,6 +30,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>"Public" is not strictly defined in `linkml`, but in general these are things made available via CLI, or things that are given their own packages/modules.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000629Z" creationid="miura" creationdate="20261217T000629Z">
+        <seg>"Public" は `linkml` で厳密に定義されていませんが、一般的にはCLIで提供されるものや、独自のパッケージやモジュールが割り当てられているものを指します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>(1) Multilingual support; (2) ID handling; (3) Likert enumerations</seg>
@@ -978,11 +986,36 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;CODEOWNERS&lt;/a0&gt; — who reviews what, and how to be added</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000432Z" creationid="miura" creationdate="20261217T000432Z">
+        <seg>&lt;a0&gt;CODEOWNERS&lt;/a0&gt; — 誰が何を審査し、どのように追加するか</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Code of Conduct&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000517Z" creationid="miura" creationdate="20261217T000504Z">
+        <seg>&lt;a0&gt;行動規範&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;a0&gt;Compatibility with RDF tooling&lt;/a0&gt;, without committing to an RDF stack</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T112622Z" creationid="miura" creationdate="20261215T112622Z">
         <seg>&lt;a0&gt;RDFツールとの互換性&lt;/a0&gt;、特定のRDFスタックに縛られることなく</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Contribution Guidelines&lt;/a0&gt; — day-to-day contribution process</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000502Z" creationid="miura" creationdate="20261217T000502Z">
+        <seg>&lt;a0&gt;貢献ガイドライン&lt;/a0&gt; — 日々の貢献プロセス</seg>
       </tuv>
     </tu>
     <tu>
@@ -1023,6 +1056,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231036Z" creationid="miura" creationdate="20261216T231036Z">
         <seg>&lt;a0&gt;FAQ:  貢献&lt;/a0&gt; - LinkML への貢献方法に関する一般的な情報。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Generator and Validator Governance&lt;/a0&gt; — contributor history per generator, used as a baseline for forming CODEOWNER groups</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000439Z" creationid="miura" creationdate="20261217T000439Z">
+        <seg>&lt;a0&gt;ジェネレーターおよびバリデーターガバナンス&lt;/a0&gt; — CODEOWNERグループ形成の基準として用いられるジェネレーターごとの貢献者履歴</seg>
       </tuv>
     </tu>
     <tu>
@@ -2296,6 +2338,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Admins may also periodically review team membership and move inactive members to a lower tier, with notice.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000426Z" creationid="miura" creationdate="20261217T000426Z">
+        <seg>管理者はまた、チームメンバーシップを定期的に見直し、非アクティブメンバーを通知のもとで下位の階層に移すこともできます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Adopting LinkML at Sage: Workflows, Wins, and Works in Progress</seg>
@@ -2417,6 +2467,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>All breaking changes to public classes and functions.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000600Z" creationid="miura" creationdate="20261217T000600Z">
+        <seg>公開クラスや関数に対するすべての変更。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>All collaborator capabilities</seg>
       </tuv>
@@ -2439,6 +2498,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222634Z" creationid="miura" creationdate="20261215T222634Z">
         <seg>`CODEOWNERS`へのすべての編集はPRを経ます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>All of the following should be given deprecation warnings that give downstream packages enough time to adapt.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000535Z" creationid="miura" creationdate="20261217T000535Z">
+        <seg>以下のすべてには、下流パッケージが適応する十分な時間を与えるために非推奨警告を付けるべきです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2750,6 +2817,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055942Z" creationid="miura" creationdate="20261211T055942Z">
         <seg>いつものように、問題が発生した場合は、[FAQ](../faq/index)をご参照ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>As an example, the {mod}`~linkml.utils.deprecation` module was initially motivated by the need to warn about deprecating support for Pydantic v1.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T001038Z" creationid="miura" creationdate="20261217T001038Z">
+        <seg>例として、{mod}`~linkml.utils.deprecation` モジュールは、Pydantic v1のサポート廃止について警告する必要性から当初動機づけられました。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3099,6 +3174,23 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Breaking changes</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000556Z" creationid="miura" creationdate="20261217T000545Z">
+        <seg>互換性破壊変更</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Breaking changes include (but are not limited to)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000631Z" creationid="miura" creationdate="20261217T000631Z">
+        <seg>変更点には(これらに限定されません)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Broad write</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231203Z" creationid="miura" creationdate="20261216T231203Z">
@@ -3400,6 +3492,24 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055745Z" creationid="miura" creationdate="20261211T055745Z">
         <seg>オブジェクトと差分の変更</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Changes to defaults</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000638Z" creationid="miura" creationdate="20261217T000638Z">
+        <seg>デフォルトの変更</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Changes to dependencies typically do not need a deprecation warning, but for updates that exclude a commonly used version with substantial differences with the newer version, a warning should be emitted.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000650Z" creationid="miura" creationdate="20261217T000650Z">
+        <seg>依存関係の変更には通常、非推奨警告は必要ありませんが、一般的に使われているバージョンを除外し、新しいバージョンと大きく異なる場合は警告を発信する必要があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4187,6 +4297,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Dependencies</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000647Z" creationid="miura" creationdate="20261217T000647Z">
+        <seg>依存関係</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Depending on the answer, LinkML has different modeling constructs to help you, including:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222258Z" creationid="miura" creationdate="20261214T222258Z">
@@ -4209,6 +4328,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T123851Z" creationid="miura" creationdate="20261212T123851Z">
         <seg>非推奨の互換性オプション;構造化されたパターンは自動的に解決されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Deprecations</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000520Z" creationid="miura" creationdate="20261217T000520Z">
+        <seg>廃止</seg>
       </tuv>
     </tu>
     <tu>
@@ -6017,6 +6145,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Guidelines</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000522Z" creationid="miura" creationdate="20261217T000522Z">
+        <seg>ガイドライン</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Guidelines for presenting at a Community meeting</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130126Z" creationid="miura" creationdate="20261212T130126Z">
@@ -7035,6 +7172,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222012Z" creationid="miura" creationdate="20261215T222012Z">
         <seg>もしあなたの都合が限られているなら、そのことを伝えてください——まだ追加できますが、知っておくと助かりますし、負担を分担してもらう共同オーナーが欲しいかもしれません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If your circumstances change and you need to reduce your involvement, that is fine and expected.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000359Z" creationid="miura" creationdate="20261217T000359Z">
+        <seg>状況が変わって関与を減らす必要があれば、それは問題なく、当然のことです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9650,6 +9796,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Open an issue or ping an admin and we will move you to a level that matches your current capacity.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000402Z" creationid="miura" creationdate="20261217T000402Z">
+        <seg>問題を申し上げるか管理者に連絡していただければ、現在のキャパシティに合ったレベルに移行します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Open an issue requesting core developer status, linking to your contribution and review history.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T000320Z" creationid="miura" creationdate="20261217T000320Z">
@@ -10715,6 +10870,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Refactoring that changes import location</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000645Z" creationid="miura" creationdate="20261217T000645Z">
+        <seg>インポート場所を変更するリファクタリング</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Register for the Symposium</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131202Z" creationid="miura" creationdate="20261212T131202Z">
@@ -10807,6 +10971,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T225623Z" creationid="miura" creationdate="20261216T225623Z">
         <seg>PyPIへのリリース</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Removal of features, classes, functions, and parameters</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000635Z" creationid="miura" creationdate="20261217T000635Z">
+        <seg>フィーチャー、クラス、関数、パラメータの削除</seg>
       </tuv>
     </tu>
     <tu>
@@ -12776,6 +12949,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222528Z" creationid="miura" creationdate="20261215T222528Z">
         <seg>目的は正式な承認の再調整であり、その人物をプロジェクトから外すことではありません——その専門知識や過去の貢献は消されることなく、非公式にレビューや助言を続けられる貴重な貢献者として残ります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The intent is to keep the active teams reflective of who is actually engaged, not to penalize anyone.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000429Z" creationid="miura" creationdate="20261217T000429Z">
+        <seg>目的は、実際に誰が関わっているかを現役チームに反映させるためであり、誰かを罰するものではありません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -15084,6 +15266,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>What to Deprecate</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000524Z" creationid="miura" creationdate="20261217T000524Z">
+        <seg>非推奨対象</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>When</seg>
       </tuv>
@@ -15608,6 +15799,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222200Z" creationid="miura" creationdate="20261215T222200Z">
         <seg>後でいつでも再加えることができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>You can always come back.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T000413Z" creationid="miura" creationdate="20261217T000404Z">
+        <seg>いつでも戻ってこれます。</seg>
       </tuv>
     </tu>
     <tu>
