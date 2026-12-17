@@ -7752,6 +7752,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>If true, annotate mixin classes with a &lt;&lt;(M,orchid) mixin&gt;&gt; PlantUML spot stereotype so they are visually distinguishable from regular classes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T052913Z" creationid="miura" creationdate="20261217T052913Z">
+        <seg>もしそうなら、mixinクラスに &lt;&lt;(M,orchid) mixin&gt;&gt; PlantUMLスポットステレオタイプを付けて、通常のクラスと視覚的に区別できるようにしてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>If true, auto-include annotations from https://www.ebi.ac.uk/ols/docs/installation-guide</seg>
