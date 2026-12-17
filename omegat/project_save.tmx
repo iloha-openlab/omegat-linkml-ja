@@ -3123,6 +3123,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Base directory that can be used if file name or URL.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044619Z" creationid="miura" creationdate="20261217T044619Z">
+        <seg>ファイル名またはURLで使用できるベースディレクトリ。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Be a good citizen: follow the &lt;a0&gt;code of conduct&lt;/a0&gt; and the &lt;a1&gt;contribution guidelines&lt;/a1&gt;</seg>
       </tuv>
@@ -3607,6 +3616,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222334Z" creationid="miura" creationdate="20261214T222334Z">
         <seg>LinkMLはpunning処理は可能ですか?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Can be a URL, a file name, a JSON string, a resolveable filepath or an existing graph</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044613Z" creationid="miura" creationdate="20261217T044613Z">
+        <seg>URL、ファイル名、JSON 文字列、解決可能なファイルパス、または既存のグラフのいずれかである場合があります</seg>
       </tuv>
     </tu>
     <tu>
@@ -8390,6 +8408,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>JSON data source.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044610Z" creationid="miura" creationdate="20261217T044610Z">
+        <seg>JSON データソース。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>JSON serialization closely follows the in-memory python serialization</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044510Z" creationid="miura" creationdate="20261217T044510Z">
@@ -8857,6 +8884,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>LinkML class to load the JSON into</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044616Z" creationid="miura" creationdate="20261217T044616Z">
+        <seg>JSON を読み込むための LinkML クラス</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>LinkML doesn't draw any hard and fast distinction between data and metadata, recognizing that "metadata" is often defined in relative terms.</seg>
       </tuv>
@@ -9219,6 +9255,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044512Z" creationid="miura" creationdate="20261217T044512Z">
         <seg>target_classのインスタンスとしてのロードソース</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Load the JSON in source into the python target_class structure</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044608Z" creationid="miura" creationdate="20261217T044608Z">
+        <seg>ソースの JSON を Python target_class 構造に読み込む</seg>
       </tuv>
     </tu>
     <tu>
@@ -14672,6 +14717,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This is copied into metadata if present</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044623Z" creationid="miura" creationdate="20261217T044623Z">
+        <seg>これが存在すればメタデータにコピーされます</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>This is done using the &lt;a0&gt;pattern&lt;/a0&gt; metaslot</seg>
       </tuv>
@@ -19096,6 +19150,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>extensions</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044551Z" creationid="miura" creationdate="20261217T044551Z">
+        <seg>拡張</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>general suggestions on how we can do better</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132035Z" creationid="miura" creationdate="20261212T132035Z">
@@ -19295,6 +19358,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>instance of target_class</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044600Z" creationid="miura" creationdate="20261217T044554Z">
+        <seg>target_classのインスタンス</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>it is *inlined* - i.e. the values are nested underneath the container</seg>
@@ -19484,6 +19555,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030929Z" creationid="miura" creationdate="20261212T030929Z">
         <seg>mermaid_class_diagram | plantuml_class_diagram | er_diagram</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>metadata about the source</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T044550Z" creationid="miura" creationdate="20261217T044550Z">
+        <seg>ソースに関するメタデータ</seg>
       </tuv>
     </tu>
     <tu>
