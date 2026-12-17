@@ -3447,6 +3447,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Call this with the name of the deprecation object wherever the deprecated functionality will be used</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043632Z" creationid="miura" creationdate="20261217T043632Z">
+        <seg>非推奨機能が使用される場所で、廃止オブジェクトの名前でこれを呼び出します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Can I combine dynamic enums using boolean expressions</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012509Z" creationid="miura" creationdate="20261213T012509Z">
@@ -4085,6 +4094,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Create a SemVer from a string using &lt;a0&gt;PEP 440&lt;/a0&gt; syntax.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043420Z" creationid="miura" creationdate="20261217T043420Z">
+        <seg>&lt;a0&gt;PEP 440&lt;/a0&gt; 構文を使用して文字列から SemVer を作成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Create a test data instance to indicate Clark Kent has an occupation of reporter and is employed by the Daily Planet</seg>
@@ -4373,10 +4391,28 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Decorator to handle deprecated fields in dataclasses.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043433Z" creationid="miura" creationdate="20261217T043433Z">
+        <seg>データクラス内の非推奨フィールドを処理するデコレーター。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Default Value</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T001658Z" creationid="miura" creationdate="20261217T001658Z">
         <seg>デフォルト値</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Defaults to the metadata-flag rename, which is what most callers are renaming.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043534Z" creationid="miura" creationdate="20261217T043534Z">
+        <seg>デフォルトでは、ほとんどの発信者がリネームしているメタデータ・フラグのリネームが使われます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6196,6 +6232,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015314Z" creationid="miura" creationdate="20261212T015314Z">
         <seg>設定値を取得します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Get semver from package name, returning 0.0.0 if metadata is unavailable.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043402Z" creationid="miura" creationdate="20261217T043402Z">
+        <seg>パッケージ名から semver を取得し、メタデータがない場合は 0.0.0 を返します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9016,6 +9061,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Mapping from old field names to new field names</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043437Z" creationid="miura" creationdate="20261217T043437Z">
+        <seg>古いフィールド名から新しいフィールド名へのマッピング</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Mapping to ontology/vocabulary terms is optional, but if you can do it, we strongly recommend it.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011203Z" creationid="miura" creationdate="20261213T011203Z">
@@ -9341,6 +9395,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122045Z" creationid="miura" creationdate="20261212T122045Z">
         <seg>使用する追加の任意のテンプレートの名前</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Name of the :class:`.Deprecation` to report when an old field name is used.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043529Z" creationid="miura" creationdate="20261217T043529Z">
+        <seg>古いフィールド名がつかわれているときに報告される、 :class:`.Deprecation` の名前</seg>
       </tuv>
     </tu>
     <tu>
@@ -14112,6 +14174,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This function will</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043552Z" creationid="miura" creationdate="20261217T043535Z">
+        <seg>この関数は、</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This generator produces idiomatic Go code with: - Structs for classes - Const blocks for enums - JSON tags for serialization - Struct embedding for inheritance</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T040610Z" creationid="miura" creationdate="20261212T040610Z">
@@ -14216,8 +14286,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv lang="en">
         <seg>This is not intended to be a general SemVer inequality calculator, but used only for testing deprecations.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T043356Z" creationid="miura" creationdate="20261217T043356Z">
-        <seg>これは一般的な セマンティック バージョニングの大小比較ではなく、廃止を検証するためにのみ用いられるものです。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043411Z" creationid="miura" creationdate="20261217T043356Z">
+        <seg>これは一般的な セマンティック バージョニング(semver)の大小比較ではなく、廃止を検証するためにのみ用いられるものです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -18491,6 +18561,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>emit a warning if the current version is greater than ``deprecated_in``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043623Z" creationid="miura" creationdate="20261217T043623Z">
+        <seg>現在のバージョンが ``deprecated_in`` を超える場合は警告を発します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>env vars</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012815Z" creationid="miura" creationdate="20261212T012740Z">
@@ -18819,6 +18897,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012739Z" creationid="miura" creationdate="20261212T012739Z">
         <seg>linkml_config.yaml</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>log that the deprecated feature was accessed in ``EMITTED`` for testing deprecations and muting warnings</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T043639Z" creationid="miura" creationdate="20261217T043639Z">
+        <seg>非推奨機能が「EMITTED」で無効化のテストや警告のミュートにアクセスされたことをログに記録する</seg>
       </tuv>
     </tu>
     <tu>
