@@ -2617,12 +2617,19 @@
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Add 'pyo3' to Cargo.toml default features and emit Python module glue (cdylib + #[pymodule]).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222835Z" creationid="miura" creationdate="20261217T222835Z">
+        <seg>'Cargo.toml' のデフォルト機能に「pyo3」を追加し、Pythonモジュールのグルー ('cdylib&amp; + '#[pymodule]')を出力します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Add 'serde' to Cargo.toml default features.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T053514Z" creationid="miura" creationdate="20261217T053514Z">
-        <seg>Cargo.toml のデフォルト機能に「serde」を追加します。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222636Z" creationid="miura" creationdate="20261217T053514Z">
+        <seg>'Cargo.toml 'のデフォルト機能に「serde」を追加します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -13680,10 +13687,18 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Source always includes #[cfg(feature="pyo3")] gates; this flag only enables the crate feature by default.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222919Z" creationid="miura" creationdate="20261217T222919Z">
+        <seg>ソースには常に '#[cfg(feature="pyo3")]' ゲートが含まれています。このフラグはデフォルトでのみクレート機能を有効にします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Source always includes #[cfg(feature="serde")] derives/attrs; this flag only enables the crate feature by default.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T222611Z" creationid="miura" creationdate="20261217T222352Z">
-        <seg>ソースには常に '#[cfg(feature="serde")]' ドライバ/アトリビュートを含みます。そして、このフラグはデフォルトで crate 機能が有効になります。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222734Z" creationid="miura" creationdate="20261217T222352Z">
+        <seg>ソースには常に '#[cfg(feature="serde")]' ドライバ/アトリビュートを含みます。そして、このフラグはデフォルトで クレート機能が有効になります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -17440,12 +17455,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>When enabled, place generated sources under src/generated and create a shim lib.rs for handwritten code.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T053508Z" creationid="miura" creationdate="20261217T053508Z">
-        <seg>有効にしたら、生成されたソースを src/generated の下に置き、手書きコード用のシム lib.rs を作成します。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222708Z" creationid="miura" creationdate="20261217T053508Z">
+        <seg>有効にしたら、生成されたソースを `src/generated` の下に置き、手書きコード用のシム `lib.rs` を作成します。</seg>
       </tuv>
     </tu>
     <tu>
