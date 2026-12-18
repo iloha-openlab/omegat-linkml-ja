@@ -880,6 +880,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>--suffix Shape: Person becomes PersonShape).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T223130Z" creationid="miura" creationdate="20261217T223130Z">
+        <seg>--suffix Shape: Person は PersonShape になる)。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>.env file</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012759Z" creationid="miura" creationdate="20261212T012742Z">
@@ -6925,6 +6933,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Generation mode: 'crate' (Cargo package) or 'file' (single .rs)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222951Z" creationid="miura" creationdate="20261217T222951Z">
+        <seg>生成モード:「crate」(カーゴパッケージ)または「file」(単一.rs)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Generator and Validator Governance</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T043646Z" creationid="miura" creationdate="20261217T043646Z">
@@ -11696,6 +11713,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Overwrite output if it already exists</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222935Z" creationid="miura" creationdate="20261217T222930Z">
+        <seg>すでに出力ファイルが存在する場合は上書きします</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>PMID: 29688354; &lt;a3&gt;PMC5819722&lt;/a3&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T151006Z" creationid="miura" creationdate="20261213T151006Z">
@@ -13697,8 +13722,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv lang="en">
         <seg>Source always includes #[cfg(feature="serde")] derives/attrs; this flag only enables the crate feature by default.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T222734Z" creationid="miura" creationdate="20261217T222352Z">
-        <seg>ソースには常に '#[cfg(feature="serde")]' ドライバ/アトリビュートを含みます。そして、このフラグはデフォルトで クレート機能が有効になります。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222926Z" creationid="miura" creationdate="20261217T222352Z">
+        <seg>ソースには常に '#[cfg(feature="serde")]' ドライバ/アトリビュートを含みます。このフラグはデフォルトで クレート機能が有効になります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16480,10 +16505,36 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Use '--closed' to generate closed SHACL shapes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T223016Z" creationid="miura" creationdate="20261217T223016Z">
+        <seg>閉じたSHACLシェイプを生成するには「--closed」を使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Use '--non-closed' to generate open SHACL shapes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T223021Z" creationid="miura" creationdate="20261217T223021Z">
+        <seg>開いたSHACLシェイプを生成するには「--non-closed」を使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Use --exclude-imports to exclude imported elements from the generated JSON-LD context.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T013303Z" creationid="miura" creationdate="20261213T013303Z">
         <seg>--exclude-imports を使用して、生成された JSON-LD コンテキストからインポート要素を除外します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Use --include-annotations to include annotations of slots, types, and classes in the generated SHACL shapes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261218T001827Z" creationid="miura" creationdate="20261218T001827Z">
+        <seg>```--include-annotations```を使用して、生成されるSHACLシェイプにスロット、タイプ、クラスのアノテーションをとりこむ。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16511,6 +16562,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045535Z" creationid="miura" creationdate="20261217T045535Z">
         <seg>ルートスキーマやツリールートクラスから到達できない要素を除外するには、--pruning-mode を使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Use --suffix to append given string to SHACL class name (e.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T223155Z" creationid="miura" creationdate="20261217T223029Z">
+        <seg>SHACLクラス名に与えられた文字列を追加するには --suffix を使用します(例:</seg>
       </tuv>
     </tu>
     <tu>
@@ -19734,6 +19793,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'rust'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222957Z" creationid="miura" creationdate="20261217T222957Z">
+        <seg>``'rust'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'skip'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045632Z" creationid="miura" creationdate="20261217T045632Z">
@@ -20214,6 +20281,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>crate | file</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222955Z" creationid="miura" creationdate="20261217T222955Z">
+        <seg>crate | file</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>csv | tsv</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030730Z" creationid="miura" creationdate="20261212T030730Z">
@@ -20481,6 +20556,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T053228Z" creationid="miura" creationdate="20261217T053228Z">
         <seg>full | except_children | auto | None</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>g.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T223033Z" creationid="miura" creationdate="20261217T223033Z">
+        <seg>g.</seg>
       </tuv>
     </tu>
     <tu>
@@ -21154,6 +21237,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T005307Z" creationid="miura" creationdate="20261212T005307Z">
         <seg>これを実行してください:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>rust</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261217T222958Z" creationid="miura" creationdate="20261217T222958Z">
+        <seg>rust</seg>
       </tuv>
     </tu>
     <tu>
