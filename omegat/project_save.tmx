@@ -882,8 +882,8 @@
       <tuv lang="en">
         <seg>--suffix Shape: Person becomes PersonShape).</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T223130Z" creationid="miura" creationdate="20261217T223130Z">
-        <seg>--suffix Shape: Person は PersonShape になる)。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143012Z" creationid="miura" creationdate="20261217T223130Z">
+        <seg>```--suffix Shape: Person``` は PersonShape になる)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16503,21 +16503,19 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Use '--closed' to generate closed SHACL shapes.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T223016Z" creationid="miura" creationdate="20261217T223016Z">
-        <seg>閉じたSHACLシェイプを生成するには「--closed」を使用します。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143114Z" creationid="miura" creationdate="20261217T223016Z">
+        <seg>閉じたSHACLシェイプを生成するには```--closed```を使用します。</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Use '--non-closed' to generate open SHACL shapes.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T223021Z" creationid="miura" creationdate="20261217T223021Z">
-        <seg>開いたSHACLシェイプを生成するには「--non-closed」を使用します。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143055Z" creationid="miura" creationdate="20261217T223021Z">
+        <seg>開いたSHACLシェイプを生成するには```--non-closed```を使用します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16576,8 +16574,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv lang="en">
         <seg>Use --suffix to append given string to SHACL class name (e.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T223155Z" creationid="miura" creationdate="20261217T223029Z">
-        <seg>SHACLクラス名に与えられた文字列を追加するには --suffix を使用します(例:</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143045Z" creationid="miura" creationdate="20261217T223029Z">
+        <seg>SHACLクラス名に与えられた文字列を追加するには ```--suffix``` を使用します(例:</seg>
       </tuv>
     </tu>
     <tu>
@@ -20564,14 +20562,6 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T053228Z" creationid="miura" creationdate="20261217T053228Z">
         <seg>full | except_children | auto | None</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv lang="en">
-        <seg>g.</seg>
-      </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261217T223033Z" creationid="miura" creationdate="20261217T223033Z">
-        <seg>g.</seg>
       </tuv>
     </tu>
     <tu>
