@@ -16531,6 +16531,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Use --exclude-imports to exclude imported elements from the generated SHACL shapes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T142953Z" creationid="miura" creationdate="20261219T142953Z">
+        <seg>生成されたSHACL図形からインポート要素を除外するには `--exclude-imports` を使用します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Use --include-annotations to include annotations of slots, types, and classes in the generated SHACL shapes.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261218T001827Z" creationid="miura" creationdate="20261218T001827Z">
