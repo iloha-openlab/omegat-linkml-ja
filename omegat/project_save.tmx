@@ -3359,6 +3359,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>An empty value (``java:`` with nothing under it) reads as None saying "nothing configured here", so it returns as empty mapping.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145346Z" creationid="miura" creationdate="20261219T145346Z">
+        <seg>空の値(「java:」と下に何もない)は「ここに何も設定されていない」と表示される「None」と読み取られ、空マッピングとして返されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>An example of a type section might be:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T010752Z" creationid="miura" creationdate="20261213T010752Z">
@@ -3432,6 +3441,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222057Z" creationid="miura" creationdate="20261214T222057Z">
         <seg>LinkML スキーマ内の任意の要素には、任意の数の&lt;i0&gt;マッピング&lt;/i0&gt;が関連付けられます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Anything else that is not a mapping is a mistake in the configuration, and says so where it was given rather than failing later.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145348Z" creationid="miura" creationdate="20261219T145348Z">
+        <seg>マッピングでないものは設定上のミスであり、後で失敗したのではなく、与えられた場所でミスを提示します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4392,6 +4410,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131927Z" creationid="miura" creationdate="20261212T131927Z">
         <seg>スキーマの変更は、アプリケーションに接続されたデータベース内でのデータ流路を変更します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Check that one level of a configuration is a mapping, and hand it back.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145344Z" creationid="miura" creationdate="20261219T145344Z">
+        <seg>構成のうち1レベルがマッピングであることを確認し、それを返してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8764,6 +8791,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>If a value is not valid for its option's type.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145342Z" creationid="miura" creationdate="20261219T145342Z">
+        <seg>その値が、そのオプションの型に対して無効な場合。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>If alignment cannot be restored, the core team may, after explicit discussion with the person involved, open a PR to remove them as CODEOWNER for that area.</seg>
       </tuv>
@@ -10313,6 +10349,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T014358Z" creationid="miura" creationdate="20261212T012619Z">
         <seg>`toml`  または `yaml`ファイル内のキーには dunder セパレーターがありません。なぜなら、入れ子を直接表現できるためです(下記の例を参照)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Keys that are not options of this command are reported per-key (a typo in the config file) rather than silently dropped.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145329Z" creationid="miura" creationdate="20261219T145329Z">
+        <seg>このコマンドのオプションでないキーは、サイレントドロップではなく、キーごとに報告されます(設定ファイルの誤字です)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12276,6 +12321,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>One generator's settings, e.g. from :func:`read_generator_config`.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145334Z" creationid="miura" creationdate="20261219T145334Z">
+        <seg>例えば:func:'read_generator_config' のジェネレーターの設定など。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>One of the advantages of LinkML is the same datamodel can be used for multiple expressions of the same data, for example:</seg>
@@ -12861,6 +12915,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>Overlay ``--config-file`` values onto CLI args the user did not set.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145305Z" creationid="miura" creationdate="20261219T145305Z">
+        <seg>ユーザーが設定していないCLIのargに```---config-file```の値をオーバーレイします。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Override the Go package name (default: derived from schema name)</seg>
@@ -13334,6 +13396,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T054613Z" creationid="miura" creationdate="20261211T054613Z">
         <seg>強力でありながら使いやすい[セマンティック列挙](../schemas/enums.md)で、必要に応じてオントロジーによって裏付けられることも可能です</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Precedence is command line/env over config over option defaults: a value is taken from ``config`` only when its option was left at the default.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145322Z" creationid="miura" creationdate="20261219T145322Z">
+        <seg>優先順位は、オプションのデフォルトよりもコマンドライン/envが設定より優先されます。つまり、その値がデフォルトに残された場合にのみ「config」から値が取り出されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -15105,6 +15175,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Shared by every entry point that reads this configuration format, so a given mistake is reported the same way whether it reaches ``gen-project`` or one of the individual generator CLIs.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145350Z" creationid="miura" creationdate="20261219T145350Z">
+        <seg>この構成フォーマットを読み取るすべてのエントリポイントに共通するため、エラーが「gen-project」に到達しても、個々のジェネレーターCLIのいずれかに到達しても同じ方法で報告されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Shorthand, unique name used to refer to this deprecation</seg>
       </tuv>
@@ -16111,6 +16190,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The active click context, used to tell which options the user set.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145331Z" creationid="miura" creationdate="20261219T145331Z">
+        <seg>アクティブクリックコンテキスト。ユーザーが設定したオプションを表示するために使われます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The amount of time (or, the number of versions between when a feature is marked as deprecated and when it is removed) depends on the size of the change and the complexity of adapting to it, but typically they should coincide with a minor or major version.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T001101Z" creationid="miura" creationdate="20261217T001101Z">
@@ -16582,6 +16670,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The keyword args forwarded to the generator; updated in place.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145337Z" creationid="miura" creationdate="20261219T145337Z">
+        <seg>キーワードのargsがジェネレーターに転送されました。その場で更新されました。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The language is being continually extended to meet the needs of a growing community.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132230Z" creationid="miura" creationdate="20261212T132230Z">
@@ -16613,6 +16710,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044430Z" creationid="miura" creationdate="20261217T044430Z">
         <seg>linkml-runtime のローダーおよびダンパーフレームワークは、LinkML スキーマに準拠したさまざまな種類のデータを変換する方法を提供します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The mapping, empty if nothing was configured.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145432Z" creationid="miura" creationdate="20261219T145432Z">
+        <seg>マッピングは、何も設定されていなければ空っぽだった。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16684,6 +16790,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125112Z" creationid="miura" creationdate="20261212T125112Z">
         <seg>異議申し立てはPRに記録され、削除されるわけではありません。CODEOWNERは変更が誤りだと判断した場合、PRの復帰やガバナンスの問題を提出することがあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The option it came from, e.g. ``"--config-file"``.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145427Z" creationid="miura" creationdate="20261219T145427Z">
+        <seg>その元となるオプション、例えば「''--config-file"'' などです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -18260,6 +18375,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>True means visit basic types in alphabetial order, false in entry</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145249Z" creationid="miura" creationdate="20261219T145249Z">
+        <seg>True はアルファベット順に基本型を訪問し、エントリ false は</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>True means visit class slots in alphabetical order</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T145111Z" creationid="miura" creationdate="20261219T145111Z">
@@ -18824,6 +18948,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044047Z" creationid="miura" creationdate="20261212T015856Z">
         <seg>Validators</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Values are converted by their option's click type, so a config file and a command line reach the generator identically.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145327Z" creationid="miura" creationdate="20261219T145327Z">
+        <seg>値はオプションのクリックタイプによって変換されるため、設定ファイルとコマンドラインはジェネレーターに同一的に到達します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -19535,6 +19668,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Whatever was found at this point in the configuration.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145423Z" creationid="miura" creationdate="20261219T145423Z">
+        <seg>この時点で見つかった構成のすべて。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>When</seg>
       </tuv>
@@ -19712,6 +19854,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134148Z" creationid="miura" creationdate="20261215T134148Z">
         <seg>可能な限り、各ルールには&lt;b0&gt;少なくとも2名&lt;/b0&gt;を記載するようにしてください。そうすることで、1人のスチュワードが不在の場合でも、レビューが滞ることがなくなります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Where that was, for the error message, e.g. ``"'generator_args'"``.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145426Z" creationid="miura" creationdate="20261219T145426Z">
+        <seg>エラーメッセージの場合は、例えば「'''generator_args' などでした。</seg>
       </tuv>
     </tu>
     <tu>
@@ -22007,6 +22158,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030425Z" creationid="miura" creationdate="20261212T030425Z">
         <seg>``True``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>``ValueError`` rather than :class:`click.UsageError`, so a caller using this as a library gets the same checks without click semantics; command-line callers translate it at their own boundary.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145353Z" creationid="miura" creationdate="20261219T145353Z">
+        <seg>「ValueError」 ではなく :class:'click.」UsageError' を使うため、これをライブラリとして使う呼び出し者はクリックセマンティクスなしで同じチェックを受けます。コマンドライン呼び出し者は自分の境界でそれを翻訳します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>``args``, updated in place.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T145339Z" creationid="miura" creationdate="20261219T145339Z">
+        <seg>「args」がその場で更新されました。</seg>
       </tuv>
     </tu>
     <tu>
