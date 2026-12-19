@@ -49,6 +49,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>(&lt;d0&gt;Source code&lt;/d0&gt;, &lt;d1&gt;png&lt;/d1&gt;, &lt;d2&gt;hires.png&lt;/d2&gt;, &lt;d3&gt;pdf&lt;/d3&gt;)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144317Z" creationid="miura" creationdate="20261219T144317Z">
+        <seg>(&lt;d0&gt;ソースコード&lt;/d0&gt;、&lt;d1&gt;png&lt;/d1&gt;、&lt;d2&gt;hires.png&lt;/d2&gt;、&lt;d3&gt;pdf&lt;/d3&gt;)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>(Optional but encouraged) an &lt;a0&gt;ORCID&lt;/a0&gt; linked to your GitHub account — this helps with long-term attribution across the dependency graph</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T235948Z" creationid="miura" creationdate="20261216T235948Z">
@@ -1441,6 +1450,38 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;`linkml config`&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144047Z" creationid="miura" creationdate="20261219T144047Z">
+        <seg>&lt;a0&gt;`linkml config`&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;`linkml generate`&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144050Z" creationid="miura" creationdate="20261219T144050Z">
+        <seg>&lt;a0&gt;`linkml generate`&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;`linkml lint`&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144052Z" creationid="miura" creationdate="20261219T144052Z">
+        <seg>&lt;a0&gt;`linkml lint`&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;`linkml validate`&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144054Z" creationid="miura" creationdate="20261219T144054Z">
+        <seg>&lt;a0&gt;`linkml validate`&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;all_of&lt;/a0&gt;</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221027Z" creationid="miura" creationdate="20261214T221027Z">
@@ -1882,6 +1923,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Metamodel validation&lt;/b0&gt; — verifies the schema conforms to the LinkML metamodel (required fields, valid types, URI format, NCName constraints).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144149Z" creationid="miura" creationdate="20261219T144149Z">
+        <seg>&lt;b0&gt;メタモデル検証&lt;/b0&gt; — スキーマが LinkML メタモデル(必須フィールド、有効型、URI 形式、NCName 制約)に準拠していることを確認します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>&lt;b0&gt;People actively stewarding LinkML as a whole.&lt;/b0&gt;</seg>
       </tuv>
@@ -1896,6 +1946,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T133825Z" creationid="miura" creationdate="20261215T133825Z">
         <seg>特定のディレクトリ(例:'packages/linkml/src/linkml/generators/pydanticgen/'、'packages/linkml/src/linkml/generators/yarrrmlgen.py')に対して、コードの管理を自ら志願したディレクトリに対する&lt;b0&gt;ジェネレーターごと/サブシステムごとのルール&lt;/b0&gt;。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;Quality rules&lt;/b0&gt; — checks best practices like naming conventions, recommended fields, canonical prefixes, and tree root classes.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144155Z" creationid="miura" creationdate="20261219T144155Z">
+        <seg>&lt;b0&gt;品質ルール&lt;/b0&gt; — 命名規則、推奨フィールド、標準接頭辞、ツリールートクラスなどのベストプラクティスをチェックします。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2029,6 +2088,23 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T134709Z" creationid="miura" creationdate="20261215T134709Z">
         <seg>&lt;b0&gt;誰がこれを実行できるか。&lt;/b0&gt;  `core-team` のメンバーであれば誰でも、フォールバック承認を行うことができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;`--validate-only`&lt;/b0&gt; — use `linkml validate schema.yaml` instead.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144242Z" creationid="miura" creationdate="20261219T144242Z">
+        <seg>&lt;b0&gt;`--validate-only`&lt;/b0&gt; — 代わりに `linkml validate schema.yaml` を使用してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;b0&gt;`--validate`&lt;/b0&gt; — metamodel validation now always runs.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144231Z" creationid="miura" creationdate="20261219T144231Z">
+        <seg>&lt;b0&gt;`--validate`&lt;/b0&gt;— メタモデル検証は常に実行されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -3114,6 +3190,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T013149Z" creationid="miura" creationdate="20261213T013149Z">
         <seg>アプリケーションはこのメタデータを活用できます。例えば、コンパクトなプロパティグラフ表現、スキーマのERスタイルの可視化、便利なショートカットスロットの自動推論などです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Apply schema-fixer commands.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144113Z" creationid="miura" creationdate="20261219T144113Z">
+        <seg>スキーマフィクサーコマンドを適用します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4526,6 +4611,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Converts instance data to and from...</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144108Z" creationid="miura" creationdate="20261219T144108Z">
+        <seg>インスタンスデータを...との間で変換します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Core developer</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231235Z" creationid="miura" creationdate="20261216T231235Z">
@@ -4996,6 +5090,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Definitions</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144335Z" creationid="miura" creationdate="20261219T144335Z">
+        <seg>定義</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Demonstrate semantic interoperability</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015156Z" creationid="miura" creationdate="20261212T015156Z">
@@ -5027,6 +5130,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222258Z" creationid="miura" creationdate="20261214T222258Z">
         <seg>回答に応じて、LinkMLにはさまざまなモデリング構成要素があります。例えば:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Deprecated</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144215Z" creationid="miura" creationdate="20261219T144215Z">
+        <seg>非推奨</seg>
       </tuv>
     </tu>
     <tu>
@@ -5063,6 +5175,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045450Z" creationid="miura" creationdate="20261217T045450Z">
         <seg>非推奨:構造化されたパターンをパターンとして具現化</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Deprecation Log</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144257Z" creationid="miura" creationdate="20261219T144257Z">
+        <seg>非推奨ログ</seg>
       </tuv>
     </tu>
     <tu>
@@ -7410,6 +7531,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Helper tools for linkml development</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144110Z" creationid="miura" creationdate="20261219T144110Z">
+        <seg>linkml開発のためのヘルパーツール</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Helpful in including deprecated classes and slots in a separate YAML, and including it when necessary but not by default (e.g. in documentation or for backwards compatibility)</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030841Z" creationid="miura" creationdate="20261212T030841Z">
@@ -8544,6 +8674,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>If you only need to check whether a schema is structurally valid (without quality rules), use &lt;a0&gt;`linkml validate schema.yaml`&lt;/a0&gt; instead.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144207Z" creationid="miura" creationdate="20261219T144207Z">
+        <seg>スキーマが構造的に有効かどうか(品質ルールなし)だけを確認する必要がある場合は、&lt;a0&gt;代わりに「linkml validate schema.yaml」&lt;/a0&gt;を使用してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>If you prefer you can use your own JSON Schema validator.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010240Z" creationid="miura" creationdate="20261212T010158Z">
@@ -9468,6 +9607,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>JSONPath iterator template; supports {Class}, default: "$[*]"</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144033Z" creationid="miura" creationdate="20261219T144033Z">
+        <seg>JSONPath イテレータテンプレート。{Class} をサポートし、デフォルトは "$[*]" です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Join the LinkML community for regular sessions featuring presentations on LinkML applications, best practices, and community projects.</seg>
@@ -10286,6 +10434,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>LinkML: A flexible linked data modeling language</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144106Z" creationid="miura" creationdate="20261219T144106Z">
+        <seg>LinkML:柔軟なリンクデータモデリング言語</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Links to the merged PRs</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T235940Z" creationid="miura" creationdate="20261216T235940Z">
@@ -10429,6 +10586,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T054729Z" creationid="miura" creationdate="20261211T054729Z">
         <seg>多くのフレームワークは、特定の考え方や技術にユーザーを縛り付けてしまいます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Many independent entrypoints for each generator or tool, see &lt;a0&gt;Entrypoints&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144058Z" creationid="miura" creationdate="20261219T144058Z">
+        <seg>各ジェネレーターやツールごとに独立した多数のエントリーポイント(エントリ&lt;a0&gt;ポイント&lt;/a0&gt;)を参照してください</seg>
       </tuv>
     </tu>
     <tu>
@@ -10666,6 +10832,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T043021Z" creationid="miura" creationdate="20261217T043021Z">
         <seg>廃止を説明するメッセージが表示されます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>MetaModel</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144327Z" creationid="miura" creationdate="20261219T144327Z">
+        <seg>メタモデル</seg>
       </tuv>
     </tu>
     <tu>
@@ -11425,6 +11599,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012229Z" creationid="miura" creationdate="20261212T012229Z">
         <seg>スキーマを作成し、プロジェクト全体を生成し、GitHubですべてを管理できたら、スキーマの登録を検討してみるとよいでしょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>One combined cli underneath &lt;a0&gt;`linkml`&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144044Z" creationid="miura" creationdate="20261219T144044Z">
+        <seg>&lt;a0&gt;'linkml'&lt;/a0&gt;の下にある1つの複合CLI</seg>
       </tuv>
     </tu>
     <tu>
@@ -12525,6 +12708,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Process a folder of examples and a folder...</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144111Z" creationid="miura" creationdate="20261219T144111Z">
+        <seg>サンプルフォルダーとフォルダーを処理します...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Progress for 2022-06-01 - 2023-05-31 (as of 2023-03-31)</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T014917Z" creationid="miura" creationdate="20261212T014917Z">
@@ -12901,6 +13093,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Reference</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144246Z" creationid="miura" creationdate="20261219T144246Z">
+        <seg>参考文献</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Register for the Symposium</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131202Z" creationid="miura" creationdate="20261212T131202Z">
@@ -13152,10 +13353,28 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Run linter on SCHEMA.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144115Z" creationid="miura" creationdate="20261219T144115Z">
+        <seg>SCHEMAでlinterを実行してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Run or debug the test from the configurations menu</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T224523Z" creationid="miura" creationdate="20261215T224523Z">
         <seg>設定メニューからテストを実行するまたはデバッグする</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Run the LinkML SQL CLI.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144116Z" creationid="miura" creationdate="20261219T144116Z">
+        <seg>LinkML SQL CLI を実行します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -13384,6 +13603,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>See :ref:`deprecation-guide`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144311Z" creationid="miura" creationdate="20261219T144311Z">
+        <seg>参照 :ref:`deprecation-guide`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>See &lt;a0&gt;CODEOWNERS&lt;/a0&gt; for the full process.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T000045Z" creationid="miura" creationdate="20261217T000045Z">
@@ -13576,6 +13803,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003334Z" creationid="miura" creationdate="20261212T003334Z">
         <seg>サンプルデータを使って反復処理を行い、検証に合格する結果が得られるかどうか試してみてください。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>See subpages for further details on commands:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144122Z" creationid="miura" creationdate="20261219T144122Z">
+        <seg>コマンドの詳細についてはサブページをご覧ください:</seg>
       </tuv>
     </tu>
     <tu>
@@ -14214,6 +14450,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Subcommands</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144120Z" creationid="miura" creationdate="20261219T144120Z">
+        <seg>サブコマンド</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Success!</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060216Z" creationid="miura" creationdate="20261211T060216Z">
@@ -14485,6 +14730,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132409Z" creationid="miura" creationdate="20261212T132409Z">
         <seg>バイオメディカルデータトランスレータープロジェクト</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>The CLI interface to LinkML is currently divided into two styles:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144041Z" creationid="miura" creationdate="20261219T144041Z">
+        <seg>現在、LinkMLへのCLIインターフェースは2つのスタイルに分けられています:</seg>
       </tuv>
     </tu>
     <tu>
@@ -15773,6 +16027,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>These are configurable via a `.linkmllint.yaml` configuration file.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144204Z" creationid="miura" creationdate="20261219T144204Z">
+        <seg>これらは、`.linkmllint.yaml` 設定ファイルを通じて設定可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>These are used to make inline examples</seg>
@@ -15931,6 +16194,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This always runs and cannot be disabled.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144152Z" creationid="miura" creationdate="20261219T144152Z">
+        <seg>これは常に動作し、無効化できません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>This assignment means: the author (and no one else) is responsible for seeing this PR through.</seg>
       </tuv>
@@ -16085,6 +16357,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T224358Z" creationid="miura" creationdate="20261215T224358Z">
         <seg>これにより、テストが実行されているOSに依存して独立して実行されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This flag has no effect and will be removed in a future release.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144236Z" creationid="miura" creationdate="20261219T144236Z">
+        <seg>この旗は効果がなく、今後のリリースで削除されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16917,6 +17198,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Usage</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144131Z" creationid="miura" creationdate="20261219T144131Z">
+        <seg>使用方法</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Use '--closed' to generate closed SHACL shapes.</seg>
       </tuv>
@@ -17263,6 +17553,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015817Z" creationid="miura" creationdate="20261212T015817Z">
         <seg>ユーティリティ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Validate a LinkML schema against the metamodel and check it against configurable quality rules.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144127Z" creationid="miura" creationdate="20261219T144127Z">
+        <seg>LinkMLスキーマをメタモデルと照らし、設定可能な品質ルールと照らしてチェックします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Validate data against a LinkML schema, or...</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144119Z" creationid="miura" creationdate="20261219T144119Z">
+        <seg>LinkMLスキーマに対してデータを検証するか、または...</seg>
       </tuv>
     </tu>
     <tu>
@@ -18394,6 +18702,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T060247Z" creationid="miura" creationdate="20261211T060247Z">
         <seg>YAML/JSON</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>YARRRML source shorthand, e.g., data.json~jsonpath or data.csv~csv (TSV works too)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144030Z" creationid="miura" creationdate="20261219T144030Z">
+        <seg>YARRRMLのソースの省略表記。例：data.json~jsonpath または data.csv~csv（TSVも使用可能です）</seg>
       </tuv>
     </tu>
     <tu>
@@ -20352,6 +20669,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'yml'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144036Z" creationid="miura" creationdate="20261219T144036Z">
+        <seg>``'yml'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``4096``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T143929Z" creationid="miura" creationdate="20261219T143929Z">
@@ -20515,6 +20840,22 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>`linkml lint`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144125Z" creationid="miura" creationdate="20261219T144125Z">
+        <seg>`linkml lint`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>`linkml lint` runs two levels of checking:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144146Z" creationid="miura" creationdate="20261219T144146Z">
+        <seg>`linkml lint`は2つのチェックレベルを持っています:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>`linkml-jsonschema-validate`</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015859Z" creationid="miura" creationdate="20261212T015859Z">
@@ -20551,6 +20892,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015832Z" creationid="miura" creationdate="20261212T015832Z">
         <seg>`linkml-sqldb`</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>`linkml`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144101Z" creationid="miura" creationdate="20261219T144101Z">
+        <seg>`linkml`</seg>
       </tuv>
     </tu>
     <tu>
@@ -21413,6 +21762,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>linkml</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144103Z" creationid="miura" creationdate="20261219T144103Z">
+        <seg>linkml</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>linkml config</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T015603Z" creationid="miura" creationdate="20261212T015603Z">
@@ -22267,6 +22624,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045638Z" creationid="miura" creationdate="20261217T045638Z">
         <seg>yaml | json</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>yml | yaml</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144038Z" creationid="miura" creationdate="20261219T144038Z">
+        <seg>yml | yaml</seg>
       </tuv>
     </tu>
     <tu>
