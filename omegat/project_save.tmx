@@ -5282,6 +5282,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Emit sh:sparql constraints from LinkML rules: blocks.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143523Z" creationid="miura" creationdate="20261219T143523Z">
+        <seg>LinkML ルールから sh:sparql 制約を Release: blocks を出力します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Emitting DeprecationWarnings</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T042751Z" creationid="miura" creationdate="20261217T042751Z">
@@ -5458,6 +5467,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065105Z" creationid="miura" creationdate="20261211T065105Z">
         <seg>スキーマの例: [ [PersonInfo](https://github.com/linkml/linkml/blob/main/examples/PersonSchema/personinfo.yaml) | [Biolink](https://github.com/biolink/biolink-model/blob/master/biolink-model.yaml) | [LinkML](https://github.com/linkml/linkml-model/blob/main/linkml_model/model/schema/meta.yaml) | [SSSOM](https://github.com/mapping-commons/sssom/blob/master/src/sssom_schema/schema/sssom_schema.yaml) ]</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Example: "{name} ({class}): {description} [{comments}]"</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143517Z" creationid="miura" creationdate="20261219T143517Z">
+        <seg>例:「{name} ({class}): {description} [{comments}]」</seg>
       </tuv>
     </tu>
     <tu>
@@ -6560,6 +6578,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T054852Z" creationid="miura" creationdate="20261211T054836Z">
         <seg>リレーショナルデータベースで使用するための [SQLスキーマ](../generators/sqltable) または [SQL Alchemy](../generators/sqlalchemy) を生成し、[SQL Validation](../generators/sqlvalidation) を使用してデータベースの検証をができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>Generate a ShEx Schema for a  LinkML model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143618Z" creationid="miura" creationdate="20261219T143618Z">
+        <seg> LinkMLモデルからShExスキーマを生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -7755,6 +7782,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T123749Z" creationid="miura" creationdate="20261212T123749Z">
         <seg>識別子プロパティは、JSON-LD @idエイリアスに一致するようスロット名エイリアスを保持します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If --expand-subproperty-of (default), slots with subproperty_of will generate NodeConstraint values containing all slot descendants.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143644Z" creationid="miura" creationdate="20261219T143644Z">
+        <seg>`--expand-subproperty-of` (デフォルト)の場合、`subproperty_of` のスロットはすべてのスロット子孫を含む `NodeConstraint` 値を生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -12048,6 +12083,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Placeholders: {name} (slot name), {title} (slot title or name), {description} (slot description), {comments} (slot comments joined with '; '), {class} (class name), {path} (fully-expanded property IRI).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143509Z" creationid="miura" creationdate="20261219T143509Z">
+        <seg>プレースホルダー: {name}(スロット名)、{title}(スロットタイトルまたは名前)、{description}(スロット説明)、{comments}(スロットコメントが';')、{class}(クラス名)、{path}(完全拡張プロパティ IRI)。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>PlantUML code print out only if no directory provided.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045915Z" creationid="miura" creationdate="20261217T045915Z">
@@ -12558,6 +12602,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131158Z" creationid="miura" creationdate="20261212T131158Z">
         <seg>録画</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Reduce blank-node label churn across edits (--format rdf).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143701Z" creationid="miura" creationdate="20261219T143701Z">
+        <seg>編集間でのブランクノードラベルの変動を軽減します（`--format rdf`）。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14014,6 +14066,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T231421Z" creationid="miura" creationdate="20261216T231421Z">
         <seg>チーム: &lt;a0&gt;`developers-collaborators`&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Template string for sh:message on each property shape.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143445Z" creationid="miura" creationdate="20261219T143445Z">
+        <seg>各プロパティ図形の `sh:message` 用のテンプレート文字列。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16099,6 +16159,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>This will generate a directory of queries that can be used for QC over a triplestore that is conformant to the same LinkML schema.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143724Z" creationid="miura" creationdate="20261219T143724Z">
+        <seg>これにより、同じLinkMLスキーマに準拠したトリプルストア上でQCに使用できるクエリディレクトリが生成されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>This will place all artefacts in the `personinfo` dir:</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T011446Z" creationid="miura" creationdate="20261212T011446Z">
@@ -16582,6 +16651,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261218T001827Z" creationid="miura" creationdate="20261218T001827Z">
         <seg>```--include-annotations```を使用して、生成されるSHACLシェイプにスロット、タイプ、クラスのアノテーションをとりこむ。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Use --no-emit-rules to suppress rule generation.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143605Z" creationid="miura" creationdate="20261219T143605Z">
+        <seg>ルール生成を抑制するには `--no-emit-rules` を使用します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -17558,6 +17635,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T000348Z" creationid="miura" creationdate="20261217T000348Z">
         <seg>既存の管理者が一歩引く必要がある場合や、プロジェクトの管理負荷が増えた場合、既存の管理者はコア開発者を招いてその役割を引き受けさせます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>When enabled (default), recognised rule patterns (e.g. boolean-guard) are translated into SHACL-SPARQL constraints on the corresponding sh:NodeShape.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143551Z" creationid="miura" creationdate="20261219T143551Z">
+        <seg>有効になっている場合(デフォルト)、認識されたルールパターン(例: `boolean-guard` )は対応する`sh:NodeShape` 上のSHACL-SPARQL制約に変換されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -19855,6 +19940,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>``'shex'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143707Z" creationid="miura" creationdate="20261219T143707Z">
+        <seg>&lt;a0&gt;ShEx&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>``'skip'``</seg>
       </tuv>
@@ -21322,6 +21416,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>shex | json | rdf</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143715Z" creationid="miura" creationdate="20261219T143715Z">
+        <seg>shex | json | rdf</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>skip - do not remove unused elements.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045631Z" creationid="miura" creationdate="20261217T045631Z">
@@ -21583,6 +21685,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045620Z" creationid="miura" creationdate="20261217T045620Z">
         <seg>tree_root - tree_rootクラスから到達できないすべての要素を削除します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>ttl</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143609Z" creationid="miura" creationdate="20261219T143609Z">
+        <seg>ttl</seg>
       </tuv>
     </tu>
     <tu>
