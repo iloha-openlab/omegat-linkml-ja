@@ -58,6 +58,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>(Note this is distinct from the root of the class hierarchy)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144415Z" creationid="miura" creationdate="20261219T144415Z">
+        <seg>(これはクラス階層の根とは異なることに注意してください)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>(Optional but encouraged) an &lt;a0&gt;ORCID&lt;/a0&gt; linked to your GitHub account — this helps with long-term attribution across the dependency graph</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T235948Z" creationid="miura" creationdate="20261216T235948Z">
@@ -781,6 +790,51 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130800Z" creationid="miura" creationdate="20261212T130800Z">
         <seg>-</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>- A code block containing a command that is expected to fail should be preceded by a line that starts with "&lt;!-- fail" (case insensitive).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144458Z" creationid="miura" creationdate="20261219T144458Z">
+        <seg>- 失敗が予想されるコマンドを含むコードブロックの前に「&lt;!-- fail」で始まる行を付けるべきです(大文字・小文字を区別しません)。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>- A code block containing commands that should not be executed should be preceded by a line that starts with "&lt;!-- no_execute" (case insensitive).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144500Z" creationid="miura" creationdate="20261219T144500Z">
+        <seg>- 実行すべきでないコマンドを含むコードブロックの前に、「&lt;!-- no_execute」で始まる行(大文字・小文字を区別しない)を付けるべきです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>- A code block containing expected output should be preceded by a line whose text is a single word containing the text "output" (case insensitive) and a colon.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144452Z" creationid="miura" creationdate="20261219T144452Z">
+        <seg>- 期待される出力を含むコードブロックの前に、「output」(大文字・小文字を区別しない)とコロンを含む単一の単語で構成される行を付けるべきです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>- The code block ends with a line containing three backticks.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144508Z" creationid="miura" creationdate="20261219T144508Z">
+        <seg>- コードブロックの最後には3つのバッククックを含む行があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>- The code block starts with a line containing three backticks.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144502Z" creationid="miura" creationdate="20261219T144502Z">
+        <seg>- コードブロックは3つのバッククックを含む行で始まります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2442,6 +2496,42 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>@param cls: class definition or class definition name @param cls_slots_first: True means return own slots at the top of the list @param seen: List of slots already recorded.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144617Z" creationid="miura" creationdate="20261219T144617Z">
+        <seg>@param cls: class definition または class definition name @param cls_slots_first: True は、リストの上部にある自身のスロットを返すことを意味します@param、表示されている: すでに記録されたスロットの一覧。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>@param element: Slot or class name or definition @return: Ordered list of ancestor names</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144621Z" creationid="miura" creationdate="20261219T144621Z">
+        <seg>@param要素:スロット名またはクラス名、定義 @return:祖先名の順序付きリスト</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>@param ncname: name to add</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144556Z" creationid="miura" creationdate="20261219T144556Z">
+        <seg>@param ncname: 追加する名前</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>@param slot: either a slot name or a definition @return: overloaded name</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144601Z" creationid="miura" creationdate="20261219T144601Z">
+        <seg>@paramスロット:スロット名または定義 @return:過負荷名</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>A *reference tool stack* for doing things with artefacts that conform to the standard</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T055326Z" creationid="miura" creationdate="20261211T055326Z">
@@ -2551,6 +2641,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012912Z" creationid="miura" creationdate="20261213T012853Z">
         <seg>クラスは、そのようなスロットと属性名を付けたスロット(例えば `from`や `from_`)の両方を持つことができず、ジェネレータはエラーを報告します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>A collection of definitions that make up a schema or a data model.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144341Z" creationid="miura" creationdate="20261219T144341Z">
+        <seg>スキーマまたはデータモデルを構成する定義の集合。</seg>
       </tuv>
     </tu>
     <tu>
@@ -2731,6 +2830,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T222636Z" creationid="miura" creationdate="20261217T053514Z">
         <seg>'Cargo.toml 'のデフォルト機能に「serde」を追加します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Add a prefix to the list of prefixes to emit</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144555Z" creationid="miura" creationdate="20261219T144555Z">
+        <seg>発信するプレフィックスのリストにプレフィックスを追加する</seg>
       </tuv>
     </tu>
     <tu>
@@ -3270,6 +3378,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Arrays</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144405Z" creationid="miura" creationdate="20261219T144405Z">
+        <seg>配列</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>As AI, scientific machine learning, and agentic workflows become central to Department of Energy (DOE) science, machine-actionable metadata must cover not only datasets but also models, agents, software, and computing resources.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131609Z" creationid="miura" creationdate="20261212T131609Z">
@@ -3460,10 +3577,55 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Base class for all generators implemented in Python</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144529Z" creationid="miura" creationdate="20261219T144529Z">
+        <seg>Python で実装されたすべてのジェネレーターのベースクラス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Base class for all validators</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144425Z" creationid="miura" creationdate="20261219T144425Z">
+        <seg>すべてのバリデータ用のベースクラス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Base class for generators implemented in Python</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144547Z" creationid="miura" creationdate="20261219T144547Z">
+        <seg>Python で実装されたジェネレーターのベースクラス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Base directory that can be used if file name or URL.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044619Z" creationid="miura" creationdate="20261217T044619Z">
         <seg>ファイル名またはURLで使用できるベースディレクトリ。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Bases: :py:class:`object`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144423Z" creationid="miura" creationdate="20261219T144423Z">
+        <seg>ベース: :p y:class:'object'</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Bases: :py:class:`~linkml.utils.generator_base.GeneratorBase`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144545Z" creationid="miura" creationdate="20261219T144545Z">
+        <seg>ベース::p y:class:'~linkml.utils.generator_base.ジェネレーターベース'</seg>
       </tuv>
     </tu>
     <tu>
@@ -4275,6 +4437,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125210Z" creationid="miura" creationdate="20261212T125210Z">
         <seg>自己統合禁止ルールと組み合わさることで、結果は対称的です。CODEOWNERもコアチームも、他の誰かの実質的な関与なしに所有エリア内で方向性を押し進めることができません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Command line usage example: `python -m linkml.utils.execute_tutorial -d /tmp/tutorial/ docs/intro/tutorial01.md`</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144437Z" creationid="miura" creationdate="20261219T144437Z">
+        <seg>コマンドラインでの使用例：`python -m linkml.utils.execute_tutorial -d /tmp/tutorial/docs/intro/tutorial01.md`</seg>
       </tuv>
     </tu>
     <tu>
@@ -5223,6 +5394,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Developer Notes</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144531Z" creationid="miura" creationdate="20261219T144531Z">
+        <seg>開発者ノート</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Development Environment Setup</seg>
@@ -5379,6 +5559,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131613Z" creationid="miura" creationdate="20261212T131613Z">
         <seg>各カードは、検証済みの構造化データと人間が読みやすい文脈を組み合わせ、自動処理と理解を可能にします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Each generator is in one of two styles:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144534Z" creationid="miura" creationdate="20261219T144534Z">
+        <seg>各ジェネレーターは2つのスタイルのいずれかに分類されます:</seg>
       </tuv>
     </tu>
     <tu>
@@ -5775,6 +5964,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T053033Z" creationid="miura" creationdate="20261217T053033Z">
         <seg>除外リスト:ShExを除くすべて:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Execute the code blocks embedded in a tutorial</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144512Z" creationid="miura" creationdate="20261219T144512Z">
+        <seg>チュートリアルに埋め込まれたコードブロックを実行する</seg>
       </tuv>
     </tu>
     <tu>
@@ -6441,6 +6639,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065544Z" creationid="miura" creationdate="20261211T065544Z">
         <seg>この目的のために、多値スロットを持つクラスを定義し、`range` を使用して収集したいオブジェクトの型を指定することができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>For usage &lt;a0&gt;Generator Docs&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144550Z" creationid="miura" creationdate="20261219T144550Z">
+        <seg>使用方法:&lt;a0&gt;ジェネレータードキュメント&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -7316,6 +7523,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010443Z" creationid="miura" creationdate="20261212T010443Z">
         <seg>ジェネレーター:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generic loader error handler</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144343Z" creationid="miura" creationdate="20261219T144343Z">
+        <seg>汎用ローダーエラーハンドラー</seg>
       </tuv>
     </tu>
     <tu>
@@ -8270,11 +8486,29 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>If a class is explicitly designated with tree_root, use this.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144417Z" creationid="miura" creationdate="20261219T144417Z">
+        <seg>クラスが明示的に `tree_root` と指定されている場合は、こちらを使用してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>If alignment cannot be restored, the core team may, after explicit discussion with the person involved, open a PR to remove them as CODEOWNER for that area.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222519Z" creationid="miura" creationdate="20261215T222519Z">
         <seg>もし方針の一貫性が回復できない場合、コアチームは関係者と明確な協議を行った上で、その地域のCODEOWNERからその人を解任するためのPRを開くことができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If class B has a slot_usage entry for slot "s", only the slot definition for the redefined slot will be included, not its base.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144606Z" creationid="miura" creationdate="20261219T144606Z">
+        <seg>クラスBにスロット「s」のslot_usageエントリがある場合、再定義されたスロットのスロット定義のみが含まれ、その基準は含まれません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -8514,6 +8748,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045709Z" creationid="miura" creationdate="20261217T045709Z">
         <seg>trueの場合、linkml型をリテラルではなくオブジェクトとしてモデル化します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>If using `{literalinclude}`, the next line should contain the language tag (e.g., `:language: python`).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144506Z" creationid="miura" creationdate="20261219T144506Z">
+        <seg>`{literalinclude}` を使用する場合は、次の行に言語タグ（例：`:language: python`）を記述してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9250,6 +9493,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Infer the class that should be at the root of the object tree</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144413Z" creationid="miura" creationdate="20261219T144413Z">
+        <seg>オブジェクトツリーのルートにあるべきクラスを推論する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Infer the value of a slot for an object</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044302Z" creationid="miura" creationdate="20261217T044302Z">
@@ -9436,6 +9688,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>It can then contain either the language name (e.g., `bash`, `python`, etc.) or `{literalinclude}` followed by a file path.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144504Z" creationid="miura" creationdate="20261219T144504Z">
+        <seg>その場合、言語名(例:'bash'、'python'など)または「{literalinclude}'」の後にファイルパスを含めることができます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>It does not grant write access, does not bypass branch protection rules, and does not alter the CODEOWNERS file itself.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T124812Z" creationid="miura" creationdate="20261212T124812Z">
@@ -9537,6 +9798,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131812Z" creationid="miura" creationdate="20261212T131812Z">
         <seg>これは、実験データセットおよびオントロジーに連結された参照解剖構造(AS)、細胞型(CT)、バイオマーカー(Bs)の標本、生物学的構造、空間的位置を記述するための標準用語とデータ構造を提供します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>It requires that the code blocks have the following format: - A code block containing file contents that should be written to a file for testing should be preceded by a line whose text is the file name (no spaces) and a colon.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144439Z" creationid="miura" creationdate="20261219T144439Z">
+        <seg>コードブロックの形式は以下のものであることが求められます:- テスト用にファイルに書き込むべきファイル内容を含むコードブロックの前には、ファイル名(スペースなし)とコロンのテキストを含む行が付く必要があります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9969,6 +10239,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130421Z" creationid="miura" creationdate="20261212T130421Z">
         <seg>LinkML マイクロスキーマ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>LinkML Schema to validate against</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144427Z" creationid="miura" creationdate="20261219T144427Z">
+        <seg>検証対象となるLinkMLスキーマ</seg>
       </tuv>
     </tu>
     <tu>
@@ -11053,6 +11332,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>New generators should always using the latter approach</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144539Z" creationid="miura" creationdate="20261219T144539Z">
+        <seg>新しい発電機は常に後者のアプローチを用いるべきです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>New language features are always added to be backwards compatible with existing schemas.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132231Z" creationid="miura" creationdate="20261212T132231Z">
@@ -11974,6 +12262,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Otherwise use the class that is not referenced as a range in any other class.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144419Z" creationid="miura" creationdate="20261219T144419Z">
+        <seg>それ以外のクラスでは、範囲として参照されていないクラスを使用してください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Our Pledge</seg>
@@ -12321,6 +12618,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012548Z" creationid="miura" creationdate="20261212T012548Z">
         <seg>親ディレクトリはチェックされません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Parses a markdown tutorial file to code blocks to be executed</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144524Z" creationid="miura" creationdate="20261219T144524Z">
+        <seg>マークダウンチュートリアルファイルを解析して実行するブロックをコードします</seg>
       </tuv>
     </tu>
     <tu>
@@ -12712,6 +13018,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T144111Z" creationid="miura" creationdate="20261219T144111Z">
         <seg>サンプルフォルダーとフォルダーを処理します...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Process any mappings in defn, adding all of the mappings prefixes to the namespace map :param defn: Class or Slot Definition</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144552Z" creationid="miura" creationdate="20261219T144552Z">
+        <seg>defn 内の任意のマッピングを処理し、すべてのマッピングプレフィックスを名前空間マップに追加します:p aram defn: クラスまたはスロット定義</seg>
       </tuv>
     </tu>
     <tu>
@@ -13291,6 +13606,51 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Return all slots that are part of the class definition.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144603Z" creationid="miura" creationdate="20261219T144603Z">
+        <seg>クラス定義に含まれるすべてのスロットを返します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Return an ordered list of ancestor names for the supplied slot or class</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144620Z" creationid="miura" creationdate="20261219T144620Z">
+        <seg>指定されたスロットまたはクラスの祖先名の順序付きリストを返します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Return the class identifier if any</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144625Z" creationid="miura" creationdate="20261219T144625Z">
+        <seg>クラス識別子がある場合は返します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Return the overloaded slot name -- the alias if one exists otherwise the actual name</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144558Z" creationid="miura" creationdate="20261219T144558Z">
+        <seg>過負荷のスロット名を返します ― 存在する場合はエイリアス、そうでなければ実際の名前を返します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Return the path closure to a class identifier if the class has a key and force_non_key is false otherwise return a dictionary closure.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144629Z" creationid="miura" creationdate="20261219T144629Z">
+        <seg>クラスにキーがあり、force_non_keyがfalseの場合はパス閉鎖をクラス識別子に返します。そうでなければ辞書クロージャーを返します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Returns</seg>
       </tuv>
@@ -13615,6 +13975,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T000045Z" creationid="miura" creationdate="20261217T000045Z">
         <seg>プロセス全体は、&lt;a0&gt;CODEOWNERS&lt;/a0&gt; を参照。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>See &lt;a0&gt;Datamodel docs&lt;/a0&gt; for full documentation</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144339Z" creationid="miura" creationdate="20261219T144339Z">
+        <seg>完全なドキュメントについては &lt;a0&gt;Datamodel ドキュメント&lt;/a0&gt;を参照してください</seg>
       </tuv>
     </tu>
     <tu>
@@ -13989,6 +14358,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>See: https://github.com/linkml/linkml/issues/923</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144543Z" creationid="miura" creationdate="20261219T144543Z">
+        <seg>参照:https://github.com/linkml/linkml/issues/923</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Select a session to see its talks on the schedule page.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131210Z" creationid="miura" creationdate="20261212T131210Z">
@@ -14098,6 +14476,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030833Z" creationid="miura" creationdate="20261212T030833Z">
         <seg>切り詰められた説明を表示する場合は true に設定し、完全な説明を表示するには false に設定します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Setting this is necessary for correct retrieval of relative imports.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144624Z" creationid="miura" creationdate="20261219T144624Z">
+        <seg>この設定は、相対インポートを正しく取得するために必要です。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14218,6 +14605,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010747Z" creationid="miura" creationdate="20261212T010747Z">
         <seg>スロットと属性</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Slots are added in the order they appear in classes, with recursive is_a's being added first followed by mixins and finally apply_tos</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144609Z" creationid="miura" creationdate="20261219T144609Z">
+        <seg>スロットはクラスに現れる順番で追加され、再帰is_aが最初に加えられ、次にミックスイン、最後にapply_tos</seg>
       </tuv>
     </tu>
     <tu>
@@ -14445,6 +14841,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044233Z" creationid="miura" creationdate="20261217T044233Z">
         <seg>文字列シリアライゼーション</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Subclasses of this class implement specific generators.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144533Z" creationid="miura" creationdate="20261219T144533Z">
+        <seg>このクラスのサブクラスは特定のジェネレーターを実装しています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16411,6 +16816,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This includes all is_a, mixin and apply_to slots but does NOT include slot_usage targets.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144605Z" creationid="miura" creationdate="20261219T144605Z">
+        <seg>これにはすべてのis_a、ミックスイン、apply_toスロットが含まれますが、slot_usageターゲットは含まれていません。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>This indicates there are two issues with our data.</seg>
       </tuv>
@@ -16554,6 +16968,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T062122Z" creationid="miura" creationdate="20261213T062122Z">
         <seg>これは、スキーマ `personinfo` をインポートしたい場合、`personinfo` にクラス `Person` が含まれている場合、別のインポートされたスキーマ、または自社のスキーマにクラス `Person` がある場合、要素の衝突が発生し、インポートを削除するか、インポートしたスキーマを変更するか、自分のスキーマを変更する必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>This module executes and evaluates code blocks in tutorial markdown files.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144434Z" creationid="miura" creationdate="20261219T144434Z">
+        <seg>このモジュールはチュートリアル用マークダウンファイル内のコードブロックを実行および評価します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -17100,6 +17523,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>True means inlined even if the class has a key</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144632Z" creationid="miura" creationdate="20261219T144632Z">
+        <seg>True は、クラスに鍵があってもインラインであるという意味です</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Tutorial</seg>
@@ -17447,6 +17879,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T122136Z" creationid="miura" creationdate="20261212T122136Z">
         <seg>指定されたテンプレートバリアントを使用する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Used for internal recursion @return: ordered list of slots in the class with slot usages removed</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144619Z" creationid="miura" creationdate="20261219T144619Z">
+        <seg>内部再帰@returnに使用:スロット使用が削除されたクラス内のスロットの順序付きリスト</seg>
       </tuv>
     </tu>
     <tu>
@@ -18626,6 +19067,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130408Z" creationid="miura" creationdate="20261212T130408Z">
         <seg>境界を越えた作業:[ゼブラフィッシュ表現型アトラスプロジェクト](https://zappfish.org/ 年)におけるLinkML</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Working directory or base URL of sources.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144623Z" creationid="miura" creationdate="20261219T144623Z">
+        <seg>ワーキングディレクトリまたはソースのベースURL。</seg>
       </tuv>
     </tu>
     <tu>
@@ -21020,6 +21470,42 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>an element that describes how instances are related to other instances</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144346Z" creationid="miura" creationdate="20261219T144346Z">
+        <seg>インスタンスが他のインスタンスとどのように関連しているかを説明する要素</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>an element that whose instances are atomic scalar values that can be mapped to primitive types</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144348Z" creationid="miura" creationdate="20261219T144348Z">
+        <seg>プリミティブ型にマッピング可能な原子スカラー値のインスタンスを持つ要素</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>an element whose instances are complex objects that may have slot-value assignments</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144345Z" creationid="miura" creationdate="20261219T144345Z">
+        <seg>スロット値の割り当てを持つ可能性のある複雑なオブジェクトのインスタンスを持つ要素</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>an element whose instances must be drawn from a specified set of permissible values</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144352Z" creationid="miura" creationdate="20261219T144352Z">
+        <seg>そのインスタンスが、指定された許容値の集合から選択されなければならない要素</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>any number of *mixin* parents, declared using the [mixins](https://w3id.org/linkml/mixins) slot</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T151552Z" creationid="miura" creationdate="20261212T151552Z">
@@ -21075,6 +21561,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222248Z" creationid="miura" creationdate="20261214T222248Z">
         <seg>オブジェクト同士は異なる関係を持つことができますか、それとも一様な関係タイプがあるのでしょうか</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>class definition</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144630Z" creationid="miura" creationdate="20261219T144630Z">
+        <seg>クラス定義</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>class name or definition</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144626Z" creationid="miura" creationdate="20261219T144626Z">
+        <seg>クラス名または定義</seg>
       </tuv>
     </tu>
     <tu>
@@ -21280,6 +21784,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011117Z" creationid="miura" creationdate="20261213T011117Z">
         <seg>スキーマ内で固定された用語セットをあらかじめ定義する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>defines one of the dimensions of an array</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144409Z" creationid="miura" creationdate="20261219T144409Z">
+        <seg>配列の次元の一つを定義します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>defines the dimensions of an array</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144407Z" creationid="miura" creationdate="20261219T144407Z">
+        <seg>配列の寸法を定義します</seg>
       </tuv>
     </tu>
     <tu>
@@ -21834,6 +22356,40 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>linkml.utils.datautils module</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144411Z" creationid="miura" creationdate="20261219T144411Z">
+        <seg>linkml.utils.datautils モジュール</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>linkml.utils.datavalidator module</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144421Z" creationid="miura" creationdate="20261219T144421Z">
+        <seg>linkml.utils.datavalidator モジュール</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>linkml.utils.execute\_tutorial module</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144430Z" creationid="miura" creationdate="20261219T144430Z">
+        <seg>linkml.utils.execute\_tutorial module</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>linkml.utils.generator module</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144527Z" creationid="miura" creationdate="20261219T144527Z">
+        <seg>linkml.utils.generator module</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>linkml_config.yaml</seg>
       </tuv>
@@ -21968,6 +22524,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>name of class key (or identifier) if one exists</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144627Z" creationid="miura" creationdate="20261219T144627Z">
+        <seg>クラスキー(または識別子が存在する場合)の名前</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>name | title</seg>
       </tuv>
@@ -22016,6 +22581,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045906Z" creationid="miura" creationdate="20261217T045906Z">
         <seg>owl | ttl | json-ld | xml | n3 | turtle | ttl | ntriples | nt | nt11 | nquads | trix | trig | hext | patch</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>path</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144636Z" creationid="miura" creationdate="20261219T144636Z">
+        <seg>path</seg>
       </tuv>
     </tu>
     <tu>
@@ -22139,6 +22712,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045623Z" creationid="miura" creationdate="20261217T045623Z">
         <seg>schema - ルートスキーマで定義されたいずれのクラスからも到達できないすべての要素を削除します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>schemaloader-based, using a Visitor pattern (older)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144536Z" creationid="miura" creationdate="20261219T144536Z">
+        <seg>スキーマローダーベースで、ビジターパターンを使用(旧)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>schemaview-based, no visitor pattern (newer)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144537Z" creationid="miura" creationdate="20261219T144537Z">
+        <seg>SchemaViewベース、訪問者パターンなし(新しい)</seg>
       </tuv>
     </tu>
     <tu>
