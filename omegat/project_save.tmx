@@ -895,6 +895,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>1 | 2</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143826Z" creationid="miura" creationdate="20261219T143826Z">
+        <seg>1 | 2</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>15:00–15:10: [Welcome](symposium-2026-schedule.md#welcome)</seg>
@@ -2479,6 +2487,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>A manual override to omit the abstract classes, set to true as a default for testing sake</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143936Z" creationid="miura" creationdate="20261219T143936Z">
+        <seg>抽象クラスを除外するための手動オーバーライド機能で、テストの都合上、デフォルトで「true」に設定されています。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>A member of the core team or admin will review and add you to the `developers-collaborators` team if approved.</seg>
       </tuv>
@@ -3696,6 +3713,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131649Z" creationid="miura" creationdate="20261212T131649Z">
         <seg>CDEは生物医学研究間の相互運用性を促進するために設計されましたが、まだこの計算可能性の要件を満たしていません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>CHECK_&lt;ConstraintType&gt;_&lt;SchemaElement&gt;.rq</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143734Z" creationid="miura" creationdate="20261219T143734Z">
+        <seg>CHECK_&lt;ConstraintType&gt;_&lt;SchemaElement&gt;.rq</seg>
       </tuv>
     </tu>
     <tu>
@@ -4924,12 +4949,30 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Default length of varchar based arguments for oracle dialects</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143925Z" creationid="miura" creationdate="20261219T143925Z">
+        <seg>Oracle ダイアレクトにおける varchar 型の引数のデフォルトの長さ</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Default will change to true in a future release.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045814Z" creationid="miura" creationdate="20261217T045814Z">
         <seg>デフォルトは将来のリリースでtrueに変更されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>Defaults to 1.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143812Z" creationid="miura" creationdate="20261219T143812Z">
+        <seg>これがデフォルトです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -5104,6 +5147,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Directory in which queries will be deposited</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143752Z" creationid="miura" creationdate="20261219T143752Z">
+        <seg>クエリが格納されるディレクトリ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Disagreement with a direction is welcome, but it should be argued in the open and resolved through governance — not enforced through quiet vetoes.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004728Z" creationid="miura" creationdate="20261212T004728Z">
@@ -5211,6 +5263,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Each query in the directory will be of the form</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143729Z" creationid="miura" creationdate="20261219T143729Z">
+        <seg>ディレクトリ内の各クエリは以下の形式になります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Editing the CODEOWNERS file</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222618Z" creationid="miura" creationdate="20261215T222618Z">
@@ -5233,6 +5294,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T072449Z" creationid="miura" creationdate="20261211T072449Z">
         <seg>`gen-doc` によるドキュメントへの図の埋め込み</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Emit FK declarations</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143831Z" creationid="miura" creationdate="20261219T143831Z">
+        <seg>FK宣言を発行する</seg>
       </tuv>
     </tu>
     <tu>
@@ -5295,6 +5365,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T042751Z" creationid="miura" creationdate="20261217T042751Z">
         <seg>非推奨警告の発行</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Enable the creation of indexes on all columns generated</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143933Z" creationid="miura" creationdate="20261219T143933Z">
+        <seg>生成されたすべての列に対してインデックスの作成を有効にする</seg>
       </tuv>
     </tu>
     <tu>
@@ -5467,6 +5546,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065105Z" creationid="miura" creationdate="20261211T065105Z">
         <seg>スキーマの例: [ [PersonInfo](https://github.com/linkml/linkml/blob/main/examples/PersonSchema/personinfo.yaml) | [Biolink](https://github.com/biolink/biolink-model/blob/master/biolink-model.yaml) | [LinkML](https://github.com/linkml/linkml-model/blob/main/linkml_model/model/schema/meta.yaml) | [SSSOM](https://github.com/mapping-commons/sssom/blob/master/src/sssom_schema/schema/sssom_schema.yaml) ]</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>Example:</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143738Z" creationid="miura" creationdate="20261219T143738Z">
+        <seg>例</seg>
       </tuv>
     </tu>
     <tu>
@@ -6498,6 +6586,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate SQL Alchemy declarative vs imperative</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143842Z" creationid="miura" creationdate="20261219T143842Z">
+        <seg>SQL Alchemyの生成宣言型 vs 命令型</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Generate SQL DDL representation</seg>
       </tuv>
@@ -6515,11 +6612,29 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Generate SQL validation queries from LinkML schema.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143947Z" creationid="miura" creationdate="20261219T143947Z">
+        <seg>LinkMLスキーマからSQL検証クエリを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Generate SQL validation queries from...</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T025910Z" creationid="miura" creationdate="20261212T025910Z">
         <seg>LinkMLモデルからSQL 検証クエリを.生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate SSSOM TSV to represent a LinkML model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144003Z" creationid="miura" creationdate="20261219T144003Z">
+        <seg>LinkMLモデルを表すSSSOM TSVを生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -6540,11 +6655,29 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate TSV summary files for viewing in Excel and the like</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144013Z" creationid="miura" creationdate="20261219T144013Z">
+        <seg>Excel などで表示するための TSV 要約ファイルを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Generate TSV summary files for viewing in...</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T025950Z" creationid="miura" creationdate="20261212T025950Z">
         <seg>TSVサマリーファイルを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate TerminusDB JSON-LD schema from a LinkML model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144014Z" creationid="miura" creationdate="20261219T144014Z">
+        <seg>LinkML モデルから TerminusDBB の JSON-LD スキーマを生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -6562,6 +6695,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030434Z" creationid="miura" creationdate="20261212T030434Z">
         <seg>タイプチェックユーティリティの生成</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate YARRRML mappings from a LinkML schema.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144028Z" creationid="miura" creationdate="20261219T144028Z">
+        <seg>LinkML スキーマから YARRRML マッピングを生成します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6874,6 +7016,60 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T025712Z" creationid="miura" creationdate="20261212T025712Z">
         <seg>LinkMLモデルからpython .クラスを生成します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate queries for enum violations</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143956Z" creationid="miura" creationdate="20261219T143956Z">
+        <seg>列挙型違反に関するクエリを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate queries for min/max value violations</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143953Z" creationid="miura" creationdate="20261219T143953Z">
+        <seg>最小/最大値違反に関するクエリを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate queries for pattern violations</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143954Z" creationid="miura" creationdate="20261219T143954Z">
+        <seg>パターン違反に関するクエリを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate queries for required field violations</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143951Z" creationid="miura" creationdate="20261219T143951Z">
+        <seg>必須フィールド違反に関するクエリを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate queries for rule (precondition/postcondition) violations</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143958Z" creationid="miura" creationdate="20261219T143958Z">
+        <seg>ルール違反(前提条件/事後条件)違反のクエリを生成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Generate queries for unique key violations</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143957Z" creationid="miura" creationdate="20261219T143957Z">
+        <seg>一意キー違反に対するクエリを生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -7869,6 +8065,24 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>If True, generate Pydantic classes (imperative mode only)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143836Z" creationid="miura" creationdate="20261219T143836Z">
+        <seg>Trueの場合は、Pydanticクラスを生成します(命令モードのみ)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If True, generate Python datamodel (imperative mode only)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143839Z" creationid="miura" creationdate="20261219T143839Z">
+        <seg>Trueの場合は、Pythonデータモデルを生成します(命令モードのみ)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>If True, then only the tree_root and entities reachable from the root are drawn</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031104Z" creationid="miura" creationdate="20261212T031104Z">
@@ -8803,6 +9017,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Include description of tests in generated query</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144000Z" creationid="miura" creationdate="20261219T144000Z">
+        <seg>生成されたクエリにテストの説明を含める</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Include metadata in output</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030451Z" creationid="miura" creationdate="20261212T030451Z">
@@ -9300,6 +9523,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131053Z" creationid="miura" creationdate="20261212T131053Z">
         <seg>6月4日</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Just validate / generate output (default: generate)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144022Z" creationid="miura" creationdate="20261219T144022Z">
+        <seg>検証のみを行うか、出力を生成するか（デフォルト：生成）</seg>
       </tuv>
     </tu>
     <tu>
@@ -11255,6 +11487,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Only applies in declarative mode.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143823Z" creationid="miura" creationdate="20261219T143823Z">
+        <seg>宣言型モードでのみ適用されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Only in CODEOWNER areas</seg>
       </tuv>
@@ -12032,10 +12273,28 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Path to intermediate LinkML YAML of transformed relational model</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143919Z" creationid="miura" creationdate="20261219T143919Z">
+        <seg>変換されたリレーショナルモデルの中間LinkML YAMLへのパス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Path to save the generated DBML file.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030659Z" creationid="miura" creationdate="20261212T030659Z">
         <seg>生成されたDBMLファイルを保存するパス。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Path to sqlalchemy generated python</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143857Z" creationid="miura" creationdate="20261219T143857Z">
+        <seg>sqlalchemy 生成 Python へのパス</seg>
       </tuv>
     </tu>
     <tu>
@@ -12405,6 +12664,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Python import header for generated sql-alchemy code</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143922Z" creationid="miura" creationdate="20261219T143922Z">
+        <seg>生成された SQL アルケミーコード用の Python インポートヘッダー</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Python, JSON-Schema</seg>
       </tuv>
@@ -12756,6 +13024,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Rename every class-range slot to &lt;slot&gt;_&lt;target_pk&gt; in the emitted DDL so column names match SQLAlchemy 2.x declarative ORM output (gen-sqlalchemy --template declarative_2x).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143939Z" creationid="miura" creationdate="20261219T143939Z">
+        <seg>エミットされたDDL内のすべてのクラスレンジスロットを_にリネーム&lt;slot&gt;&lt;target_pk&gt;し、列名がSQLAlchemy 2.x宣言型ORM出力(gen-sqlalchemy --template declarative_2x)に一致するようにします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Render also the documentation of elements from imported schemas</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030848Z" creationid="miura" creationdate="20261212T030848Z">
@@ -12973,6 +13250,33 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261211T065213Z" creationid="miura" creationdate="20261211T065213Z">
         <seg>SQLデータベース</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>SQL dialect (sqlite, postgresql)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143950Z" creationid="miura" creationdate="20261219T143950Z">
+        <seg>SQLの方言（SQLite、PostgreSQL）</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>SQL-Alchemy dialect, e.g. sqlite, mysql+odbc</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143851Z" creationid="miura" creationdate="20261219T143851Z">
+        <seg>SQL-Alchemy方言(例:sqlite、mysql+odbc)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>SQLAlchemy style to generate (1 or 2).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143808Z" creationid="miura" creationdate="20261219T143808Z">
+        <seg>生成する SQLAlchemy スタイル(1 または 2)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16838,6 +17142,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Use the raw loader and do not inject additional information</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144019Z" creationid="miura" creationdate="20261219T144019Z">
+        <seg>rawローダーを使用し、追加情報を挿入しないでください</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Use the specified template variant</seg>
@@ -16959,6 +17272,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T053427Z" creationid="miura" creationdate="20261217T053427Z">
         <seg>生成されたコードをコンパイルして検証する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Validate input and produce fully resolved yaml equivalent</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144016Z" creationid="miura" creationdate="20261219T144016Z">
+        <seg>入力を検証し、完全に解決された yaml 相当を生成する</seg>
       </tuv>
     </tu>
     <tu>
@@ -19958,10 +20280,50 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``'sparql'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143755Z" creationid="miura" creationdate="20261219T143755Z">
+        <seg>``'sparql'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``'sql'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143943Z" creationid="miura" creationdate="20261219T143943Z">
+        <seg>``'sql'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``'sqla'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143844Z" creationid="miura" creationdate="20261219T143844Z">
+        <seg>``'sqla'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``'sqlite'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143855Z" creationid="miura" creationdate="20261219T143855Z">
+        <seg>``'sqlite'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>``'text'``</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030439Z" creationid="miura" creationdate="20261212T030439Z">
         <seg>``'text'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``'tsv'``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144005Z" creationid="miura" creationdate="20261219T144005Z">
+        <seg>``'tsv'``</seg>
       </tuv>
     </tu>
     <tu>
@@ -19986,6 +20348,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045635Z" creationid="miura" creationdate="20261217T045635Z">
         <seg>``'yaml'``</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>``4096``</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143929Z" creationid="miura" creationdate="20261219T143929Z">
+        <seg>``4096``</seg>
       </tuv>
     </tu>
     <tu>
@@ -20729,6 +21099,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045648Z" creationid="miura" creationdate="20261217T045648Z">
         <seg>gen-owl my_schema.yaml</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>gen-sparql -d ./sparql/ personinfo.yaml</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143747Z" creationid="miura" creationdate="20261219T143747Z">
+        <seg>gen-sparql -d ./sparql/ personinfo.yaml</seg>
       </tuv>
     </tu>
     <tu>
@@ -21480,12 +21859,36 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>sparql</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143802Z" creationid="miura" creationdate="20261219T143802Z">
+        <seg>sparql</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>specify the set of terms via a query (e.g. a particular ontology branch)</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011134Z" creationid="miura" creationdate="20261213T011134Z">
         <seg>クエリ(例:特定のオントロジーブランチ)で用語の集合を指定する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>sql</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143944Z" creationid="miura" creationdate="20261219T143944Z">
+        <seg>sql</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>sqla</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T143847Z" creationid="miura" creationdate="20261219T143847Z">
+        <seg>sqla</seg>
       </tuv>
     </tu>
     <tu>
@@ -21689,6 +22092,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>tsv</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144010Z" creationid="miura" creationdate="20261219T144010Z">
+        <seg>tsv</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>ttl</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T143609Z" creationid="miura" creationdate="20261219T143609Z">
@@ -21831,6 +22242,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031146Z" creationid="miura" creationdate="20261212T031146Z">
         <seg>xlsx</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>yaml</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261219T144025Z" creationid="miura" creationdate="20261219T144025Z">
+        <seg>yaml</seg>
       </tuv>
     </tu>
     <tu>
