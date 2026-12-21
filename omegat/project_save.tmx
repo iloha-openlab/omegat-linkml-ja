@@ -13086,6 +13086,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Parse YAML, naming what was being read if it does not parse.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231331Z" creationid="miura" creationdate="20261221T231331Z">
+        <seg>YAMLを解析し、解析に失敗した場合は、読み込まれた内容の名前を明示します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Parses a markdown tutorial file to code blocks to be executed</seg>
@@ -18490,6 +18499,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Unparsable YAML is a mistake in what was supplied, so it is reported against the option it came from rather than escaping as a traceback.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231338Z" creationid="miura" creationdate="20261221T231338Z">
+        <seg>解析不能な YAML は、供給されたものの誤りであり、トレースバックとしてエスケープされるのではなく、元のオプションに対して報告されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Until then, the policy is honour-based: core developers should invoke it sparingly and transparently.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T125010Z" creationid="miura" creationdate="20261212T125010Z">
@@ -23155,6 +23173,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T145147Z" creationid="miura" creationdate="20261219T145147Z">
         <seg>値が無効な場合。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>if the value is neither a mapping nor empty.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231328Z" creationid="miura" creationdate="20261221T231328Z">
+        <seg>その値がマッピングでも空でもなければ。</seg>
       </tuv>
     </tu>
     <tu>
