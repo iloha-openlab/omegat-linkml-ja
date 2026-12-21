@@ -7876,6 +7876,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Get command-line arguments common to all generators.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231742Z" creationid="miura" creationdate="20261221T231742Z">
+        <seg>すべてのジェネレーターに共通するコマンドライン引数を取得します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Get semver from package name, returning 0.0.0 if metadata is unavailable.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T043402Z" creationid="miura" creationdate="20261217T043402Z">
@@ -8745,6 +8754,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T143839Z" creationid="miura" creationdate="20261219T143839Z">
         <seg>Trueの場合は、Pythonデータモデルを生成します(命令モードのみ)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>If True, the generator's entry point will accept both a file or a directory as its main input.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231803Z" creationid="miura" creationdate="20261221T231803Z">
+        <seg>Trueの場合、ジェネレーターのエントリポイントはファイルまたはディレクトリの両方をメイン入力として受け入れます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11909,6 +11927,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>No value of ``uri`` (RFC 3986 section 3), ``date-time`` or ``time`` (RFC 3339 section 5.6) holds a newline, but the libraries that jsonschema uses for them end their regular expressions in ``$``, which also matches before a final newline.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231958Z" creationid="miura" creationdate="20261221T231958Z">
+        <seg>``uri``(RFC 3986 セクション 3)、``date-time`` や ``time``(RFC 3339 セクション 5.6)の値には改行は保持されませんが、jsonschema が使用するライブラリは、正規表現を ``$`` で終わらせていれば、最後の改行の前に一致します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>No, not at this time.</seg>
@@ -13900,8 +13926,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv lang="en">
         <seg>Reading consumes ``config_file``, so call this once and lookup each setting on the returned dict.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261221T231538Z" creationid="miura" creationdate="20261221T231518Z">
-        <seg>読むと ``config_file`` が消費されるので、一度だけこれを呼び出して、返された辞書値で各設定を確認してください。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231652Z" creationid="miura" creationdate="20261221T231518Z">
+        <seg>読むと ``config_file`` が消費されるので、一度だけこれを呼び出して、返された辞書配列で各設定を確認してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14306,6 +14332,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T144732Z" creationid="miura" creationdate="20261219T144732Z">
         <seg>スキーマのデフォルトプレフィックスを返します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Return the format checker of &lt;i0&gt;validator_cls&lt;/i0&gt;, with three formats also rejecting a final newline.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231831Z" creationid="miura" creationdate="20261221T231831Z">
+        <seg>&lt;i0&gt;validator_cls&lt;/i0&gt;のフォーマットチェッカーを返します。このチェッカーは、末尾の改行を拒否する3つのフォーマットも備えています。</seg>
       </tuv>
     </tu>
     <tu>
@@ -15804,6 +15839,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>That generator's settings, empty if the file has none for it.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231733Z" creationid="miura" creationdate="20261221T231733Z">
+        <seg>そのジェネレーターの設定は、ファイルにその設定がなければ空にします。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>The &lt;a0&gt;`.github/CODEOWNERS`&lt;/a0&gt; file is how we route PRs to the people who actually maintain each area.</seg>
       </tuv>
@@ -16454,6 +16498,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The default is to accept a file only.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231822Z" creationid="miura" creationdate="20261221T231822Z">
+        <seg>デフォルトではファイルのみを受け入れます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The default rule only has teeth if the branch protection rule **"Require review from Code Owners"** is enabled on `main`.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T004532Z" creationid="miura" creationdate="20261212T004532Z">
@@ -16590,6 +16643,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T011107Z" creationid="miura" creationdate="20261213T011107Z">
         <seg>根本的な問いは、あなたが以下のいずれかをしたいかどうかです:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The generator for which to add options.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231817Z" creationid="miura" creationdate="20261221T231759Z">
+        <seg>オプションを与えるジェネレーター。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16851,12 +16912,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>The open file from ``--config-file``, or None if absent.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261221T231635Z" creationid="miura" creationdate="20261221T231635Z">
-        <seg>'--config-file'' から開いているファイル、または存在しない場合は None にします。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231709Z" creationid="miura" creationdate="20261221T231635Z">
+        <seg>``--config-file`` から開いているファイル、または存在しない場合は None にします。</seg>
       </tuv>
     </tu>
     <tu>
@@ -18836,6 +18896,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Use this decorator on the Click entry point for a generator to automatically configure the entry point to accept all common options.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231757Z" creationid="miura" creationdate="20261221T231757Z">
+        <seg>このデコレーターを「ジェネレーターのエントリポイントをクリック」で使用すると、エントリーポイントを自動的にすべての一般的なオプションを受け入れるように設定できます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Used for internal recursion @return: ordered list of slots in the class with slot usages removed</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T144619Z" creationid="miura" creationdate="20261219T144619Z">
@@ -19973,6 +20042,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030827Z" creationid="miura" creationdate="20261212T030806Z">
         <seg>ドキュメント内で、クラスやスロットなどの長文(場合によっては複数行にまたがる)説明を削るかどうか</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Which section to read, e.g. ``"java"`` or ``"golang"``.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231730Z" creationid="miura" creationdate="20261221T231730Z">
+        <seg>どのセクションを読むか、例えば``java``や``golang`` といった形で読むか。</seg>
       </tuv>
     </tu>
     <tu>
@@ -23270,6 +23347,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>if the file is not parseable as YAML, or if the file, or the part of it this generator reads, isn't a YAML mapping.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231739Z" creationid="miura" creationdate="20261221T231739Z">
+        <seg>ファイルがYAMLとして解析可能でない場合、またはこのジェネレーターが読み込むファイルやその部分がYAMLマッピングでない場合。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>if the value is neither a mapping nor empty.</seg>
@@ -23580,6 +23666,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T144527Z" creationid="miura" creationdate="20261219T144527Z">
         <seg>linkml.utils.generator module</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>linkml.utils.helpers module</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231825Z" creationid="miura" creationdate="20261221T231825Z">
+        <seg>linkml.utils.helpers モジュール</seg>
       </tuv>
     </tu>
     <tu>
