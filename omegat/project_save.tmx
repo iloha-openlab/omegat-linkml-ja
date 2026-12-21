@@ -16713,12 +16713,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>The mapping, empty if nothing was configured.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261219T145432Z" creationid="miura" creationdate="20261219T145432Z">
-        <seg>マッピングは、何も設定されていなければ空っぽだった。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261221T222037Z" creationid="miura" creationdate="20261219T145432Z">
+        <seg>マッピングは、何も設定されていなければ空になります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -22161,12 +22160,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>``ValueError`` rather than :class:`click.UsageError`, so a caller using this as a library gets the same checks without click semantics; command-line callers translate it at their own boundary.</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261219T145353Z" creationid="miura" creationdate="20261219T145353Z">
-        <seg>「ValueError」 ではなく :class:'click.」UsageError' を使うため、これをライブラリとして使う呼び出し者はクリックセマンティクスなしで同じチェックを受けます。コマンドライン呼び出し者は自分の境界でそれを翻訳します。</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261221T222254Z" creationid="miura" creationdate="20261219T145353Z">
+        <seg>``ValueError`` ではなく :class:`click.」UsageError'` を使うため、ライブラリとして使う呼び出し元はクリックセマンティクスなしで同じチェックを受けます。コマンドラインの呼び出しは、自分の境界で翻訳します。</seg>
       </tuv>
     </tu>
     <tu>
