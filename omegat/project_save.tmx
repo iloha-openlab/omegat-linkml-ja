@@ -2769,6 +2769,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>A malformed written section - a scalar where a mapping belongs - is a usage error, so report it.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231609Z" creationid="miura" creationdate="20261221T231530Z">
+        <seg>書き方が不適切に書かれている部分（マッピングが属するべきスカラー）は使用ミスなので、報告します。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>A manual override to omit the abstract classes, set to true as a default for testing sake</seg>
@@ -2896,6 +2904,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131124Z" creationid="miura" creationdate="20261212T131124Z">
         <seg>シンポジウムについて</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Absent/empty sections are fine (empty dict).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231641Z" creationid="miura" creationdate="20261221T231614Z">
+        <seg>欠席や空白のセクションは問題ありません(空の辞書配列になる)。</seg>
       </tuv>
     </tu>
     <tu>
@@ -4254,6 +4270,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T043632Z" creationid="miura" creationdate="20261217T043632Z">
         <seg>非推奨機能が使用される場所で、廃止オブジェクトの名前でこれを呼び出します</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Calling it a second time with the same open file finds nothing, because the file has already been read to the end.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231526Z" creationid="miura" creationdate="20261221T231526Z">
+        <seg>同じファイルで2回目に呼び出しても何も見つかりません。なぜなら、ファイルはすでに最後まで読み込まれているからです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -13662,6 +13687,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>PyYAML reports a scalar it cannot construct (an impossible date such as ``2024-02-30``) as a bare ``ValueError`` rather than a ``YAMLError``; that is a parse failure too, and is named the same way.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231417Z" creationid="miura" creationdate="20261221T231417Z">
+        <seg>PyYAMLは、構築できないスカラー(例えば ``2024-02-30`` のような不可能な日付)を ``YAMLError`` ではなく ``ValueError`` として報告します。これも解析失敗であり、名前も同じです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Python 3.13.11 (tags/v3.13.11:6278944, Dec  5 2025, 16:26:58) [MSC v.1944 64 bit (AMD64)] on win32
@@ -13848,10 +13881,27 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Read one generator's settings out of a gen-project-style config file.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231432Z" creationid="miura" creationdate="20261221T231432Z">
+        <seg>あるジェネレーターの設定を、gen-projectスタイルの設定ファイルから読み出します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Readability matters — this file is documentation as much as it is configuration.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T222654Z" creationid="miura" creationdate="20261215T222654Z">
         <seg>可読性は重要です — このファイルは設定であると同時にドキュメントでもあります。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Reading consumes ``config_file``, so call this once and lookup each setting on the returned dict.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231538Z" creationid="miura" creationdate="20261221T231518Z">
+        <seg>読むと ``config_file`` が消費されるので、一度だけこれを呼び出して、返された辞書値で各設定を確認してください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16803,6 +16853,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>The open file from ``--config-file``, or None if absent.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231635Z" creationid="miura" creationdate="20261221T231635Z">
+        <seg>'--config-file'' から開いているファイル、または存在しない場合は None にします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>The option it came from, e.g. ``"--config-file"``.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T145427Z" creationid="miura" creationdate="20261219T145427Z">
@@ -17702,6 +17761,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T043411Z" creationid="miura" creationdate="20261217T043356Z">
         <seg>これは一般的な セマンティック バージョニング(semver)の大小比較ではなく、廃止を検証するためにのみ用いられるものです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is the configuration file that ``gen-project --config-file`` reads so a project can keep a single file and each generator can have its own section.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231444Z" creationid="miura" creationdate="20261221T231444Z">
+        <seg>これは ``gen-project --config-file`` が読み取る構成ファイルであり、プロジェクトが単一のファイルを保持でき、各ジェネレーターが独自のセクションを持つことができます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -19687,6 +19754,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Whatever the YAML held.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231425Z" creationid="miura" creationdate="20261221T231425Z">
+        <seg>YAMLに何が書かれていたかは別として。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Whatever was found at this point in the configuration.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T145423Z" creationid="miura" creationdate="20261219T145423Z">
@@ -20155,6 +20231,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T044500Z" creationid="miura" creationdate="20261217T044500Z">
         <seg>YAML</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>YAML text, or an open file to read it from.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231423Z" creationid="miura" creationdate="20261221T231423Z">
+        <seg>YAML テキスト、またはそれを読み取るための開いているファイル。</seg>
       </tuv>
     </tu>
     <tu>
@@ -23173,6 +23258,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T145147Z" creationid="miura" creationdate="20261219T145147Z">
         <seg>値が無効な場合。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>if the YAML is malformed.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T231427Z" creationid="miura" creationdate="20261221T231427Z">
+        <seg>YAMLが不正な場合。</seg>
       </tuv>
     </tu>
     <tu>
