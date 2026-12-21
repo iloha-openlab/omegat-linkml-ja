@@ -2984,6 +2984,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Additively merge ``rules`` and ``classification_rules`` from source into target.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232036Z" creationid="miura" creationdate="20261221T232036Z">
+        <seg>ソースからターゲットへ``rules``と ``classification_rules`` を加法的に統合します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Adjust branch protection rules when necessary</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T235632Z" creationid="miura" creationdate="20261216T235626Z">
@@ -4551,6 +4559,15 @@
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Classes that exist only in the include are added to the target.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232150Z" creationid="miura" creationdate="20261221T232150Z">
+        <seg>include にのみ存在するクラスがターゲットに追加されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Clearly state what needs to be done to close the ticket.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261216T230943Z" creationid="miura" creationdate="20261216T230943Z">
@@ -4832,6 +4849,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131117Z" creationid="miura" creationdate="20261212T131117Z">
         <seg>[Slack](https://docs.google.com/forms/d/e/1FAIpQLScJbdW0QcCS3432mHkTiir9D-HwT5g2iaXYiiy2aOOiCFS3RQ/viewform?usp=dialog)のSarah Gehrkeに連絡すれば、助けてくれる人を紹介してくれるでしょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Containing schema</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232048Z" creationid="miura" creationdate="20261221T232048Z">
+        <seg>スキーマの包含</seg>
       </tuv>
     </tu>
     <tu>
@@ -6410,6 +6436,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>False to the front</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232123Z" creationid="miura" creationdate="20261221T232056Z">
+        <seg>先頭ではありません</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Feature: Easy to author schemas</seg>
@@ -6570,6 +6604,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T223431Z" creationid="miura" creationdate="20261215T223431Z">
         <seg>バグの場合は通常、テストケースを `tests/test_issues/`  フォルダーに作成しますが、拡張機能の場合は `tests/test_generators/`, `tests/test_utils/`  サブフォルダーに作成するのが一般的です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For classes that exist in both schemas, list-valued fields (rules, classification_rules) are appended from the include onto the target.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232146Z" creationid="miura" creationdate="20261221T232146Z">
+        <seg>両方のスキーマに存在するクラスについては、include からターゲットにリスト値フィールド(rules、classification_rules)が追加されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11507,6 +11549,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Merge an included schema into a target schema with additive class-level composition.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232128Z" creationid="miura" creationdate="20261221T232128Z">
+        <seg>含まれているスキーマを、加法的なクラスレベルのコンポジションでターゲットスキーマにマージします。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">TM:[generic]</prop>
       <tuv lang="en">
         <seg>Merge imports into source file</seg>
@@ -11531,6 +11582,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031155Z" creationid="miura" creationdate="20261212T031155Z">
         <seg>インポートをソースファイルに統合します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Merge the slots in source into target</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232046Z" creationid="miura" creationdate="20261221T232046Z">
+        <seg>ソース内のスロットをターゲットにマージする</seg>
       </tuv>
     </tu>
     <tu>
@@ -11783,6 +11843,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T132231Z" creationid="miura" creationdate="20261212T132231Z">
         <seg>新しい言語機能は既存のスキーマとの後方互換性を保つために常に追加されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>New slots, types, enums, and subsets from the include are also added.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232153Z" creationid="miura" creationdate="20261221T232153Z">
+        <seg>含まれるものから新しいスロット、種類、列挙型、サブセットも追加されます。</seg>
       </tuv>
     </tu>
     <tu>
@@ -14152,6 +14221,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Remove duplicate tuples from a list of tuples.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232002Z" creationid="miura" creationdate="20261221T232002Z">
+        <seg>タプルの一覧から重複するタプルを削除します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Rename every class-range slot to &lt;slot&gt;_&lt;target_pk&gt; in the emitted DDL so column names match SQLAlchemy 2.x declarative ORM output (gen-sqlalchemy --template declarative_2x).</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T143939Z" creationid="miura" creationdate="20261219T143939Z">
@@ -14377,6 +14455,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T144629Z" creationid="miura" creationdate="20261219T144629Z">
         <seg>クラスにキーがあり、force_non_keyがfalseの場合はパス閉鎖をクラス識別子に返します。そうでなければ辞書クロージャーを返します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Return the ultimate alias of a slot.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232009Z" creationid="miura" creationdate="20261221T232009Z">
+        <seg>スロットの最終的なエイリアスを返します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -16368,6 +16455,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>The base class to merge into.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232041Z" creationid="miura" creationdate="20261221T232041Z">
+        <seg>マージ先の基底クラスです。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>The baseline expectation is &lt;b1&gt;at least six merged PRs in the area, spanning at least six months&lt;/b1&gt; — a burst of ten PRs in a single week, however high in quality, does not by itself demonstrate the long-term familiarity that codeownership requires.</seg>
       </tuv>
@@ -16926,6 +17022,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T145427Z" creationid="miura" creationdate="20261219T145427Z">
         <seg>その元となるオプション、例えば「''--config-file"'' などです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>The overlay class whose rules are appended.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232044Z" creationid="miura" creationdate="20261221T232044Z">
+        <seg>ルールが追加されるオーバーレイクラスです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -18442,6 +18547,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003903Z" creationid="miura" creationdate="20261212T003903Z">
         <seg>荒らし行為、侮辱的・誹謗中傷的な発言、および個人や政治に対する攻撃</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>True means add mergee to the end.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232054Z" creationid="miura" creationdate="20261221T232054Z">
+        <seg>真は末尾にmergeeを加えることを意味します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -22800,6 +22914,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>class to merge</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232052Z" creationid="miura" creationdate="20261221T232052Z">
+        <seg>マージするクラス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>class_uri: to declare a URI/IRI for a class</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T010609Z" creationid="miura" creationdate="20261212T010609Z">
@@ -23146,6 +23269,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T043623Z" creationid="miura" creationdate="20261217T043623Z">
         <seg>現在のバージョンが ``deprecated_in`` を超える場合は警告を発します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>enum to merge</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232126Z" creationid="miura" creationdate="20261221T232126Z">
+        <seg>マージする列挙</seg>
       </tuv>
     </tu>
     <tu>
@@ -23678,6 +23810,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>linkml.utils.mergeutils module</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232006Z" creationid="miura" creationdate="20261221T232006Z">
+        <seg>linkml.utils.mergeutils モジュール</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>linkml_config.yaml</seg>
       </tuv>
@@ -23752,6 +23893,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030957Z" creationid="miura" creationdate="20261212T030957Z">
         <seg>markdown | rst | html | latex</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>mergee</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261221T232051Z" creationid="miura" creationdate="20261221T232051Z">
+        <seg>mergee</seg>
       </tuv>
     </tu>
     <tu>
