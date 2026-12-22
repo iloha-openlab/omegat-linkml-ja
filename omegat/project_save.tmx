@@ -4281,6 +4281,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Callers that need the included schema's import dependencies must invoke :func:`resolve_merged_imports` separately before calling this function.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261222T102934Z" creationid="miura" creationdate="20261222T102934Z">
+        <seg>同梱されているスキーマのインポート依存関係が必要な呼び出し元は、この関数を呼び出す前に、別途 :func:`resolve_merged_imports` を呼び出す必要があります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Calling it a second time with the same open file finds nothing, because the file has already been read to the end.</seg>
@@ -10118,6 +10127,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T124812Z" creationid="miura" creationdate="20261212T124812Z">
         <seg>書き込みアクセスを許可せず、ブランチ保護ルールをバイパスせず、CODEOWNERS ファイル自体も変更しません。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>It does not merge or resolve ``include.imports`` into ``target.imports``.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261222T102905Z" creationid="miura" creationdate="20261222T102905Z">
+        <seg>``include.imports`` は ``target.imports`` にマージも解決もされません。</seg>
       </tuv>
     </tu>
     <tu>
@@ -17799,6 +17817,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222411Z" creationid="miura" creationdate="20261214T222411Z">
         <seg>この柔軟性により、使用される文脈に応じて、エンティティをクラス(概念)と個人(インスタンス)の両方として扱うことが可能です。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>This function performs only the structural merge.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261222T102914Z" creationid="miura" creationdate="20261222T102914Z">
+        <seg>この関数は、構造的なマージのみを行います。</seg>
       </tuv>
     </tu>
     <tu>
