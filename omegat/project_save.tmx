@@ -5668,6 +5668,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Dict-valued class fields (``slot_usage``, ``attributes``) are not yet composed and will require conflict-resolution policies — see #3402.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261222T102835Z" creationid="miura" creationdate="20261222T102835Z">
+        <seg>Dict型のクラスフィールド（``slot_usage``、``attributes``）は、まだ構成されておらず、競合解決ポリシーが必要となります。#3402をご参照ください。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Didn't you know composition is favored over inheritance these days?</seg>
       </tuv>
