@@ -34,3 +34,4 @@ Collaborator	協力者
 LinkML developer call	LinkMLオンライン・ミーティング
 contribution	貢献
 Contributor	貢献者
+distal	遠い	継承階層で
