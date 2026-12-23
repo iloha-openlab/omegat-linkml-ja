@@ -19291,12 +19291,11 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>Used to do a distal ancestor resolution</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261223T225851Z" creationid="miura" creationdate="20261223T225851Z">
-        <seg>遠祖の特定を行うために使用されます</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261223T230630Z" creationid="miura" creationdate="20261223T225851Z">
+        <seg>遠い祖先からの継承解決に使用されます</seg>
       </tuv>
     </tu>
     <tu>
