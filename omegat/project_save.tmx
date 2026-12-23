@@ -19303,8 +19303,8 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       <tuv lang="en">
         <seg>Used to do distal ancestor resolution</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261223T230453Z" creationid="miura" creationdate="20261223T225818Z">
-        <seg>遠祖の特定に使用されます</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261223T230612Z" creationid="miura" creationdate="20261223T225818Z">
+        <seg>遠い祖先からの継承解決に使用されます</seg>
       </tuv>
     </tu>
     <tu>
