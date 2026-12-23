@@ -2725,6 +2725,14 @@
       </tuv>
     </tu>
     <tu>
+      <tuv lang="en">
+        <seg>A caller-set ``source_file`` survives only on inputs with no source location (dict, inline text, SchemaDefinition).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225643Z" creationid="miura" creationdate="20261223T225643Z">
+        <seg>呼び出し元で設定された ``source_file`` は、ソースの場所が指定されていない入力（辞書、インラインテキスト、SchemaDefinition）の場合にのみ有効となります。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>A change to the JSON Schema generator, for example, can silently invalidate validation pipelines across many projects.</seg>
@@ -6454,12 +6462,30 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>False means that everything gets copied</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225441Z" creationid="miura" creationdate="20261223T225441Z">
+        <seg>「False」の場合は、すべてがコピーされます</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>False means use model uris</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T145133Z" creationid="miura" creationdate="20261219T145133Z">
         <seg>偽りはモデル尿路を使う方法</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>False suppresses the source-file metadata this loader derives (``source_file``, ``source_file_date``, ``source_file_size``, ``generation_date``).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225540Z" creationid="miura" creationdate="20261223T225540Z">
+        <seg>False を指定すると、このローダーが導出するソースファイルのメタデータ（``source_file``、``source_file_date``、``source_file_size``、``generation_date``）が非表示になります。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11218,6 +11244,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Load and flatten SchemaDefinition from a file name, a URL or a block of text</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225520Z" creationid="miura" creationdate="20261223T225520Z">
+        <seg>ファイル名、URL、またはテキストブロックからSchemaDefinitionを読み込み、展開します</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Load source as an instance of target_class</seg>
@@ -11634,6 +11669,15 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261223T225327Z" creationid="miura" creationdate="20261223T225306Z">
         <seg>slotソースをtargetにマージします</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Merge the imports in source into target</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225454Z" creationid="miura" creationdate="20261223T225454Z">
+        <seg>ソースのインポートをターゲットに統合する</seg>
       </tuv>
     </tu>
     <tu>
@@ -13784,6 +13828,15 @@
     <tu>
       <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
+        <seg>Properties to not merge (used to prevent provenance such as 'inherited from' from propagating)</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225403Z" creationid="miura" creationdate="20261223T225403Z">
+        <seg>マージしないプロパティ（「～から継承された」といった来歴情報が伝播するのを防ぐために使用されます）</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
         <seg>Public or private harassment</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T003907Z" creationid="miura" creationdate="20261212T003907Z">
@@ -15669,6 +15722,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Source file name for the schema if data is type TextIO</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225524Z" creationid="miura" creationdate="20261223T225524Z">
+        <seg>データがTextIOタイプの場合のスキーマのソースファイル名</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Sources</seg>
       </tuv>
@@ -15867,6 +15929,24 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T131239Z" creationid="miura" creationdate="20261212T131239Z">
         <seg>シンポジウム 2026 要旨</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Synthesize a unique name for an overridden slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225502Z" creationid="miura" creationdate="20261223T225502Z">
+        <seg>上書きされたスロットに固有の名前を合成する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Synthesized name</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225508Z" creationid="miura" creationdate="20261223T225508Z">
+        <seg>合成名</seg>
       </tuv>
     </tu>
     <tu>
@@ -17939,6 +18019,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>This is a load-time suppression only — whether a generator prints such metadata is decided by the generator.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225547Z" creationid="miura" creationdate="20261223T225547Z">
+        <seg>これは読み込み時の抑制にすぎません。ジェネレータがそのようなメタデータを出力するかどうかは、そのジェネレータによって決定されます。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>This is a start, but note we are still using classes and properties in our own namespace - there are existing vocabularies such as &lt;a0&gt;schema.org&lt;/a0&gt; we could be reusing here.</seg>
       </tuv>
@@ -18638,6 +18727,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>True means combine modules into one source, false means keep separate</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225533Z" creationid="miura" creationdate="20261223T225533Z">
+        <seg>「true」の場合はモジュールを1つのソースに統合し、「false」の場合は別々に保持します</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>True means declared class slot uri's are used.</seg>
@@ -18689,6 +18787,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T145120Z" creationid="miura" creationdate="20261219T145120Z">
         <seg>True はプリントスタックトレースを意味し、false は単なるエラーメッセージです</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>True means source is the parent.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225411Z" creationid="miura" creationdate="20261223T225411Z">
+        <seg>「True」は、ソースが親であることを意味します。</seg>
       </tuv>
     </tu>
     <tu>
@@ -18778,6 +18885,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045924Z" creationid="miura" creationdate="20261217T045924Z">
         <seg>図面作成に使用する Kroki サーバーの URL</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>URL, file name, block of text, YAML object, open file handle or SchemaDefinition</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225522Z" creationid="miura" creationdate="20261223T225522Z">
+        <seg>URL、ファイル名、テキストブロック、YAMLオブジェクト、開いているファイルハンドルまたはスキーマ定義</seg>
       </tuv>
     </tu>
     <tu>
@@ -20424,6 +20540,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130408Z" creationid="miura" creationdate="20261212T130408Z">
         <seg>境界を越えた作業:[ゼブラフィッシュ表現型アトラスプロジェクト](https://zappfish.org/ 年)におけるLinkML</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">TM:[generic]</prop>
+      <tuv lang="en">
+        <seg>Working directory or base URL of sources</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225530Z" creationid="miura" creationdate="20261223T225530Z">
+        <seg>ワーキングディレクトリまたはソースのベースURL。</seg>
       </tuv>
     </tu>
     <tu>
@@ -22560,6 +22685,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>``source_file`` is ``readonly: supplied by the schema loader`` in the metamodel: for file/URL loads the loader-resolved path always wins over a value embedded in the document, and ``metadata=False`` then clears it.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225613Z" creationid="miura" creationdate="20261223T225613Z">
+        <seg>メタモデルにおいて、``source_file`` は ``readonly: supplied by the schema loader``  となっています。ファイルやURLの読み込みにおいては、ドキュメント内に埋め込まれた値よりも、ローダーによって解決されたパスが常に優先され、``metadata=False`` を指定すると、その値はクリアされます。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>`deprecation.py`</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T001416Z" creationid="miura" creationdate="20261217T001416Z">
@@ -23395,6 +23528,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>file that the mergee was imported from</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225505Z" creationid="miura" creationdate="20261223T225456Z">
+        <seg>マージ対象がインポートされたファイル</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>full | except_children | auto | None</seg>
       </tuv>
@@ -23898,6 +24040,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>linkml.utils.rawloader module</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225510Z" creationid="miura" creationdate="20261223T225510Z">
+        <seg>linkml.utils.rawloader モジュール</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>linkml_config.yaml</seg>
       </tuv>
@@ -24285,6 +24436,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>size of source file if data is type TextIO</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225526Z" creationid="miura" creationdate="20261223T225526Z">
+        <seg>TextIO型の場合のソースファイルのサイズ</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>skip - do not remove unused elements.</seg>
       </tuv>
@@ -24301,11 +24461,21 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>slot to be merged from</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225355Z" creationid="miura" creationdate="20261223T225355Z">
+        <seg>マージ元のスロット</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
       <tuv lang="en">
         <seg>slot to merge into</seg>
       </tuv>
-      <tuv lang="ja" changeid="miura" changedate="20261223T225341Z" creationid="miura" creationdate="20261223T225341Z">
-        <seg>マージ先のslot</seg>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225417Z" creationid="miura" creationdate="20261223T225341Z">
+        <seg>マージ先のスロット</seg>
       </tuv>
     </tu>
     <tu>
@@ -24603,6 +24773,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T222112Z" creationid="miura" creationdate="20261214T222112Z">
         <seg>それらはあなたのデータとスキーマをより公平(見つけやすく、アクセス可能で、再利用可能で、相互運用可能)にします。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>timestamp of source file if data is type TextIO</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225525Z" creationid="miura" creationdate="20261223T225525Z">
+        <seg>データがTextIOタイプの場合のソースファイルのタイムスタンプ</seg>
       </tuv>
     </tu>
     <tu>
