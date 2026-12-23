@@ -10288,6 +10288,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Iterate over the entire schema checking all prefixes</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225803Z" creationid="miura" creationdate="20261223T225803Z">
+        <seg>スキーマ全体を順に処理し、すべてのプレフィックスをチェックします</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>JSON</seg>
       </tuv>
@@ -10567,6 +10576,14 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T130912Z" creationid="miura" creationdate="20261212T130912Z">
         <seg>LinkMLコミュニティに参加する方法について学びましょう。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Legacy alias for ``metadata``; overrides it when supplied.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225701Z" creationid="miura" creationdate="20261223T225701Z">
+        <seg>``metadata`` の旧式エイリアスです。指定された場合は、それを上書きします。</seg>
       </tuv>
     </tu>
     <tu>
@@ -11661,6 +11678,33 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261223T225318Z" creationid="miura" creationdate="20261223T225228Z">
         <seg>mergeeをtargetにマージします</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Merge parent class information into target class</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225807Z" creationid="miura" creationdate="20261223T225807Z">
+        <seg>親クラスの情報をターゲットクラスに統合する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>Merge parent enumeration information into target enum</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225820Z" creationid="miura" creationdate="20261223T225820Z">
+        <seg>親列挙情報をターゲット列挙型に統合する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Merge parent slot information into target slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225827Z" creationid="miura" creationdate="20261223T225827Z">
+        <seg>親スロットの情報をターゲットスロットに統合する</seg>
       </tuv>
     </tu>
     <tu>
@@ -13426,6 +13470,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Passing this triggers the shared ``"metadata-flag"`` deprecation warning (see ``deprecation.py``).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225747Z" creationid="miura" creationdate="20261223T225747Z">
+        <seg>これを渡すと、共有の``metadata-flag`` に関する非推奨警告が発生します（``deprecation.py``を参照してください）。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Path to a YAML config file supplying defaults under 'generator_args: {golang: {package: ...}}'.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T121838Z" creationid="miura" creationdate="20261212T121838Z">
@@ -15102,6 +15154,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T030349Z" creationid="miura" creationdate="20261212T030349Z">
         <seg>https://github.com/linkml/linkml-runtime.js参照</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>See https://github.com/linkml/linkml/issues/3699 for the ongoing work to move this decision to serialization time.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225649Z" creationid="miura" creationdate="20261223T225649Z">
+        <seg>この決定をシリアライズ時に移すための現在進行中の取り組みについては、https://github.com/linkml/linkml/issues/3699 をご覧ください。</seg>
       </tuv>
     </tu>
     <tu>
@@ -18899,6 +18960,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
+        <seg>Un-processed Schema Definition object</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225751Z" creationid="miura" creationdate="20261223T225751Z">
+        <seg>未処理のスキーマ定義オブジェクト</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
         <seg>Under the hood, all elements in a LinkML schema are identified by a URI, but we typically expose these as CURIEs.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261214T221413Z" creationid="miura" creationdate="20261214T221413Z">
@@ -19218,6 +19288,23 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261219T144619Z" creationid="miura" creationdate="20261219T144619Z">
         <seg>内部再帰@returnに使用:スロット使用が削除されたクラス内のスロットの順序付きリスト</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Used to do a distal ancestor resolution</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225851Z" creationid="miura" creationdate="20261223T225851Z">
+        <seg>遠祖の特定を行うために使用されます</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Used to do distal ancestor resolution</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T230453Z" creationid="miura" creationdate="20261223T225818Z">
+        <seg>遠祖の特定に使用されます</seg>
       </tuv>
     </tu>
     <tu>
@@ -24050,6 +24137,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>linkml.utils.schemaloader module</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225758Z" creationid="miura" creationdate="20261223T225758Z">
+        <seg>linkml.utils.schemaloader モジュール</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>linkml_config.yaml</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T012739Z" creationid="miura" creationdate="20261212T012739Z">
@@ -24072,6 +24167,33 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T053123Z" creationid="miura" creationdate="20261217T053123Z">
         <seg>含めるアーティファクトの一覧。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>list of class names that have been merged.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225811Z" creationid="miura" creationdate="20261223T225811Z">
+        <seg>マージされたクラス名のリストです。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>list of enum names that have been merged.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225823Z" creationid="miura" creationdate="20261223T225823Z">
+        <seg>統合された列挙名の一覧。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>list of slot names that have been merged.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225830Z" creationid="miura" creationdate="20261223T225830Z">
+        <seg>統合されたスロット名のリストです。</seg>
       </tuv>
     </tu>
     <tu>
@@ -24600,6 +24722,33 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261213T012158Z" creationid="miura" creationdate="20261213T012158Z">
         <seg>BioPortalやProtegeなどのオントロジー探索・閲覧ツールを活用する</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>target class</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225809Z" creationid="miura" creationdate="20261223T225809Z">
+        <seg>ターゲットクラス</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
+      <tuv lang="en">
+        <seg>target enumeration</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225822Z" creationid="miura" creationdate="20261223T225822Z">
+        <seg>ターゲット列挙</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>target slot</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225828Z" creationid="miura" creationdate="20261223T225828Z">
+        <seg>ターゲットスロット</seg>
       </tuv>
     </tu>
     <tu>
