@@ -35,3 +35,5 @@ LinkML developer call	LinkMLオンライン・ミーティング
 contribution	貢献
 Contributor	貢献者
 distal	遠い	継承階層で
+proximal	直近の	継承階層で
+distal ancestor resolution	遠い祖先からの継承解決
