@@ -16491,6 +16491,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>The base schema to merge into (modified in place).</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261222T102943Z" creationid="miura" creationdate="20261222T102943Z">
+        <seg>マージ先のベーススキーマ（その場で変更されます）。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>The baseline expectation is &lt;b1&gt;at least six merged PRs in the area, spanning at least six months&lt;/b1&gt; — a burst of ten PRs in a single week, however high in quality, does not by itself demonstrate the long-term familiarity that codeownership requires.</seg>
       </tuv>
@@ -17148,6 +17157,15 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261215T225011Z" creationid="miura" creationdate="20261215T225011Z">
         <seg>プルリクエストに対しても同じチェックが実行され、問題が見つかった場合テストワークフローは失敗します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>The schema to include.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225214Z" creationid="miura" creationdate="20261223T225214Z">
+        <seg>含めるべきスキーマです。</seg>
       </tuv>
     </tu>
     <tu>
