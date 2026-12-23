@@ -2974,6 +2974,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Add the mergee namespace definitions to target</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225221Z" creationid="miura" creationdate="20261223T225221Z">
+        <seg>マージ対象のネームスペース定義をターゲットに追加してください</seg>
+      </tuv>
+    </tu>
+    <tu>
       <prop type="origin">MT:[Microsoft Translator V2/V3]</prop>
       <tuv lang="en">
         <seg>Adding URIs to our schema</seg>
@@ -11609,6 +11618,22 @@
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261212T031155Z" creationid="miura" creationdate="20261212T031155Z">
         <seg>インポートをソースファイルに統合します。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Merge mergee into target</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225318Z" creationid="miura" creationdate="20261223T225228Z">
+        <seg>mergeeをtargetにマージします</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Merge slot source into target</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225327Z" creationid="miura" creationdate="20261223T225306Z">
+        <seg>slotソースをtargetにマージします</seg>
       </tuv>
     </tu>
     <tu>
@@ -24273,6 +24298,14 @@ Type "help", "copyright", "credits" or "license" for more information.</seg>
       </tuv>
       <tuv lang="ja" changeid="miura" changedate="20261217T045634Z" creationid="miura" creationdate="20261217T045634Z">
         <seg>skip | schema | tree_root</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>slot to merge into</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261223T225341Z" creationid="miura" creationdate="20261223T225341Z">
+        <seg>マージ先のslot</seg>
       </tuv>
     </tu>
     <tu>
