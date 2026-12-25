@@ -11708,6 +11708,15 @@
       </tuv>
     </tu>
     <tu>
+      <prop type="origin">MT:[DeepL Translate]</prop>
+      <tuv lang="en">
+        <seg>Merge parent type information into target type :param typ: target type :param merged_types: list of type names that have bee merged.</seg>
+      </tuv>
+      <tuv lang="ja" changeid="miura" changedate="20261225T230610Z" creationid="miura" creationdate="20261225T230610Z">
+        <seg>親型の情報をターゲット型に統合します：param typ：ターゲット型：param merged_types：統合された型名のリスト。</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en">
         <seg>Merge slot source into target</seg>
       </tuv>
